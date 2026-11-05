@@ -1,0 +1,15 @@
+BELL: BASE_Q37 = both@ascii@d72next+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen
+  K1 same as T3's T: True; K2 flags read by the code: True (27 flags); K3 lives of seeds [0, 1, 2]: True
+SP: BASE_Q37 = both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen@askback
+  K1 same as T3's T: True; K2 flags read by the code: True (27 flags); K3 lives of seeds [0, 1, 2]: True
+TEN: BASE_Q37 = both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen@askback
+  K1 same as T3's T: True; K2 flags read by the code: True (27 flags); K3 lives of seeds [0, 1, 2]: True
+K4 bell world, old base brain vs BASE_Q37, seeds 0-2, every session: 10368 key values compared, differing 0; keys only BASE_Q37 carries: ['tl clock words', 'tl gen bind', 'tl gen bound', 'tl gen shuf bind', 'tl gen shuf bound', 'tl readings', 'tl rules', 'tl rules list', 'tl things', 'tl tick', 'use timeline changed', 'use timeline forms', 'use timeline hushed rows', 'use timeline net', 'use timeline said rows', 'use timeline says in'] -> True
+BELL: BASE = both@ascii@d72next+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull
+  K5 same as the gate test's T: True; K6 flags read by the code: True (28 flags); K7 lives of seeds [0, 1, 2]: True
+SP: BASE = both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+  K5 same as the gate test's T: True; K6 flags read by the code: True (28 flags); K7 lives of seeds [0, 1, 2]: True
+TEN: BASE = both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+  K5 same as the gate test's T: True; K6 flags read by the code: True (28 flags); K7 lives of seeds [0, 1, 2]: True
+K8 bell world, BASE_Q37 vs BASE, seeds 0-2, every session: 11136 key values compared, differing 0; keys only BASE carries: none -> True
+PASS

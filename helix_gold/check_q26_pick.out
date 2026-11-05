@@ -1,0 +1,4 @@
+NB seed 0, sessions 2 (cut exit 17): 0 other keys differ; d72pick keys 36, e.g. {'d72pick next 0 body c1': 0.0, 'd72pick next 0 body c2': 0.167, 'd72pick next 0 body c3': 0.167, 'd72pick next 0 c1': 0.0, 'd72pick next 0 c2': 0.167, 'd72pick next 0 c3': 0.167}
+P seed 0, sessions 2 (cut exit 17): 0 other keys differ; d72pick keys 36, e.g. {'d72pick next 0 body c1': 0.0, 'd72pick next 0 body c2': 0.167, 'd72pick next 0 body c3': 0.167, 'd72pick next 0 c1': 0.0, 'd72pick next 0 c2': 0.167, 'd72pick next 0 c3': 0.167}
+REGRESSION PASS
+exit 0

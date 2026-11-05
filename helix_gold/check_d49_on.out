@@ -1,0 +1,4 @@
+old      @grav seed 0: ('worldmodel.WorldBooks', None, None, None, None, 'after session 1 of 16') -> as expected
++evdeg   @grav seed 0: ('distev.DistBooks', 'degen', ('once', 'until:edge+meet'), ('none', 'follow'), False, 'after session 1 of 16') -> as expected
++evfull  @grav seed 0: ('distev.DistBooks', 'full', ('once', 'until:edge', 'until:meet', 'until:near', 'until:edge+meet', 'until:edge+near', 'until:meet+near', 'until:edge+meet+near'), ('none', 'follow', 'lead', 'rigid'), True, 'after session 3 of 16') -> as expected
+CHECK: PASS -- the device is on in the device lives and off in the old ones

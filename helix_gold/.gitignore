@@ -4,3 +4,12 @@ __pycache__/
 cache_long_v2_resume/
 cache_long_v2_tmp/
 cache_long_v2_progress/
+d83_piece.log
+# a running piece writes its output here and moves it onto the tracked .out when the piece ends (10-28: keeps the tree clean while pieces run)
+*.out.part
+# D81 (나): development editions made here from their seeds by the shared generator (regenerable; 2026-10-29)
+exam_dev_local/
+# D81 (나) smoke: the scrambled copies of a development life (regenerable)
+exam_max_dev/smoke/*/smoke_input/
+# sealed exam v2 (2026-11-02): the opening-day runner's working folders (answers are committed gzipped into exam_answers/v2 when every life is done)
+exam_day_v2/

@@ -1,0 +1,27 @@
+=== D89: play (self-chosen acts) vs equal passive experience on @d72next, 100 seeds ===
+flag check: no collision ("+play" inside "+playrand" and "+playshuf" intended)
+WORLD check: ok
+END pooled: P 0.829 | H 0.606 | R 0.676 | NB 0.540
+M1 P - H pooled END +0.223 [+0.193, +0.253] (84:10, p = 0.0000) -> 놀이가 이김
+M2 P - R pooled END +0.141 [+0.024, +0.259] (7:2, p = 0.1797) -> 판정 안 남 (seeds 0-9: the first stage)
+M3 R - H pooled END +0.086 (6:3, p = 0.5078)
+DENS 1: P 1.000 (made 1.0, first session 4.8) | H 1.000 (made 1.0, first session 5.7) | R 1.000 (made 1.0, first session 6.2) | NB 1.000 (made 1.0, first session 7.3)
+DENS 2: P 1.000 (made 1.0, first session 7.5) | H 1.000 (made 1.0, first session 10.8) | R 1.000 (made 1.0, first session 11.1) | NB 1.000 (made 1.0, first session 12.4)
+DENS 4: P 1.000 (made 1.0, first session 11.5) | H 0.347 (made 0.3, first session 15.1) | R 0.626 (made 0.6, first session 14.8) | NB 0.083 (made 0.0, first session nan)
+DENS 8: P 0.317 (made 0.3, first session 13.9) | H 0.079 (made 0.0, first session nan) | R 0.077 (made 0.0, first session nan) | NB 0.078 (made 0.0, first session nan)
+R12 P: k 0: 0.084 (669) | k 1: 0.090 (1192) | k 2: 0.121 (1023) | k 3-4: 0.529 (1175) | k 5-8: 0.976 (1051) | k 9-16: 1.000 (750) | k 17+: 1.000 (400) | line at k >= 5; (a) +0.579 (100:0) (b) +0.752 (100:0) -> 배움
+R12 H: k 0: 0.080 (669) | k 1: 0.083 (1192) | k 2: 0.084 (1023) | k 3-4: 0.092 (1175) | k 5-8: 0.645 (1051) | k 9-16: 1.000 (750) | k 17+: 1.000 (400) | line at k >= 9; (a) +0.356 (100:0) (b) +0.529 (100:0) -> 배움
+R12 R: k 0: 0.089 (65) | k 1: 0.093 (103) | k 2: 0.078 (109) | k 3-4: 0.094 (117) | k 5-8: 0.657 (102) | k 9-16: 1.000 (76) | k 17+: 1.000 (40) | line at k >= 9; (a) +0.426 (10:0) (b) +0.581 (10:0) -> 배움
+R12 NB: k 0: 0.085 (669) | k 1: 0.082 (1192) | k 2: 0.082 (1023) | k 3-4: 0.085 (1175) | k 5-8: 0.321 (1051) | k 9-16: 1.000 (750) | k 17+: 1.000 (400) | line at k >= 9; (a) +0.290 (100:0) (b) +0.453 (100:0) -> 배움
+MECH P: acts 46.0 (bells 20.5, skipped 0.0, up answers 20.5); END bell branches 3.26, false 0.01, residuals 222
+MECH H: acts 46.0 (bells 11.1, skipped 0.0, up answers 11.1); END bell branches 2.29, false 0.00, residuals 222
+MECH R: acts 46.0 (bells 2.6, skipped 0.0, up answers 2.6); END bell branches 2.60, false 0.00, residuals 222
+MECH NB: acts 0.0 (bells 0.0, skipped 0.0, up answers 0.0); END bell branches 2.00, false 0.00, residuals 176
+MECH P bell moments in the record at a first branch: mean 9.5 (of them the world's k 4.0; 326 branches)
+HARM P - NB over 56 END keys: decided down 0 [], up 0 []
+HARM P - H over 56 END keys: decided down 0 [], up 0 []
+REF PS (seeds [0, 1, 2]): pooled END - NB [0.0, 0.018, -0.21]; END bell branches [2.0, 2.0, 1.0]; bell acts [42.0, 42.0, 44.0] -> as expected
+BODY END (world model silent): P 0.081 | H 0.077 | R 0.073 | NB 0.079
+COST CPU per life P 15.1 min vs NB 11.5; peak P 2.91 GB vs NB 2.94
+DECISION (a): play wins, no harm, reference as expected -> a finding; propose to the user: the play channel joins the learning device as a method-layer knob; M2 판정 안 남; next a world of another shape
+exit 0

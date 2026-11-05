@@ -1,0 +1,9 @@
+WG @when session 1: bind ['eodi:place/first/copy 12/12', 'eonje:t/first/table 23/24'] | when to 1.000 | when echo 1.000 | says in 2.0 | tl things 0.0 clocks 0.0
+WG @when session 2: bind ['eodi:place/first/copy 12/12', 'eonje:t/first/table 23/24'] | when to 1.000 | when echo 1.000 | says in 2.0 | tl things 0.0 clocks 0.0
+WG @when session 3: bind ['eodi:place/first/copy 18/18', 'eonje:t/first/table 35/36'] | when to 1.000 | when echo 1.000 | says in 2.0 | tl things 0.0 clocks 0.0
+WG @when session 4: bind ['eodi:place/first/copy 30/30', 'eonje:t/first/table 59/60'] | when to 1.000 | when echo 1.000 | says in 2.0 | tl things 0.0 clocks 0.0
+GGW @d72swhen session 1: bind ['eonje:clock/first/copy 11/12'] | d72 when to 0.375 | d72 when echo 0.625 | d72 relq ocause 0.000 | says in 1.0 | tl things 13.0 clocks 10.0
+GGW @d72swhen session 2: bind ['eonje:clock/first/copy 11/12'] | d72 when to 0.375 | d72 when echo 0.625 | d72 relq ocause 0.000 | says in 1.0 | tl things 13.0 clocks 10.0
+GGW @d72swhen session 3: bind ['eonje:clock/first/copy 14/18'] | d72 when to 0.417 | d72 when echo 0.583 | d72 relq ocause 0.667 | says in 1.0 | tl things 13.0 clocks 10.0
+GGW @d72swhen session 4: bind ['eonje:clock/first/copy 30/30'] | d72 when to 0.850 | d72 when echo 0.950 | d72 relq ocause 0.500 | says in 1.0 | tl things 9.0 clocks 15.0
+exit 0

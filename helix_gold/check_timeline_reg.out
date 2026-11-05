@@ -1,0 +1,7 @@
+OFF bell GB seed 0: every common key equal
+OFF relation GT0 seed 1: every common key equal
+OFF @sp FULL seed 0: every common key equal
+OFF @when W94 seed 1: every common key equal
+ON bell GB seed 0 (no move moments): every key equal but the part records
+ON @sp FULL seed 0 (no move moments): every key equal but the part records
+REGRESSION PASS

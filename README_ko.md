@@ -8,6 +8,7 @@
 
 - **논문**: [`paper1/PAPER.pdf`](paper1/PAPER.pdf)(영어 원문) · 한국어 번역본 [`paper1/PAPER_ko.pdf`](paper1/PAPER_ko.pdf) ([마크다운](paper1/PAPER_ko.md))
 - **보관과 DOI**: Zenodo, [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254) (1.0판; 뒤의 GitHub 릴리스마다 새 DOI가 붙음).
+- **세이브 포인트 v2(1.1판, 2026-11-05)**: 둘째 봉인 시험을 논문 1의 덧붙임 기록으로 남김 — [`paper1/SAVEPOINT_v2_ko.md`](paper1/SAVEPOINT_v2_ko.md)(영어: [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md)). 논문 자체는 그대로다.
 
 ## 세 학습자
 | 공개 이름 | 몸 | 작업 이름(코드·기록·검토 파일에 남은 이름) |
@@ -21,16 +22,16 @@
 ## 무엇이 있나
 | 폴더 | 내용 |
 |---|---|
-| `paper1/` | 논문, 한국어 번역본, 그림과 그 그림을 기록된 결과에서 그리는 스크립트, 검토 기록(검토 셋과 고친 기록) |
-| `exam/`, `exam_spec/`, `exam_dev/` | 공용 시험: 생성기, 채점기, 단순·학습형 기준선, 명세, 연 판 **v1**(`exam/v1/`: 30생애, 열쇠, manifest, 결과, 길 점검), 개발 판 |
-| `answers/v1/` | 채점한 답: `helix_gold/`(몸만), `helix_teal/whole/`·`helix_teal/alone/`, `helix_blue/` |
-| `helix_gold/` | Helix Gold의 코드, 모든 결과 파일(`*.out`), 사전 등록과 설계 노트, 연구 기록(`README.md`, 번호 붙은 발견), 장부(`LEDGER.md`) |
+| `paper1/` | 논문, 한국어 번역본, 그림과 그 그림을 기록된 결과에서 그리는 스크립트, 검토 기록(검토 셋과 고친 기록), 뒤의 봉인 판의 세이브 포인트 기록(`SAVEPOINT_v2.md`) |
+| `exam/`, `exam_spec/`, `exam_dev/` | 공용 시험: 생성기, 채점기, 단순·학습형 기준선, 명세, 연 판 **v1**(`exam/v1/`: 30생애, 열쇠, manifest, 결과, 길 점검)과 **v2**(`exam/v2/`: 30생애, 열쇠, manifest, 결과; `exam/v2_shuffle/`: 셔플 판 10생애), 개발 판 |
+| `answers/v1/`, `answers/v2/`, `answers/v2_shuffle/` | 연 판마다 채점한 답: `helix_gold/`(몸만), `helix_teal/whole/`·`helix_teal/alone/`, `helix_blue/` |
+| `helix_gold/` | Helix Gold의 코드, 모든 결과 파일(`*.out`), 사전 등록과 설계 노트, 연구 기록(`README.md`, 번호 붙은 발견), 장부(`LEDGER.md`), 채점기 출력 전체(`exam_grade_v1/`, `exam_grade_v2/`) |
 | `archive/2026-10-07/` | 이 논문으로 대체된 이전 공개 준비 초안 |
 
 Helix Blue의 몸은 짝 저장소 [`isolesta-hue/paper-brain-inspired-bionet`](https://github.com/isolesta-hue/paper-brain-inspired-bionet)에 공개한다. Helix Teal과 Helix Blue의 시험 실행기는 다음 판에 더한다. 아직 열지 않은 시험 판은 공개하지 않는다 — 그 씨앗 말은 여는 날 전에는 존재하지 않는다.
 
 ## 재현
-쓴 환경: Python 3.11, PyTorch 2.14.0, NumPy 2.4.6, CPU. 모든 BLAS를 스레드 하나로 둘 때만 답과 결과가 끝자리까지 같다(`OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1`). 명령은 영어 안내(`README.md`)의 "Reproducing"과 같다.
+쓴 환경: Python 3.11, PyTorch 2.14.0, NumPy 2.4.6, CPU. 모든 BLAS를 스레드 하나로 둘 때만 답과 결과가 끝자리까지 같다(`OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1`). 명령은 영어 안내(`README.md`)의 "Reproducing"과 같다. v1 판은 생성기 gen-v1(릴리스 v1.0의 코드, git 태그 `v1.0`)으로, v2 판은 이 코드(gen-v2)로 다시 만든다. v1 채점은 그때의 "보고만" 목록 `exam_spec/report_only_v1.json`(빈 목록)으로 한다 — 지금 채점기로 v1 결과가 그대로 나온다.
 
 ## 이용 조건
 - 코드: MIT([`LICENSE`](LICENSE)).

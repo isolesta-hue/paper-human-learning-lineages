@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/shared_v2open_export/exam/grade.py", line 311, in <module>
+    results[name] = grade(a.edition, d, ro)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/shared_v2open_export/exam/grade.py", line 95, in grade
+    keys = load(os.path.join(edition, "keys", f"{life}.jsonl"))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/shared_v2open_export/exam/grade.py", line 48, in load
+    with open(path, encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/shared_v2open_export/exam/v2_shuffle/keys/life_000.jsonl'

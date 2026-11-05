@@ -1,0 +1,16 @@
+R1 seed 0, sessions compared 4 (cut exit 17): 0 keys differ
+R2 seed 0, sessions compared 4 (cut exit 17): 0 keys differ
+R3 seed 0, sessions compared 4 (cut exit 17): 0 keys differ; branch made per session [0.0, 0.0, 0.0, 0.0]; use branch net [0.0, 0.0, 0.0, 0.0]
+R4 seed 0, sessions compared 4 (cut exit 17): 0 keys differ
+R5 GB @d72next seed 0 cut after session 8 (exit 17); next-moment questions now 52
+    s1: use branch net 0.0 changed 0.0 says in 0.0/0.0 said rows 0.0; branch made 0.0 (bells 0.0); d72 next [0.0, 0.0, 0.0, 0.0] k [1.0, 0.0, 2.0, 1.0]
+    s2: use branch net 0.0 changed 0.0 says in 0.0/0.0 said rows 0.0; branch made 0.0 (bells 0.0); d72 next [0.0, 0.167, 0.167, 0.0] k [1.0, 0.0, 2.0, 1.0]
+    s3: use branch net 0.0 changed 0.0 says in 0.0/0.0 said rows 0.0; branch made 0.0 (bells 0.0); d72 next [0.111, 0.111, 0.111, 0.0] k [1.0, 0.0, 3.0, 1.0]
+    s4: use branch net 0.0 changed 0.0 says in 0.0/0.0 said rows 0.0; branch made 0.0 (bells 0.0); d72 next [0.0, 0.067, 0.067, 0.067] k [2.0, 0.0, 5.0, 1.0]
+    s5: use branch net 0.0 changed 0.0 says in 0.0/0.0 said rows 0.0; branch made 0.0 (bells 0.0); d72 next [0.0, 0.133, 0.067, 0.0] k [2.0, 0.0, 5.0, 1.0]
+    s6: use branch net 0.0 changed 0.0 says in 0.0/0.0 said rows 0.0; branch made 0.0 (bells 0.0); d72 next [0.0, 0.067, 0.067, 0.0] k [2.0, 0.0, 5.0, 1.0]
+    s7: use branch net 0.0 changed 0.0 says in 0.0/0.0 said rows 0.0; branch made 0.0 (bells 0.0); d72 next [0.0, 0.056, 0.0, 0.056] k [3.0, 1.0, 6.0, 1.0]
+    s8: use branch net 7.0 changed 7.0 says in 2.0/2.0 said rows 7420.0; branch made 1.0 (bells 1.0); d72 next [0.0, 0.095, 1.0, 0.095] k [4.0, 1.0, 7.0, 1.0]
+    gate's other parts speaking (says in / forms) at the cut: wmctx 0/0, wmrev 1/2, bind 0/0, track 0/0, props 0/0, grav 0/0, wmframe 0/0, contain 0/0, count 0/0, succ 0/0, scale 0/0, views 0/0, vturn 0/0, goal 0/0, self 0/0, branch 2/2
+REGRESSION PASS
+exit 0

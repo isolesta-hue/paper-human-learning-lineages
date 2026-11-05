@@ -1,0 +1,36 @@
+edition opened 11-02 14:41, first start 11-02 14:48:37, last answer file 11-04 20:12:04 UTC
+wall clock: opened -> last 53h31m, first start -> last 53h23m
+stops: 31 (4 by the 2-hour background limit, 22 by hand after a session end, 5 by container, VM or session-worker restarts); stopped (not running) 0h12m; running 53h10m
+work redone after stops (sum over the lives running at each stop, last checkpoint or start in that segment -> stop): 1h51m (limit 0h56m, hand 0h13m, restart 0h40m)
+
+per life: sessions, practice CPU (sum), wall (first session start -> done), session 1 / 8 / 16 practice CPU
+  life_000: 16 sessions, CPU 7h36m, wall 8h41m, s1 483s s8 1694s s16 2857s
+  life_001: 16 sessions, CPU 6h05m, wall 6h25m, s1 500s s8 1249s s16 2349s
+  life_002: 16 sessions, CPU 6h44m, wall 6h54m, s1 331s s8 1457s s16 2568s
+  life_003: 16 sessions, CPU 6h35m, wall 6h55m, s1 378s s8 1494s s16 2346s
+  life_004: 16 sessions, CPU 5h45m, wall 5h52m, s1 244s s8 1356s s16 2123s
+  life_005: 16 sessions, CPU 3h29m, wall 3h35m, s1 348s s8 714s s16 1369s
+  life_006: 16 sessions, CPU 3h15m, wall 3h19m, s1 157s s8 725s s16 1314s
+  life_007: 16 sessions, CPU 3h29m, wall 3h34m, s1 159s s8 760s s16 1438s
+  life_008: 16 sessions, CPU 3h49m, wall 4h13m, s1 290s s8 830s s16 1468s
+  life_009: 16 sessions, CPU 3h43m, wall 3h48m, s1 211s s8 803s s16 1433s
+practice CPU in all: 50h34m
+CPUs left idle (1 worker): 0h01m CPU-time in all; the last batch began 11-04 16:23
+
+practice CPU per session, mean, by host (host changes at 11-03 00:45, 11-04 01:54; ratio to the first host):
+  session  1:    492s (n= 2)   325s (n= 4)   204s (n= 4)  x0.66  x0.42
+  session  2:    620s (n= 2)   516s (n= 4)   266s (n= 4)  x0.83  x0.43
+  session  3:    755s (n= 2)   667s (n= 3)   333s (n= 5)  x0.88  x0.44
+  session  4:    966s (n= 2)   792s (n= 3)   444s (n= 5)  x0.82  x0.46
+  session  5:   1114s (n= 2)  1022s (n= 3)   518s (n= 5)  x0.92  x0.46
+  session  6:   1402s (n= 1)  1104s (n= 4)   579s (n= 5)  x0.79  x0.41
+  session  7:   1424s (n= 1)  1192s (n= 4)   677s (n= 5)  x0.84  x0.48
+  session  8:   1694s (n= 1)  1389s (n= 4)   766s (n= 5)  x0.82  x0.45
+  session  9:   1875s (n= 1)  1587s (n= 4)   863s (n= 5)  x0.85  x0.46
+  session 10:   1955s (n= 1)  1687s (n= 4)   938s (n= 5)  x0.86  x0.48
+  session 11:   2055s (n= 1)  1773s (n= 4)   984s (n= 5)  x0.86  x0.48
+  session 12:   2352s (n= 1)  1899s (n= 4)  1039s (n= 5)  x0.81  x0.44
+  session 13:   2390s (n= 1)  1940s (n= 4)  1172s (n= 5)  x0.81  x0.49
+  session 14:   2678s (n= 1)  2045s (n= 4)  1230s (n= 5)  x0.76  x0.46
+  session 15:   2603s (n= 1)  2264s (n= 4)  1310s (n= 5)  x0.87  x0.50
+  session 16:   2857s (n= 1)  2346s (n= 4)  1404s (n= 5)  x0.82  x0.49

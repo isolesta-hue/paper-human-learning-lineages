@@ -1,0 +1,40 @@
+{} seed 0: equal
+{} seed 1: equal
+{} seed 2: equal
+{'d72': 'next'} seed 0: equal
+{'d72': 'next'} seed 1: equal
+{'d72': 'next'} seed 2: equal
+{'d72': 'ice'} seed 0: equal
+{'d72': 'ice'} seed 1: equal
+{'d72': 'ice'} seed 2: equal
+{'d72': 'neg'} seed 0: equal
+{'d72': 'neg'} seed 1: equal
+{'d72': 'neg'} seed 2: equal
+{'d72': 'cat'} seed 0: equal
+{'d72': 'cat'} seed 1: equal
+{'d72': 'cat'} seed 2: equal
+{'d72': 'verb'} seed 0: equal
+{'d72': 'verb'} seed 1: equal
+{'d72': 'verb'} seed 2: equal
+{'d72': 'chain'} seed 0: equal
+{'d72': 'chain'} seed 1: equal
+{'d72': 'chain'} seed 2: equal
+{'korean': True} seed 0: equal
+{'korean': True} seed 1: equal
+{'korean': True} seed 2: equal
+{'scene': True} seed 0: equal
+{'scene': True} seed 1: equal
+{'scene': True} seed 2: equal
+{'seq': True} seed 0: equal
+{'seq': True} seed 1: equal
+{'seq': True} seed 2: equal
+{'nwf': True} seed 0: equal
+{'nwf': True} seed 1: equal
+{'nwf': True} seed 2: equal
+{'multi': True} seed 0: equal
+{'multi': True} seed 1: equal
+{'multi': True} seed 2: equal
+rel / tick seed 0: same world but the tick words True; four distinct candidates True; items 329, heard moments 468
+rel / tick seed 1: same world but the tick words True; four distinct candidates True; items 354, heard moments 498
+rel / tick seed 2: same world but the tick words True; four distinct candidates True; items 360, heard moments 512
+REGRESSION PASS

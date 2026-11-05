@@ -5,9 +5,10 @@ title: "Learning from Its Own Input: A Small Self-Tuning Learner, Its Infant-Ins
 authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
-version: "1.0"
+version: "1.1"
+# doi: the DOI of version 1.0 (the paper, unchanged in 1.1); version 1.1 gets its own DOI at its release
 doi: "10.5281/zenodo.23585254"
-date-released: "2026-10-23"
+date-released: "2026-11-05"
 license: CC-BY-4.0
 repository-code: "https://github.com/isolesta-hue/paper-human-learning-lineages"
 keywords:

@@ -1,0 +1,28 @@
+D11 resume: session 8/16 on
+D11 resume: session 9/16 on
+D11 resume: session 12/16 on
+=== Time-axis part T1: the part through the gate, @d72stick, seeds 1-10 (seed 0 seen) ===
+GBS END pooled story obs: 0.294 per life [0.268, 0.258, 0.299, 0.316, 0.274, 0.333, 0.269, 0.213, 0.354, 0.356]
+GTS END pooled story obs: 0.925 per life [0.969, 0.835, 0.805, 0.848, 0.976, 0.917, 1.0, 0.937, 0.99, 0.977]
+T1 GTS - GBS: +0.631 [+0.573, +0.690] (10:0, p = 0.0020) -> 부품이 읽음
+T1c the gate lets it speak at END: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] -> every life; first session [6, 7, 5, 6, 7, 3, 6, 4, 7, 3]
+T1p the probe's tick reading on the one-moment items (same lives): 0.705 vs the part 0.925
+T1k ocause: GBS 0.308 | GTS 0.937
+T1k ocorr: GBS 0.308 | GTS 0.808
+T1k omutual: GBS 0.282 | GTS 0.997
+T1k oself: GBS 0.279 | GTS 0.285
+T1k icause: GBS 0.265 | GTS 0.920
+T1k icorr: GBS 0.074 | GTS 0.032
+T1k iseq: GBS 0.007 | GTS 0.007
+HARM keys decided worse in GTS: [('d72pick relq icause c1', -0.072), ('d72pick relq icause c2', -0.354), ('d72pick relq icause c3', -0.228), ('d72pick relq icause eq1 c1', -0.072), ('d72pick relq icause eq1 c2', -0.354), ('d72pick relq icause eq1 c3', -0.228), ('d72pick relq ocause c2', -0.332), ('d72pick relq ocause c3', -0.232), ('d72pick relq ocause eq1 c2', -0.332), ('d72pick relq ocause eq1 c3', -0.232), ('d72pick relq ocorr c3', -0.294), ('d72pick relq ocorr eq1 c3', -0.294), ('d72pick relq omutual c1', -0.089), ('d72pick relq omutual c2', -0.33), ('d72pick relq omutual c3', -0.298), ('d72pick relq omutual eq1 c1', -0.089), ('d72pick relq omutual eq1 c2', -0.33), ('d72pick relq omutual eq1 c3', -0.298)] (of 254)
+SIGN ocause: GBS right 0.31 c1 0.06 c2 0.37 c3 0.25 | GTS right 0.94 c1 0.00 c2 0.04 c3 0.02
+SIGN ocorr: GBS right 0.30 c1 0.03 c2 0.35 c3 0.31 | GTS right 0.80 c1 0.00 c2 0.17 c3 0.02
+SIGN omutual: GBS right 0.28 c1 0.09 c2 0.33 c3 0.30 | GTS right 1.00 c1 0.00 c2 0.00 c3 0.00
+SIGN oself: GBS right 0.28 c1 0.08 c2 0.34 c3 0.29 | GTS right 0.29 c1 0.08 c2 0.34 c3 0.30
+SIGN icause: GBS right 0.27 c1 0.08 c2 0.39 c3 0.26 | GTS right 0.92 c1 0.01 c2 0.04 c3 0.03
+SIGN icorr: GBS right 0.07 c1 0.28 c2 0.31 c3 0.33 | GTS right 0.03 c1 0.36 c2 0.30 c3 0.31
+SIGN iseq: GBS right 0.01 c1 0.33 c2 0.33 c3 0.33 | GTS right 0.01 c1 0.33 c2 0.33 c3 0.33
+NOCLOCK GTR - GBR (seeds 1-3): [0.175, 0.031, 0.011] mean +0.073
+COST CPU per life GBS 22.2 min, GTS 26.6 min
+DECISION (c) report and ask
+exit 0

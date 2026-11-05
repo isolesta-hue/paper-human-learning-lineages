@@ -1,0 +1,996 @@
+=== piece 2026-11-02T14:43:53Z workers 3 edition /home/user/shared-curriculum/exam/v2 (main answers so far 0)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 3
+session 0: rows 544, cpu 74s, unchanged True
+session 0: rows 547, cpu 82s, unchanged True
+session 0: rows 549, cpu 83s, unchanged True
+session 1: rows 1088, cpu 157s, unchanged True
+session 1: rows 1099, cpu 164s, unchanged True
+session 1: rows 1103, cpu 180s, unchanged True
+session 2: rows 1637, cpu 281s, unchanged True
+session 2: rows 1651, cpu 283s, unchanged True
+session 2: rows 1652, cpu 300s, unchanged True
+session 3: rows 2181, cpu 415s, unchanged True
+session 3: rows 2198, cpu 416s, unchanged True
+session 3: rows 2201, cpu 444s, unchanged True
+session 4: rows 2730, cpu 571s, unchanged True
+session 4: rows 2745, cpu 581s, unchanged True
+session 4: rows 2760, cpu 622s, unchanged True
+session 5: rows 3297, cpu 765s, unchanged True
+session 5: rows 3274, cpu 773s, unchanged True
+session 5: rows 3309, cpu 826s, unchanged True
+session 6: rows 3844, cpu 978s, unchanged True
+session 6: rows 3823, cpu 983s, unchanged True
+session 6: rows 3863, cpu 1045s, unchanged True
+session 7: rows 4396, cpu 1209s, unchanged True
+session 7: rows 4372, cpu 1218s, unchanged True
+session 7: rows 4412, cpu 1285s, unchanged True
+session 8: rows 4943, cpu 1465s, unchanged True
+session 8: rows 4926, cpu 1477s, unchanged True
+session 8: rows 4961, cpu 1543s, unchanged True
+session 9: rows 5490, cpu 1740s, unchanged True
+session 9: rows 5470, cpu 1759s, unchanged True
+session 9: rows 5515, cpu 1812s, unchanged True
+session 10: rows 6037, cpu 2051s, unchanged True
+session 10: rows 6014, cpu 2064s, unchanged True
+session 10: rows 6069, cpu 2112s, unchanged True
+session 11: rows 6594, cpu 2374s, unchanged True
+session 11: rows 6558, cpu 2379s, unchanged True
+session 11: rows 6628, cpu 2434s, unchanged True
+session 12: rows 7102, cpu 2716s, unchanged True
+session 12: rows 7146, cpu 2725s, unchanged True
+session 12: rows 7177, cpu 2770s, unchanged True
+session 13: rows 7646, cpu 3079s, unchanged True
+session 13: rows 7693, cpu 3093s, unchanged True
+session 13: rows 7726, cpu 3148s, unchanged True
+session 14: rows 8200, cpu 3470s, unchanged True
+session 14: rows 8245, cpu 3554s, unchanged True
+session 14: rows 8275, cpu 3603s, unchanged True
+session 15: rows 8784, cpu 3902s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_003)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_004)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_005)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_006)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_007)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_008)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_009)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_010)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_011)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_012)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_013)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_014)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_015)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_016)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_017)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_018)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_019)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_020)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_021)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_022)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_023)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_024)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_025)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 15: rows 8832, cpu 3985s, unchanged True
+session 15: rows 8864, cpu 4095s, unchanged True
+lives: kept 0, new 3, not started 27
+=== piece end 2026-11-02T15:53:21Z exit 0; main 3/30, shuffle 0/10
+=== piece 2026-11-02T15:53:34Z workers 3 edition /home/user/shared-curriculum/exam/v2 (main answers so far 3)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 3
+session 0: rows 550, cpu 65s, unchanged True
+session 0: rows 548, cpu 69s, unchanged True
+session 0: rows 545, cpu 75s, unchanged True
+session 1: rows 1101, cpu 146s, unchanged True
+session 1: rows 1105, cpu 147s, unchanged True
+session 1: rows 1095, cpu 183s, unchanged True
+session 2: rows 1649, cpu 247s, unchanged True
+session 2: rows 1665, cpu 258s, unchanged True
+session 2: rows 1640, cpu 306s, unchanged True
+session 3: rows 2207, cpu 366s, unchanged True
+session 3: rows 2220, cpu 385s, unchanged True
+session 3: rows 2190, cpu 462s, unchanged True
+session 4: rows 2760, cpu 519s, unchanged True
+session 4: rows 2770, cpu 545s, unchanged True
+session 4: rows 2735, cpu 638s, unchanged True
+session 5: rows 3308, cpu 689s, unchanged True
+session 5: rows 3320, cpu 737s, unchanged True
+session 5: rows 3285, cpu 828s, unchanged True
+session 6: rows 3856, cpu 875s, unchanged True
+session 6: rows 3870, cpu 946s, unchanged True
+session 6: rows 3835, cpu 1060s, unchanged True
+session 7: rows 4404, cpu 1082s, unchanged True
+session 7: rows 4420, cpu 1188s, unchanged True
+session 7: rows 4380, cpu 1306s, unchanged True
+session 8: rows 4952, cpu 1335s, unchanged True
+session 8: rows 4975, cpu 1451s, unchanged True
+session 8: rows 4930, cpu 1584s, unchanged True
+session 9: rows 5505, cpu 1586s, unchanged True
+session 9: rows 5525, cpu 1730s, unchanged True
+session 10: rows 6053, cpu 1872s, unchanged True
+session 9: rows 5475, cpu 1878s, unchanged True
+session 10: rows 6085, cpu 2080s, unchanged True
+session 10: rows 6035, cpu 2196s, unchanged True
+session 11: rows 6611, cpu 2195s, unchanged True
+session 11: rows 6635, cpu 2409s, unchanged True
+session 12: rows 7159, cpu 2535s, unchanged True
+session 11: rows 6580, cpu 2540s, unchanged True
+session 12: rows 7185, cpu 2753s, unchanged True
+session 13: rows 7707, cpu 2892s, unchanged True
+session 12: rows 7125, cpu 2902s, unchanged True
+session 13: rows 7740, cpu 3121s, unchanged True
+session 14: rows 8260, cpu 3269s, unchanged True
+session 13: rows 7670, cpu 3298s, unchanged True
+session 14: rows 8290, cpu 3499s, unchanged True
+session 15: rows 8848, cpu 3666s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_006)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_007)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_008)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_009)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_010)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_011)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_012)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_013)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_014)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_015)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_016)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_017)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_018)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_019)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_020)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_021)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_022)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_023)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_024)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_025)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 14: rows 8215, cpu 3762s, unchanged True
+session 15: rows 8880, cpu 3925s, unchanged True
+session 15: rows 8800, cpu 4230s, unchanged True
+lives: kept 3, new 3, not started 24
+=== piece end 2026-11-02T17:05:06Z exit 0; main 6/30, shuffle 0/10
+=== piece 2026-11-02T17:05:16Z workers 3 edition /home/user/shared-curriculum/exam/v2 (main answers so far 6)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 3
+session 0: rows 546, cpu 65s, unchanged True
+session 0: rows 550, cpu 70s, unchanged True
+session 0: rows 545, cpu 81s, unchanged True
+session 1: rows 1102, cpu 141s, unchanged True
+session 1: rows 1100, cpu 147s, unchanged True
+session 1: rows 1095, cpu 182s, unchanged True
+session 2: rows 1653, cpu 245s, unchanged True
+session 2: rows 1650, cpu 250s, unchanged True
+session 2: rows 1640, cpu 309s, unchanged True
+session 3: rows 2199, cpu 375s, unchanged True
+session 3: rows 2205, cpu 387s, unchanged True
+session 3: rows 2195, cpu 460s, unchanged True
+session 4: rows 2750, cpu 530s, unchanged True
+session 4: rows 2755, cpu 536s, unchanged True
+session 4: rows 2745, cpu 638s, unchanged True
+session 5: rows 3296, cpu 698s, unchanged True
+session 5: rows 3310, cpu 718s, unchanged True
+session 5: rows 3290, cpu 837s, unchanged True
+session 6: rows 3860, cpu 904s, unchanged True
+session 6: rows 3842, cpu 902s, unchanged True
+session 6: rows 3835, cpu 1056s, unchanged True
+session 7: rows 4420, cpu 1127s, unchanged True
+session 7: rows 4388, cpu 1125s, unchanged True
+session 7: rows 4380, cpu 1297s, unchanged True
+session 8: rows 4939, cpu 1369s, unchanged True
+session 8: rows 4970, cpu 1372s, unchanged True
+session 8: rows 4925, cpu 1551s, unchanged True
+session 9: rows 5490, cpu 1632s, unchanged True
+session 9: rows 5530, cpu 1646s, unchanged True
+session 9: rows 5470, cpu 1827s, unchanged True
+session 10: rows 6046, cpu 1914s, unchanged True
+session 10: rows 6080, cpu 1940s, unchanged True
+session 10: rows 6015, cpu 2126s, unchanged True
+session 11: rows 6592, cpu 2215s, unchanged True
+session 11: rows 6630, cpu 2301s, unchanged True
+session 11: rows 6570, cpu 2456s, unchanged True
+session 12: rows 7138, cpu 2553s, unchanged True
+session 12: rows 7180, cpu 2686s, unchanged True
+session 12: rows 7120, cpu 2804s, unchanged True
+session 13: rows 7684, cpu 2911s, unchanged True
+session 13: rows 7740, cpu 3091s, unchanged True
+session 13: rows 7665, cpu 3177s, unchanged True
+session 14: rows 8230, cpu 3297s, unchanged True
+session 14: rows 8290, cpu 3527s, unchanged True
+session 14: rows 8215, cpu 3589s, unchanged True
+session 15: rows 8816, cpu 3694s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_009)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_010)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_011)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_012)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_013)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_014)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_015)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_016)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_017)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_018)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_019)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_020)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_021)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_022)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_023)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_024)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_025)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 15: rows 8880, cpu 3961s, unchanged True
+session 15: rows 8800, cpu 4095s, unchanged True
+lives: kept 6, new 3, not started 21
+=== piece end 2026-11-02T18:14:20Z exit 0; main 9/30, shuffle 0/10
+=== piece 2026-11-02T18:14:30Z workers 3 edition /home/user/shared-curriculum/exam/v2 (main answers so far 9)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 3
+session 0: rows 548, cpu 68s, unchanged True
+session 0: rows 546, cpu 70s, unchanged True
+session 0: rows 539, cpu 73s, unchanged True
+session 1: rows 1096, cpu 144s, unchanged True
+session 1: rows 1097, cpu 158s, unchanged True
+session 1: rows 1078, cpu 171s, unchanged True
+session 2: rows 1649, cpu 262s, unchanged True
+session 2: rows 1643, cpu 275s, unchanged True
+session 2: rows 1617, cpu 282s, unchanged True
+session 3: rows 2197, cpu 394s, unchanged True
+session 3: rows 2189, cpu 406s, unchanged True
+session 3: rows 2166, cpu 427s, unchanged True
+session 4: rows 2745, cpu 527s, unchanged True
+session 4: rows 2740, cpu 561s, unchanged True
+session 4: rows 2715, cpu 570s, unchanged True
+session 5: rows 3303, cpu 684s, unchanged True
+session 5: rows 3291, cpu 741s, unchanged True
+session 5: rows 3254, cpu 750s, unchanged True
+session 6: rows 3856, cpu 861s, unchanged True
+session 6: rows 3842, cpu 944s, unchanged True
+session 6: rows 3793, cpu 953s, unchanged True
+session 7: rows 4404, cpu 1083s, unchanged True
+session 7: rows 4388, cpu 1154s, unchanged True
+session 7: rows 4332, cpu 1161s, unchanged True
+session 8: rows 4952, cpu 1315s, unchanged True
+session 8: rows 4886, cpu 1395s, unchanged True
+session 8: rows 4939, cpu 1396s, unchanged True
+session 9: rows 5505, cpu 1589s, unchanged True
+session 9: rows 5425, cpu 1657s, unchanged True
+session 9: rows 5490, cpu 1657s, unchanged True
+session 10: rows 6058, cpu 1854s, unchanged True
+session 10: rows 5964, cpu 1918s, unchanged True
+session 10: rows 6036, cpu 1951s, unchanged True
+session 11: rows 6606, cpu 2142s, unchanged True
+session 11: rows 6508, cpu 2193s, unchanged True
+session 11: rows 6592, cpu 2237s, unchanged True
+session 12: rows 7154, cpu 2461s, unchanged True
+session 12: rows 7047, cpu 2498s, unchanged True
+session 12: rows 7138, cpu 2544s, unchanged True
+session 13: rows 7707, cpu 2766s, unchanged True
+session 13: rows 7586, cpu 2823s, unchanged True
+session 13: rows 7684, cpu 2908s, unchanged True
+session 14: rows 8260, cpu 3122s, unchanged True
+session 14: rows 8125, cpu 3181s, unchanged True
+session 14: rows 8230, cpu 3278s, unchanged True
+session 15: rows 8848, cpu 3530s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_012)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_013)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_014)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_015)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_016)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_017)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_018)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_019)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_020)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_021)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_022)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_023)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_024)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_025)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 15: rows 8704, cpu 3572s, unchanged True
+session 15: rows 8816, cpu 3739s, unchanged True
+lives: kept 9, new 3, not started 18
+=== piece end 2026-11-02T19:17:48Z exit 0; main 12/30, shuffle 0/10
+=== piece 2026-11-02T19:17:59Z workers 3 edition /home/user/shared-curriculum/exam/v2 (main answers so far 12)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 3
+session 0: rows 550, cpu 65s, unchanged True
+session 0: rows 552, cpu 66s, unchanged True
+session 0: rows 544, cpu 65s, unchanged True
+session 1: rows 1109, cpu 135s, unchanged True
+session 1: rows 1093, cpu 142s, unchanged True
+session 1: rows 1105, cpu 144s, unchanged True
+session 2: rows 1666, cpu 230s, unchanged True
+session 2: rows 1642, cpu 245s, unchanged True
+session 2: rows 1655, cpu 254s, unchanged True
+session 3: rows 2218, cpu 357s, unchanged True
+session 3: rows 2186, cpu 373s, unchanged True
+session 3: rows 2215, cpu 383s, unchanged True
+session 4: rows 2775, cpu 506s, unchanged True
+session 4: rows 2730, cpu 522s, unchanged True
+session 4: rows 2765, cpu 534s, unchanged True
+session 5: rows 3327, cpu 673s, unchanged True
+session 5: rows 3274, cpu 693s, unchanged True
+session 5: rows 3315, cpu 713s, unchanged True
+session 6: rows 3884, cpu 857s, unchanged True
+session 6: rows 3828, cpu 881s, unchanged True
+session 6: rows 3865, cpu 910s, unchanged True
+session 7: rows 4436, cpu 1061s, unchanged True
+session 7: rows 4372, cpu 1089s, unchanged True
+session 7: rows 4420, cpu 1123s, unchanged True
+session 8: rows 4988, cpu 1296s, unchanged True
+session 8: rows 4921, cpu 1314s, unchanged True
+session 8: rows 4970, cpu 1365s, unchanged True
+session 9: rows 5545, cpu 1546s, unchanged True
+session 9: rows 5470, cpu 1558s, unchanged True
+session 9: rows 5520, cpu 1607s, unchanged True
+session 10: rows 6102, cpu 1786s, unchanged True
+session 10: rows 6024, cpu 1796s, unchanged True
+session 10: rows 6070, cpu 1841s, unchanged True
+session 11: rows 6659, cpu 2038s, unchanged True
+session 11: rows 6568, cpu 2054s, unchanged True
+session 11: rows 6635, cpu 2085s, unchanged True
+session 12: rows 7211, cpu 2303s, unchanged True
+session 12: rows 7112, cpu 2317s, unchanged True
+session 12: rows 7185, cpu 2344s, unchanged True
+=== piece 2026-11-02T20:03:53Z workers 3 edition /home/user/shared-curriculum/exam/v2 (main answers so far 12)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 3
+session 0: rows 552, cpu 68s, unchanged True
+session 0: rows 544, cpu 70s, unchanged True
+session 0: rows 550, cpu 71s, unchanged True
+session 1: rows 1109, cpu 135s, unchanged True
+session 1: rows 1093, cpu 143s, unchanged True
+session 1: rows 1105, cpu 144s, unchanged True
+session 2: rows 1666, cpu 230s, unchanged True
+session 2: rows 1642, cpu 250s, unchanged True
+session 2: rows 1655, cpu 250s, unchanged True
+session 3: rows 2218, cpu 349s, unchanged True
+session 3: rows 2186, cpu 365s, unchanged True
+session 3: rows 2215, cpu 376s, unchanged True
+session 4: rows 2775, cpu 490s, unchanged True
+session 4: rows 2730, cpu 508s, unchanged True
+session 4: rows 2765, cpu 523s, unchanged True
+session 5: rows 3327, cpu 654s, unchanged True
+session 5: rows 3274, cpu 666s, unchanged True
+session 5: rows 3315, cpu 694s, unchanged True
+session 6: rows 3884, cpu 834s, unchanged True
+session 6: rows 3828, cpu 852s, unchanged True
+session 6: rows 3865, cpu 892s, unchanged True
+session 7: rows 4436, cpu 1034s, unchanged True
+session 7: rows 4372, cpu 1058s, unchanged True
+session 7: rows 4420, cpu 1100s, unchanged True
+session 8: rows 4988, cpu 1267s, unchanged True
+session 8: rows 4921, cpu 1289s, unchanged True
+session 8: rows 4970, cpu 1349s, unchanged True
+session 9: rows 5545, cpu 1529s, unchanged True
+session 9: rows 5470, cpu 1551s, unchanged True
+session 9: rows 5520, cpu 1607s, unchanged True
+session 10: rows 6102, cpu 1810s, unchanged True
+session 10: rows 6024, cpu 1829s, unchanged True
+session 10: rows 6070, cpu 1880s, unchanged True
+session 11: rows 6659, cpu 2102s, unchanged True
+session 11: rows 6568, cpu 2132s, unchanged True
+session 11: rows 6635, cpu 2171s, unchanged True
+session 12: rows 7211, cpu 2417s, unchanged True
+session 12: rows 7112, cpu 2444s, unchanged True
+session 12: rows 7185, cpu 2476s, unchanged True
+session 13: rows 7768, cpu 2748s, unchanged True
+session 13: rows 7656, cpu 2781s, unchanged True
+session 13: rows 7735, cpu 2806s, unchanged True
+session 14: rows 8200, cpu 3137s, unchanged True
+session 14: rows 8320, cpu 3146s, unchanged True
+session 14: rows 8290, cpu 3164s, unchanged True
+session 15: rows 8784, cpu 3507s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_015)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_016)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_017)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_018)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_019)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_020)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_021)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_022)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_023)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_024)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_025)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 15: rows 8880, cpu 3536s, unchanged True
+session 15: rows 8912, cpu 3545s, unchanged True
+lives: kept 12, new 3, not started 15
+=== piece end 2026-11-02T21:05:01Z exit 0; main 15/30, shuffle 0/10
+=== piece 2026-11-02T21:05:11Z workers 3 edition /home/user/shared-curriculum/exam/v2 (main answers so far 15)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 3
+session 0: rows 549, cpu 61s, unchanged True
+session 0: rows 548, cpu 62s, unchanged True
+session 0: rows 547, cpu 66s, unchanged True
+session 1: rows 1098, cpu 128s, unchanged True
+session 1: rows 1099, cpu 135s, unchanged True
+session 1: rows 1096, cpu 151s, unchanged True
+session 2: rows 1646, cpu 231s, unchanged True
+session 2: rows 1647, cpu 232s, unchanged True
+session 2: rows 1649, cpu 261s, unchanged True
+session 3: rows 2206, cpu 350s, unchanged True
+session 3: rows 2193, cpu 363s, unchanged True
+session 3: rows 2202, cpu 397s, unchanged True
+session 4: rows 2745, cpu 501s, unchanged True
+session 4: rows 2760, cpu 502s, unchanged True
+session 4: rows 2750, cpu 557s, unchanged True
+session 5: rows 3292, cpu 671s, unchanged True
+session 5: rows 3314, cpu 672s, unchanged True
+session 5: rows 3298, cpu 737s, unchanged True
+session 6: rows 3839, cpu 858s, unchanged True
+session 6: rows 3863, cpu 864s, unchanged True
+session 6: rows 3856, cpu 936s, unchanged True
+session 7: rows 4412, cpu 1070s, unchanged True
+session 7: rows 4396, cpu 1073s, unchanged True
+session 7: rows 4404, cpu 1158s, unchanged True
+session 8: rows 4948, cpu 1305s, unchanged True
+session 8: rows 4971, cpu 1306s, unchanged True
+session 8: rows 4952, cpu 1399s, unchanged True
+session 9: rows 5500, cpu 1555s, unchanged True
+session 9: rows 5520, cpu 1563s, unchanged True
+session 9: rows 5500, cpu 1660s, unchanged True
+session 10: rows 6052, cpu 1828s, unchanged True
+session 10: rows 6069, cpu 1845s, unchanged True
+session 10: rows 6053, cpu 1950s, unchanged True
+session 11: rows 6599, cpu 2135s, unchanged True
+session 11: rows 6618, cpu 2146s, unchanged True
+session 11: rows 6601, cpu 2265s, unchanged True
+session 12: rows 7146, cpu 2450s, unchanged True
+session 12: rows 7172, cpu 2472s, unchanged True
+session 12: rows 7154, cpu 2610s, unchanged True
+session 13: rows 7698, cpu 2786s, unchanged True
+session 13: rows 7721, cpu 2818s, unchanged True
+session 13: rows 7712, cpu 2969s, unchanged True
+session 14: rows 8245, cpu 3151s, unchanged True
+session 14: rows 8275, cpu 3184s, unchanged True
+session 14: rows 8260, cpu 3350s, unchanged True
+session 15: rows 8832, cpu 3538s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_018)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_019)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_020)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_021)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_022)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_023)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_024)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_025)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 15: rows 8864, cpu 3606s, unchanged True
+session 15: rows 8848, cpu 3747s, unchanged True
+lives: kept 15, new 3, not started 12
+=== piece end 2026-11-02T22:08:29Z exit 0; main 18/30, shuffle 0/10
+=== piece 2026-11-02T22:09:00Z workers 4 edition /home/user/shared-curriculum/exam/v2 (main answers so far 18)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 4
+session 0: rows 543, cpu 58s, unchanged True
+session 0: rows 540, cpu 59s, unchanged True
+session 0: rows 548, cpu 63s, unchanged True
+session 0: rows 548, cpu 62s, unchanged True
+session 1: rows 1091, cpu 128s, unchanged True
+session 1: rows 1085, cpu 127s, unchanged True
+session 1: rows 1106, cpu 135s, unchanged True
+session 1: rows 1106, cpu 139s, unchanged True
+session 2: rows 1634, cpu 225s, unchanged True
+session 2: rows 1654, cpu 232s, unchanged True
+session 2: rows 1630, cpu 230s, unchanged True
+session 2: rows 1654, cpu 245s, unchanged True
+session 3: rows 2207, cpu 336s, unchanged True
+session 3: rows 2177, cpu 349s, unchanged True
+session 3: rows 2170, cpu 346s, unchanged True
+session 3: rows 2207, cpu 363s, unchanged True
+session 4: rows 2755, cpu 479s, unchanged True
+session 4: rows 2755, cpu 493s, unchanged True
+session 4: rows 2710, cpu 492s, unchanged True
+session 4: rows 2720, cpu 507s, unchanged True
+session 5: rows 3308, cpu 641s, unchanged True
+session 5: rows 3250, cpu 656s, unchanged True
+session 5: rows 3308, cpu 664s, unchanged True
+session 5: rows 3268, cpu 682s, unchanged True
+session 6: rows 3856, cpu 823s, unchanged True
+session 6: rows 3795, cpu 844s, unchanged True
+session 6: rows 3856, cpu 856s, unchanged True
+session 6: rows 3816, cpu 887s, unchanged True
+session 7: rows 4404, cpu 1032s, unchanged True
+session 7: rows 4340, cpu 1045s, unchanged True
+session 7: rows 4404, cpu 1073s, unchanged True
+session 7: rows 4364, cpu 1111s, unchanged True
+session 8: rows 4952, cpu 1256s, unchanged True
+session 8: rows 4880, cpu 1269s, unchanged True
+session 8: rows 4957, cpu 1315s, unchanged True
+session 8: rows 4907, cpu 1360s, unchanged True
+session 9: rows 5505, cpu 1508s, unchanged True
+session 9: rows 5420, cpu 1509s, unchanged True
+session 9: rows 5510, cpu 1571s, unchanged True
+session 9: rows 5450, cpu 1623s, unchanged True
+session 10: rows 5970, cpu 1777s, unchanged True
+session 10: rows 6063, cpu 1780s, unchanged True
+session 10: rows 6063, cpu 1855s, unchanged True
+session 10: rows 5998, cpu 1910s, unchanged True
+session 11: rows 6510, cpu 2062s, unchanged True
+session 11: rows 6611, cpu 2070s, unchanged True
+session 11: rows 6611, cpu 2162s, unchanged True
+session 11: rows 6546, cpu 2210s, unchanged True
+session 12: rows 7050, cpu 2369s, unchanged True
+session 12: rows 7164, cpu 2377s, unchanged True
+session 12: rows 7159, cpu 2485s, unchanged True
+session 12: rows 7094, cpu 2536s, unchanged True
+session 13: rows 7595, cpu 2703s, unchanged True
+session 13: rows 7712, cpu 2712s, unchanged True
+session 13: rows 7707, cpu 2828s, unchanged True
+session 13: rows 7637, cpu 2923s, unchanged True
+session 14: rows 8140, cpu 3065s, unchanged True
+session 14: rows 8260, cpu 3072s, unchanged True
+session 14: rows 8260, cpu 3202s, unchanged True
+session 14: rows 8185, cpu 3296s, unchanged True
+session 15: rows 8848, cpu 3453s, unchanged True
+session 15: rows 8720, cpu 3450s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_022)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_023)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_024)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_025)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 15: rows 8848, cpu 3654s, unchanged True
+session 15: rows 8768, cpu 3694s, unchanged True
+lives: kept 18, new 4, not started 8
+=== piece end 2026-11-02T23:11:24Z exit 0; main 22/30, shuffle 0/10
+=== piece 2026-11-02T23:11:33Z workers 4 edition /home/user/shared-curriculum/exam/v2 (main answers so far 22)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 4
+session 0: rows 547, cpu 63s, unchanged True
+session 0: rows 546, cpu 68s, unchanged True
+session 0: rows 545, cpu 69s, unchanged True
+session 0: rows 546, cpu 69s, unchanged True
+session 1: rows 1092, cpu 137s, unchanged True
+session 1: rows 1097, cpu 140s, unchanged True
+session 1: rows 1090, cpu 148s, unchanged True
+session 1: rows 1094, cpu 150s, unchanged True
+session 2: rows 1643, cpu 245s, unchanged True
+session 2: rows 1638, cpu 247s, unchanged True
+session 2: rows 1640, cpu 259s, unchanged True
+session 2: rows 1641, cpu 261s, unchanged True
+session 3: rows 2189, cpu 371s, unchanged True
+session 3: rows 2194, cpu 375s, unchanged True
+session 3: rows 2185, cpu 388s, unchanged True
+session 3: rows 2188, cpu 388s, unchanged True
+session 4: rows 2735, cpu 526s, unchanged True
+session 4: rows 2740, cpu 533s, unchanged True
+session 4: rows 2735, cpu 534s, unchanged True
+session 4: rows 2740, cpu 548s, unchanged True
+session 5: rows 3296, cpu 708s, unchanged True
+session 5: rows 3291, cpu 707s, unchanged True
+session 5: rows 3285, cpu 709s, unchanged True
+session 5: rows 3292, cpu 726s, unchanged True
+session 6: rows 3842, cpu 901s, unchanged True
+session 6: rows 3842, cpu 900s, unchanged True
+session 6: rows 3835, cpu 905s, unchanged True
+session 6: rows 3849, cpu 924s, unchanged True
+session 7: rows 4388, cpu 1119s, unchanged True
+session 7: rows 4388, cpu 1119s, unchanged True
+session 7: rows 4380, cpu 1119s, unchanged True
+session 7: rows 4396, cpu 1151s, unchanged True
+session 8: rows 4934, cpu 1364s, unchanged True
+session 8: rows 4939, cpu 1366s, unchanged True
+session 8: rows 4935, cpu 1366s, unchanged True
+session 8: rows 4943, cpu 1402s, unchanged True
+session 9: rows 5480, cpu 1625s, unchanged True
+session 9: rows 5495, cpu 1630s, unchanged True
+session 9: rows 5480, cpu 1639s, unchanged True
+session 9: rows 5490, cpu 1673s, unchanged True
+session 10: rows 6031, cpu 1921s, unchanged True
+session 10: rows 6041, cpu 1923s, unchanged True
+session 10: rows 6030, cpu 1927s, unchanged True
+session 10: rows 6042, cpu 1963s, unchanged True
+session 11: rows 6592, cpu 2232s, unchanged True
+session 11: rows 6575, cpu 2234s, unchanged True
+session 11: rows 6577, cpu 2241s, unchanged True
+session 11: rows 6589, cpu 2278s, unchanged True
+session 12: rows 7125, cpu 2564s, unchanged True
+session 12: rows 7138, cpu 2565s, unchanged True
+session 12: rows 7133, cpu 2575s, unchanged True
+session 12: rows 7141, cpu 2614s, unchanged True
+session 13: rows 7670, cpu 2916s, unchanged True
+session 13: rows 7684, cpu 2919s, unchanged True
+session 13: rows 7684, cpu 2938s, unchanged True
+session 13: rows 7693, cpu 2968s, unchanged True
+session 14: rows 8215, cpu 3301s, unchanged True
+session 14: rows 8230, cpu 3302s, unchanged True
+session 14: rows 8230, cpu 3363s, unchanged True
+session 14: rows 8245, cpu 3398s, unchanged True
+session 15: rows 8816, cpu 3706s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_026)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_027)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_028)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_029)
+session 15: rows 8800, cpu 3758s, unchanged True
+session 15: rows 8816, cpu 3765s, unchanged True
+session 15: rows 8832, cpu 3796s, unchanged True
+lives: kept 22, new 4, not started 4
+=== piece end 2026-11-03T00:15:38Z exit 0; main 26/30, shuffle 0/10
+=== piece 2026-11-03T00:15:52Z workers 4 edition /home/user/shared-curriculum/exam/v2 (main answers so far 26)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 4
+session 0: rows 545, cpu 57s, unchanged True
+session 0: rows 544, cpu 61s, unchanged True
+session 0: rows 544, cpu 69s, unchanged True
+session 0: rows 547, cpu 71s, unchanged True
+session 1: rows 1104, cpu 145s, unchanged True
+session 1: rows 1095, cpu 145s, unchanged True
+session 1: rows 1088, cpu 146s, unchanged True
+session 1: rows 1093, cpu 156s, unchanged True
+session 2: rows 1661, cpu 251s, unchanged True
+session 2: rows 1640, cpu 255s, unchanged True
+session 2: rows 1637, cpu 264s, unchanged True
+session 2: rows 1637, cpu 271s, unchanged True
+session 3: rows 2185, cpu 375s, unchanged True
+session 3: rows 2208, cpu 390s, unchanged True
+session 3: rows 2186, cpu 397s, unchanged True
+session 3: rows 2186, cpu 418s, unchanged True
+session 4: rows 2735, cpu 511s, unchanged True
+session 4: rows 2755, cpu 542s, unchanged True
+session 4: rows 2730, cpu 548s, unchanged True
+session 4: rows 2730, cpu 590s, unchanged True
+session 5: rows 3280, cpu 675s, unchanged True
+session 5: rows 3302, cpu 720s, unchanged True
+session 5: rows 3274, cpu 730s, unchanged True
+session 5: rows 3274, cpu 781s, unchanged True
+session 6: rows 3835, cpu 866s, unchanged True
+session 6: rows 3849, cpu 921s, unchanged True
+session 6: rows 3823, cpu 937s, unchanged True
+session 6: rows 3828, cpu 1004s, unchanged True
+session 7: rows 4380, cpu 1071s, unchanged True
+session 7: rows 4396, cpu 1142s, unchanged True
+session 7: rows 4372, cpu 1163s, unchanged True
+session 7: rows 4372, cpu 1251s, unchanged True
+session 8: rows 4925, cpu 1305s, unchanged True
+session 8: rows 4948, cpu 1392s, unchanged True
+session 8: rows 4916, cpu 1413s, unchanged True
+session 8: rows 4916, cpu 1511s, unchanged True
+session 9: rows 5470, cpu 1560s, unchanged True
+session 9: rows 5500, cpu 1661s, unchanged True
+session 9: rows 5460, cpu 1680s, unchanged True
+session 9: rows 5460, cpu 1799s, unchanged True
+session 10: rows 6020, cpu 1839s, unchanged True
+session 10: rows 6052, cpu 1951s, unchanged True
+session 10: rows 6004, cpu 1968s, unchanged True
+session 10: rows 6014, cpu 2115s, unchanged True
+session 11: rows 6565, cpu 2134s, unchanged True
+session 11: rows 6599, cpu 2259s, unchanged True
+session 11: rows 6558, cpu 2278s, unchanged True
+session 11: rows 6558, cpu 2431s, unchanged True
+session 12: rows 7115, cpu 2439s, unchanged True
+session 12: rows 7146, cpu 2581s, unchanged True
+session 12: rows 7107, cpu 2638s, unchanged True
+session 13: rows 7665, cpu 2763s, unchanged True
+session 12: rows 7107, cpu 2810s, unchanged True
+session 13: rows 7698, cpu 2929s, unchanged True
+session 13: rows 7656, cpu 2990s, unchanged True
+session 14: rows 8215, cpu 3123s, unchanged True
+=== piece 2026-11-03T01:12:22Z workers 4 edition /home/user/shared-curriculum/exam/v2 (main answers so far 26)
+edition edition generator gen-v2 lives 30 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 4
+session 0: rows 545, cpu 58s, unchanged True
+session 0: rows 544, cpu 64s, unchanged True
+session 0: rows 544, cpu 68s, unchanged True
+session 0: rows 547, cpu 70s, unchanged True
+session 1: rows 1104, cpu 138s, unchanged True
+session 1: rows 1088, cpu 137s, unchanged True
+session 1: rows 1093, cpu 145s, unchanged True
+session 1: rows 1095, cpu 143s, unchanged True
+session 2: rows 1661, cpu 239s, unchanged True
+session 2: rows 1637, cpu 239s, unchanged True
+session 2: rows 1640, cpu 241s, unchanged True
+session 2: rows 1637, cpu 252s, unchanged True
+session 3: rows 2208, cpu 352s, unchanged True
+session 3: rows 2185, cpu 352s, unchanged True
+session 3: rows 2186, cpu 370s, unchanged True
+session 3: rows 2186, cpu 379s, unchanged True
+session 4: rows 2735, cpu 478s, unchanged True
+session 4: rows 2755, cpu 486s, unchanged True
+session 4: rows 2730, cpu 522s, unchanged True
+session 4: rows 2730, cpu 523s, unchanged True
+session 5: rows 3280, cpu 621s, unchanged True
+session 5: rows 3302, cpu 641s, unchanged True
+session 5: rows 3274, cpu 680s, unchanged True
+session 5: rows 3274, cpu 680s, unchanged True
+session 6: rows 3835, cpu 786s, unchanged True
+session 6: rows 3849, cpu 815s, unchanged True
+session 6: rows 3823, cpu 859s, unchanged True
+session 6: rows 3828, cpu 876s, unchanged True
+session 7: rows 4380, cpu 967s, unchanged True
+session 7: rows 4396, cpu 1010s, unchanged True
+session 7: rows 4372, cpu 1055s, unchanged True
+session 7: rows 4372, cpu 1091s, unchanged True
+session 8: rows 4925, cpu 1168s, unchanged True
+session 8: rows 4948, cpu 1225s, unchanged True
+session 8: rows 4916, cpu 1269s, unchanged True
+session 8: rows 4916, cpu 1316s, unchanged True
+session 9: rows 5470, cpu 1389s, unchanged True
+session 9: rows 5500, cpu 1458s, unchanged True
+session 9: rows 5460, cpu 1500s, unchanged True
+session 9: rows 5460, cpu 1570s, unchanged True
+session 10: rows 6020, cpu 1635s, unchanged True
+session 10: rows 6052, cpu 1713s, unchanged True
+session 10: rows 6004, cpu 1757s, unchanged True
+session 10: rows 6014, cpu 1855s, unchanged True
+session 11: rows 6565, cpu 1904s, unchanged True
+session 11: rows 6599, cpu 1994s, unchanged True
+session 11: rows 6558, cpu 2036s, unchanged True
+session 11: rows 6558, cpu 2147s, unchanged True
+session 12: rows 7115, cpu 2180s, unchanged True
+session 12: rows 7146, cpu 2285s, unchanged True
+session 12: rows 7107, cpu 2328s, unchanged True
+session 13: rows 7665, cpu 2473s, unchanged True
+session 12: rows 7107, cpu 2489s, unchanged True
+session 13: rows 7698, cpu 2592s, unchanged True
+session 13: rows 7656, cpu 2637s, unchanged True
+session 13: rows 7651, cpu 2816s, unchanged True
+session 14: rows 8215, cpu 2823s, unchanged True
+session 14: rows 8245, cpu 2963s, unchanged True
+session 14: rows 8200, cpu 2971s, unchanged True
+session 15: rows 8800, cpu 3170s, unchanged True
+session 14: rows 8200, cpu 3169s, unchanged True
+session 15: rows 8832, cpu 3316s, unchanged True
+session 15: rows 8784, cpu 3336s, unchanged True
+session 15: rows 8784, cpu 3513s, unchanged True
+lives: kept 26, new 4, not started 0
+life_000: rows 8832/8832 keys_match True unchanged True rehearse 6 recall 0.9993 cpu 3986s peak 2.57 GB
+life_001: rows 8864/8864 keys_match True unchanged True rehearse 4 recall 0.9998 cpu 4096s peak 2.45 GB
+life_002: rows 8784/8784 keys_match True unchanged True rehearse 4 recall 0.9972 cpu 3903s peak 2.41 GB
+life_003: rows 8880/8880 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3926s peak 2.41 GB
+life_004: rows 8848/8848 keys_match True unchanged True rehearse 5 recall 0.9990 cpu 3666s peak 2.57 GB
+life_005: rows 8800/8800 keys_match True unchanged True rehearse 6 recall 0.9993 cpu 4230s peak 2.49 GB
+life_006: rows 8816/8816 keys_match True unchanged True rehearse 3 recall 0.9997 cpu 3695s peak 2.48 GB
+life_007: rows 8880/8880 keys_match True unchanged True rehearse 4 recall 0.9993 cpu 3961s peak 2.49 GB
+life_008: rows 8800/8800 keys_match True unchanged True rehearse 4 recall 0.9990 cpu 4095s peak 2.37 GB
+life_009: rows 8848/8848 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3530s peak 2.45 GB
+life_010: rows 8704/8704 keys_match True unchanged True rehearse 4 recall 0.9998 cpu 3572s peak 2.36 GB
+life_011: rows 8816/8816 keys_match True unchanged True rehearse 4 recall 0.9997 cpu 3740s peak 2.35 GB
+life_012: rows 8880/8880 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3536s peak 2.35 GB
+life_013: rows 8784/8784 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3508s peak 2.45 GB
+life_014: rows 8912/8912 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3545s peak 2.41 GB
+life_015: rows 8848/8848 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3747s peak 2.43 GB
+life_016: rows 8864/8864 keys_match True unchanged True rehearse 4 recall 0.9998 cpu 3607s peak 2.35 GB
+life_017: rows 8832/8832 keys_match True unchanged True rehearse 4 recall 0.9993 cpu 3538s peak 2.51 GB
+life_018: rows 8768/8768 keys_match True unchanged True rehearse 4 recall 0.9997 cpu 3694s peak 2.52 GB
+life_019: rows 8720/8720 keys_match True unchanged True rehearse 3 recall 0.9995 cpu 3450s peak 2.44 GB
+life_020: rows 8848/8848 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3453s peak 2.41 GB
+life_021: rows 8848/8848 keys_match True unchanged True rehearse 4 recall 0.9990 cpu 3655s peak 2.42 GB
+life_022: rows 8832/8832 keys_match True unchanged True rehearse 4 recall 1.0000 cpu 3797s peak 2.45 GB
+life_023: rows 8816/8816 keys_match True unchanged True rehearse 4 recall 0.9997 cpu 3706s peak 2.38 GB
+life_024: rows 8816/8816 keys_match True unchanged True rehearse 6 recall 1.0000 cpu 3766s peak 2.46 GB
+life_025: rows 8800/8800 keys_match True unchanged True rehearse 8 recall 0.9988 cpu 3758s peak 2.41 GB
+life_026: rows 8832/8832 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3317s peak 2.43 GB
+life_027: rows 8800/8800 keys_match True unchanged True rehearse 5 recall 0.9995 cpu 3170s peak 2.59 GB
+life_028: rows 8784/8784 keys_match True unchanged True rehearse 5 recall 0.9990 cpu 3337s peak 2.45 GB
+life_029: rows 8784/8784 keys_match True unchanged True rehearse 5 recall 0.9995 cpu 3514s peak 2.72 GB
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/shared-curriculum/exam/grade.py", line 311, in <module>
+    results[name] = grade(a.edition, d, ro)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/shared-curriculum/exam/grade.py", line 95, in grade
+    keys = load(os.path.join(edition, "keys", f"{life}.jsonl"))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/shared-curriculum/exam/grade.py", line 48, in load
+    with open(path, encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/shared-curriculum/exam/v2/keys/life_000.jsonl'
+
+grader exit 1
+=== piece end 2026-11-03T02:12:46Z exit 0; main 30/30, shuffle 0/10
+=== piece 2026-11-03T02:13:07Z workers 4 edition /home/user/shared-curriculum/exam/v2_shuffle (main answers so far 30)
+edition edition generator gen-v2 lives 10 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 4
+session 0: rows 550, cpu 52s, unchanged True
+session 0: rows 544, cpu 55s, unchanged True
+session 0: rows 549, cpu 63s, unchanged True
+session 0: rows 547, cpu 63s, unchanged True
+session 1: rows 1105, cpu 117s, unchanged True
+session 1: rows 1088, cpu 121s, unchanged True
+session 1: rows 1099, cpu 132s, unchanged True
+session 1: rows 1103, cpu 142s, unchanged True
+session 2: rows 1665, cpu 210s, unchanged True
+session 2: rows 1637, cpu 216s, unchanged True
+session 2: rows 1651, cpu 236s, unchanged True
+session 2: rows 1652, cpu 250s, unchanged True
+session 3: rows 2220, cpu 322s, unchanged True
+session 3: rows 2181, cpu 329s, unchanged True
+session 3: rows 2198, cpu 351s, unchanged True
+session 3: rows 2201, cpu 366s, unchanged True
+session 4: rows 2770, cpu 455s, unchanged True
+session 4: rows 2730, cpu 464s, unchanged True
+session 4: rows 2745, cpu 485s, unchanged True
+session 4: rows 2760, cpu 512s, unchanged True
+session 5: rows 3320, cpu 615s, unchanged True
+session 5: rows 3274, cpu 627s, unchanged True
+session 5: rows 3297, cpu 645s, unchanged True
+session 5: rows 3309, cpu 678s, unchanged True
+session 6: rows 3870, cpu 795s, unchanged True
+session 6: rows 3823, cpu 808s, unchanged True
+session 6: rows 3844, cpu 821s, unchanged True
+session 6: rows 3863, cpu 862s, unchanged True
+session 7: rows 4420, cpu 997s, unchanged True
+session 7: rows 4372, cpu 1007s, unchanged True
+session 7: rows 4396, cpu 1017s, unchanged True
+session 7: rows 4412, cpu 1064s, unchanged True
+session 8: rows 4975, cpu 1219s, unchanged True
+session 8: rows 4926, cpu 1229s, unchanged True
+session 8: rows 4943, cpu 1239s, unchanged True
+session 8: rows 4961, cpu 1286s, unchanged True
+session 9: rows 5525, cpu 1454s, unchanged True
+session 9: rows 5470, cpu 1465s, unchanged True
+session 9: rows 5490, cpu 1475s, unchanged True
+session 9: rows 5515, cpu 1520s, unchanged True
+session 10: rows 6085, cpu 1709s, unchanged True
+session 10: rows 6014, cpu 1725s, unchanged True
+session 10: rows 6037, cpu 1734s, unchanged True
+session 10: rows 6069, cpu 1777s, unchanged True
+session 11: rows 6635, cpu 1983s, unchanged True
+session 11: rows 6558, cpu 2001s, unchanged True
+session 11: rows 6594, cpu 2010s, unchanged True
+session 11: rows 6628, cpu 2050s, unchanged True
+session 12: rows 7185, cpu 2278s, unchanged True
+session 12: rows 7102, cpu 2292s, unchanged True
+session 12: rows 7146, cpu 2313s, unchanged True
+session 12: rows 7177, cpu 2345s, unchanged True
+session 13: rows 7740, cpu 2593s, unchanged True
+session 13: rows 7646, cpu 2600s, unchanged True
+session 13: rows 7693, cpu 2625s, unchanged True
+session 13: rows 7726, cpu 2664s, unchanged True
+session 14: rows 8290, cpu 2922s, unchanged True
+session 14: rows 8200, cpu 2928s, unchanged True
+session 14: rows 8245, cpu 2964s, unchanged True
+session 14: rows 8275, cpu 3001s, unchanged True
+session 15: rows 8880, cpu 3272s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_004)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_005)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_006)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_007)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_008)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_009)
+session 15: rows 8784, cpu 3281s, unchanged True
+session 15: rows 8832, cpu 3330s, unchanged True
+session 15: rows 8864, cpu 3358s, unchanged True
+lives: kept 0, new 4, not started 6
+=== piece end 2026-11-03T03:09:44Z exit 0; main 30/30, shuffle 4/10
+=== piece 2026-11-03T03:09:58Z workers 4 edition /home/user/shared-curriculum/exam/v2_shuffle (main answers so far 30)
+edition edition generator gen-v2 lives 10 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 4
+session 0: rows 546, cpu 53s, unchanged True
+session 0: rows 550, cpu 57s, unchanged True
+session 0: rows 548, cpu 57s, unchanged True
+session 0: rows 545, cpu 61s, unchanged True
+session 1: rows 1102, cpu 116s, unchanged True
+session 1: rows 1101, cpu 122s, unchanged True
+session 1: rows 1100, cpu 125s, unchanged True
+session 1: rows 1095, cpu 154s, unchanged True
+session 2: rows 1653, cpu 203s, unchanged True
+session 2: rows 1650, cpu 212s, unchanged True
+session 2: rows 1649, cpu 215s, unchanged True
+session 2: rows 1640, cpu 258s, unchanged True
+session 3: rows 2199, cpu 312s, unchanged True
+session 3: rows 2207, cpu 321s, unchanged True
+session 3: rows 2205, cpu 326s, unchanged True
+session 3: rows 2190, cpu 389s, unchanged True
+session 4: rows 2750, cpu 438s, unchanged True
+session 4: rows 2760, cpu 447s, unchanged True
+session 4: rows 2755, cpu 449s, unchanged True
+session 4: rows 2735, cpu 540s, unchanged True
+session 5: rows 3296, cpu 582s, unchanged True
+session 5: rows 3310, cpu 599s, unchanged True
+session 5: rows 3308, cpu 602s, unchanged True
+session 5: rows 3285, cpu 704s, unchanged True
+session 6: rows 3842, cpu 756s, unchanged True
+session 6: rows 3856, cpu 757s, unchanged True
+session 6: rows 3860, cpu 762s, unchanged True
+session 6: rows 3835, cpu 892s, unchanged True
+session 7: rows 4388, cpu 940s, unchanged True
+session 7: rows 4404, cpu 945s, unchanged True
+session 7: rows 4420, cpu 952s, unchanged True
+session 7: rows 4380, cpu 1094s, unchanged True
+session 8: rows 4939, cpu 1149s, unchanged True
+session 8: rows 4952, cpu 1153s, unchanged True
+session 8: rows 4970, cpu 1163s, unchanged True
+session 8: rows 4930, cpu 1322s, unchanged True
+session 9: rows 5490, cpu 1374s, unchanged True
+session 9: rows 5505, cpu 1375s, unchanged True
+session 9: rows 5530, cpu 1398s, unchanged True
+session 9: rows 5475, cpu 1568s, unchanged True
+session 10: rows 6046, cpu 1613s, unchanged True
+session 10: rows 6053, cpu 1612s, unchanged True
+session 10: rows 6080, cpu 1647s, unchanged True
+session 10: rows 6035, cpu 1826s, unchanged True
+session 11: rows 6592, cpu 1870s, unchanged True
+session 11: rows 6611, cpu 1900s, unchanged True
+session 11: rows 6630, cpu 1918s, unchanged True
+session 11: rows 6580, cpu 2107s, unchanged True
+session 12: rows 7138, cpu 2181s, unchanged True
+session 12: rows 7159, cpu 2179s, unchanged True
+session 12: rows 7180, cpu 2239s, unchanged True
+session 12: rows 7125, cpu 2408s, unchanged True
+session 13: rows 7707, cpu 2476s, unchanged True
+session 13: rows 7684, cpu 2484s, unchanged True
+session 13: rows 7740, cpu 2582s, unchanged True
+session 13: rows 7670, cpu 2736s, unchanged True
+session 14: rows 8260, cpu 2790s, unchanged True
+session 14: rows 8230, cpu 2807s, unchanged True
+session 14: rows 8290, cpu 2909s, unchanged True
+session 14: rows 8215, cpu 3089s, unchanged True
+session 15: rows 8848, cpu 3178s, unchanged True
+PIECE DEADLINE: no new exam life after the piece's deadline (life_008)
+PIECE DEADLINE: no new exam life after the piece's deadline (life_009)
+session 15: rows 8816, cpu 3188s, unchanged True
+session 15: rows 8880, cpu 3258s, unchanged True
+session 15: rows 8800, cpu 3506s, unchanged True
+lives: kept 4, new 4, not started 2
+=== piece end 2026-11-03T04:08:58Z exit 0; main 30/30, shuffle 8/10
+=== piece 2026-11-03T04:09:14Z workers 4 edition /home/user/shared-curriculum/exam/v2_shuffle (main answers so far 30)
+edition edition generator gen-v2 lives 10 seed_sha256 935916164661; Dami fingerprint e94db3823e0b; conv-v1 conv-v1; smoke False; sessions all; workers 4
+session 0: rows 548, cpu 58s, unchanged True
+session 0: rows 545, cpu 66s, unchanged True
+session 1: rows 1096, cpu 125s, unchanged True
+session 1: rows 1095, cpu 149s, unchanged True
+session 2: rows 1649, cpu 226s, unchanged True
+session 2: rows 1640, cpu 259s, unchanged True
+session 3: rows 2197, cpu 344s, unchanged True
+session 3: rows 2195, cpu 380s, unchanged True
+session 4: rows 2745, cpu 487s, unchanged True
+session 4: rows 2745, cpu 523s, unchanged True
+session 5: rows 3303, cpu 655s, unchanged True
+session 5: rows 3290, cpu 695s, unchanged True
+session 6: rows 3856, cpu 840s, unchanged True
+session 6: rows 3835, cpu 881s, unchanged True
+session 7: rows 4404, cpu 1046s, unchanged True
+session 7: rows 4380, cpu 1087s, unchanged True
+session 8: rows 4952, cpu 1284s, unchanged True
+session 8: rows 4925, cpu 1319s, unchanged True
+session 9: rows 5505, cpu 1532s, unchanged True
+session 9: rows 5470, cpu 1558s, unchanged True
+session 10: rows 6058, cpu 1783s, unchanged True
+session 10: rows 6015, cpu 1812s, unchanged True
+session 11: rows 6606, cpu 2054s, unchanged True
+session 11: rows 6570, cpu 2083s, unchanged True
+session 12: rows 7154, cpu 2349s, unchanged True
+session 12: rows 7120, cpu 2377s, unchanged True
+session 13: rows 7707, cpu 2663s, unchanged True
+session 13: rows 7665, cpu 2692s, unchanged True
+session 14: rows 8260, cpu 2995s, unchanged True
+session 14: rows 8215, cpu 3057s, unchanged True
+session 15: rows 8848, cpu 3352s, unchanged True
+session 15: rows 8800, cpu 3455s, unchanged True
+lives: kept 8, new 2, not started 0
+life_000: rows 8832/8832 keys_match True unchanged True rehearse 6 recall 0.9993 cpu 3330s peak 2.52 GB
+life_001: rows 8864/8864 keys_match True unchanged True rehearse 4 recall 0.9998 cpu 3358s peak 2.64 GB
+life_002: rows 8784/8784 keys_match True unchanged True rehearse 4 recall 0.9972 cpu 3281s peak 2.39 GB
+life_003: rows 8880/8880 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3273s peak 2.40 GB
+life_004: rows 8848/8848 keys_match True unchanged True rehearse 5 recall 0.9990 cpu 3178s peak 2.48 GB
+life_005: rows 8800/8800 keys_match True unchanged True rehearse 6 recall 0.9993 cpu 3506s peak 2.48 GB
+life_006: rows 8816/8816 keys_match True unchanged True rehearse 3 recall 0.9997 cpu 3188s peak 2.53 GB
+life_007: rows 8880/8880 keys_match True unchanged True rehearse 4 recall 0.9993 cpu 3258s peak 2.40 GB
+life_008: rows 8800/8800 keys_match True unchanged True rehearse 4 recall 0.9990 cpu 3455s peak 2.37 GB
+life_009: rows 8848/8848 keys_match True unchanged True rehearse 3 recall 1.0000 cpu 3353s peak 2.42 GB
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/shared-curriculum/exam/grade.py", line 311, in <module>
+    results[name] = grade(a.edition, d, ro)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/shared-curriculum/exam/grade.py", line 95, in grade
+    keys = load(os.path.join(edition, "keys", f"{life}.jsonl"))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/shared-curriculum/exam/grade.py", line 48, in load
+    with open(path, encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/shared-curriculum/exam/v2_shuffle/keys/life_000.jsonl'
+
+grader exit 1
+=== piece end 2026-11-03T05:07:24Z exit 0; main 30/30, shuffle 10/10

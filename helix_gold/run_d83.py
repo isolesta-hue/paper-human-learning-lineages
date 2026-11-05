@@ -76,7 +76,11 @@ if __name__ == "__main__":
     tasks = ([(sd, COND[x](w_)) for sd in seeds for x in ("AU", "FU") for w_ in P.FIT] +
              [(sd, COND[x](w_)) for sd in ref_seeds for x in ("QU", "SU") for w_ in P.FIT] +
              [(sd, COND[x](w_)) for x in ("F", "AG") for w_ in P.FIT for sd in seeds])
-    out = dict(zip(tasks, RL.map_lives(tasks, workers)))
+    res = RL.map_lives(tasks, workers)
+    if any(r is None for r in res):            # a queue piece ended at its deadline (as run_d82.py): no table yet
+        print(f"PIECE DEADLINE: {sum(r is not None for r in res)} of {len(res)} lives ready -- no table", flush=True)
+        sys.exit(0)
+    out = dict(zip(tasks, res))
     print(f"=== D83 (1) usefulness gate: ALL+useful / FIT+useful vs FIT, {n_seeds} seeds (development test) ===")
     print("flag check: no collision")
     for w_ in P.FIT:

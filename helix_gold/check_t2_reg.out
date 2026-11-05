@@ -1,0 +1,6 @@
+OFF bell GB seed 0: every common key equal
+OFF relation GT0 seed 1: every common key equal
+OFF @sp FULL seed 0: every common key equal
+OFF @when W94 seed 1: every common key equal
+OFF T1 GTS (+timeline v1) seed 1: every common key equal
+REGRESSION PASS

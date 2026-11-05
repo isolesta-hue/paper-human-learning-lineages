@@ -1,0 +1,11 @@
+=== falling-container stories in the current worlds (world records only) ===
+  ascii-grav seed 0: particles {'eodi': 276, 'eseo': 350, 'ga': 488, 'go': 276}; longest move 4 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-grav seed 1: particles {'eodi': 276, 'eseo': 352, 'ga': 490, 'go': 276}; longest move 4 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-grav seed 2: particles {'eodi': 276, 'eseo': 352, 'ga': 490, 'go': 276}; longest move 4 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-contain seed 0: particles {'ane': 46, 'eodi': 230, 'eseo': 350, 'ga': 442, 'go': 230, 'yeope': 46}; longest move 1 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-contain seed 1: particles {'ane': 46, 'eodi': 230, 'eseo': 352, 'ga': 444, 'go': 230, 'yeope': 46}; longest move 1 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-contain seed 2: particles {'ane': 46, 'eodi': 230, 'eseo': 352, 'ga': 444, 'go': 230, 'yeope': 46}; longest move 1 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-sp seed 0: particles {'ane': 92, 'arae': 46, 'eodi': 230, 'eseo': 350, 'ga': 626, 'go': 414, 'wi': 46, 'yeope': 92}; longest move 1 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-sp seed 1: particles {'ane': 92, 'arae': 46, 'eodi': 230, 'eseo': 352, 'ga': 628, 'go': 414, 'wi': 46, 'yeope': 92}; longest move 1 cells; stories with a 2+ cell move and a relation particle: 0
+  ascii-sp seed 2: particles {'ane': 92, 'arae': 46, 'eodi': 230, 'eseo': 352, 'ga': 628, 'go': 414, 'wi': 46, 'yeope': 92}; longest move 1 cells; stories with a 2+ cell move and a relation particle: 0
+exit 0

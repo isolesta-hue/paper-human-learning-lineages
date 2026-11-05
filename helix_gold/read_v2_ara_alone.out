@@ -1,0 +1,75 @@
+== R1 / R2: v2 - v1 per group (bootstrap over lives, unpaired); late = sessions 13-16 ('every' items)
+R1        C0 name (box)                                           v1 0.071 v2 0.117 d +0.046 [-0.021, +0.115] not told apart  late v1 0.093 v2 0.098 units 120/120 chance 0.038
+R1        C0 name (person)                                        v1 0.000 v2 0.004 d +0.004 [+0.000, +0.013] same            late v1 0.000 v2 0.003 units 120/120 chance 0.038
+R1        C0 name (thing)                                         v1 0.368 v2 0.422 d +0.054 [-0.015, +0.121] not told apart  late v1 0.343 v2 0.388 units 480/480 chance 0.038
+R1        C0 particle (direction)                                 v1 0.979 v2 0.963 d -0.017 [-0.054, +0.017] not told apart  late v1 0.975 v2 0.941 units 59/60 chance 0.125
+R1        C0 particle (object)                                    v1 0.983 v2 0.996 d +0.013 [-0.004, +0.029] same            late v1 0.975 v2 0.992 units 58/60 chance 0.125
+R1        C0 particle (subject)                                   v1 0.996 v2 0.979 d -0.017 [-0.058, +0.008] not told apart  late v1 0.983 v2 0.994 units 58/60 chance 0.125
+R1        C1 new combination what                                 v1 0.453 v2 0.514 d +0.061 [+0.001, +0.124] MOVED           late v1 0.476 v2 0.480 units 720/720 chance 0.359
+R2        C1 new combination where                                v1 0.043 v2 0.043 d +0.001 [-0.024, +0.027] same            late v1 0.043 v2 0.038 units 230/234 chance 0.040
+R2        C1 new combination where (order)                        v1 0.091 v2 0.040 d -0.042 [-0.115, +0.028] not told apart  late v1 0.054 v2 0.046 units 69/80 chance 0.040
+R1        C1 new combination who                                  v1 0.564 v2 0.585 d +0.021 [-0.050, +0.092] not told apart  late v1 0.561 v2 0.576 units 96/102 chance 0.492
+R1-report C2 new word name [end x1]                               v1 0.017 v2 0.000 d -0.017 [-0.050, +0.000] same            late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [end x2]                               v1 0.025 v2 0.000 d -0.025 [-0.067, +0.000] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [end x4]                               v1 0.000 v2 0.025 d +0.025 [+0.000, +0.067] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [end x8]                               v1 0.075 v2 0.050 d -0.025 [-0.100, +0.050] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x1]                       v1 0.025 v2 0.017 d -0.008 [-0.058, +0.042] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x2]                       v1 0.033 v2 0.017 d -0.017 [-0.067, +0.033] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x4]                       v1 0.075 v2 0.058 d -0.017 [-0.092, +0.058] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x8]                       v1 0.158 v2 0.183 d +0.025 [-0.117, +0.167] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word which [end x1]                              v1 0.344 v2 0.361 d +0.017 [-0.111, +0.139] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [end x2]                              v1 0.350 v2 0.300 d -0.050 [-0.161, +0.061] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [end x4]                              v1 0.333 v2 0.322 d -0.011 [-0.117, +0.094] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [end x8]                              v1 0.394 v2 0.439 d +0.044 [-0.089, +0.172] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1        C2 new word which [right after x1]                      v1 0.372 v2 0.389 d +0.017 [-0.117, +0.150] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [right after x2]                      v1 0.356 v2 0.300 d -0.056 [-0.183, +0.072] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [right after x4]                      v1 0.439 v2 0.478 d +0.039 [-0.072, +0.150] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [right after x8]                      v1 0.433 v2 0.461 d +0.028 [-0.089, +0.144] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C3 next number (report only)                            v1 0.056 v2 0.054 d -0.002 [-0.024, +0.020] same            late v1 0.057 v2 0.058 units 540/540 chance 0.100
+R1        C3 number -> scene                                      v1 0.283 v2 0.252 d -0.032 [-0.065, +0.003] not told apart  late v1 0.273 v2 0.247 units 120/120 chance 0.250
+R1        C3 scene -> number                                      v1 0.096 v2 0.102 d +0.006 [-0.010, +0.022] same            late v1 0.098 v2 0.103 units 600/600 chance 0.100
+R1        C4 box emptied (possible vs impossible)                 v1 0.566 v2 0.558 d -0.007 [-0.053, +0.039] not told apart  late v1 0.562 v2 0.570 units 60/60 chance 0.500
+R1-report C4 how many inside [taught]                             v1 0.300 v2 0.283 d -0.017 [-0.083, +0.046] not told apart  late v1 0.281 v2 0.271 units 178/172 chance 0.100
+R1        C4 how many inside [untaught]                           v1 0.129 v2 0.119 d -0.010 [-0.040, +0.021] same            late v1 0.125 v2 0.121 units 395/386 chance 0.100
+R1        C5 cross-language what                                  v1 0.444 v2 0.431 d -0.012 [-0.083, +0.060] not told apart  late v1 0.427 v2 0.417 units 480/480 chance 0.364
+R2        C5 cross-language where                                 v1 0.045 v2 0.030 d -0.012 [-0.060, +0.030] not told apart  late v1 0.029 v2 0.037 units 167/175 chance 0.040
+R2        C5 cross-language where (order)                         v1 0.043 v2 0.043 d -0.003 [-0.072, +0.067] not told apart  late v1 0.055 v2 0.044 units 78/76 chance 0.040
+R1        C5 cross-language who                                   v1 0.567 v2 0.579 d +0.013 [-0.050, +0.077] not told apart  late v1 0.564 v2 0.576 units 119/120 chance 0.485
+R1        C6 contact pair                                         v1 0.444 v2 0.528 d +0.083 [-0.028, +0.194] not told apart  late v1 0.475 v2 0.512 units 59/57 chance 0.500
+R1-report C6 contact pair [novel]                                 v1 0.489 v2 0.444 d -0.044 [-0.133, +0.044] not told apart  late v1 0.446 v2 0.457 units 59/60 chance 0.500
+R1        C6 contact prediction                                   v1 0.444 v2 0.528 d +0.083 [-0.028, +0.194] not told apart  late v1 0.474 v2 0.510 units 80/84 chance 0.333
+R1-report C6 contact prediction [novel]                           v1 0.461 v2 0.417 d -0.044 [-0.139, +0.044] not told apart  late v1 0.408 v2 0.425 units 80/85 chance 0.333
+R1        C6 permanence pair                                      v1 0.933 v2 0.928 d -0.006 [-0.061, +0.050] not told apart  late v1 0.929 v2 0.922 units 59/59 chance 0.500
+R1-report C6 permanence pair [novel]                              v1 0.989 v2 0.961 d -0.028 [-0.056, +0.000] not told apart  late v1 0.956 v2 0.956 units 60/60 chance 0.500
+R1        C6 permanence prediction                                v1 0.472 v2 0.411 d -0.061 [-0.172, +0.050] not told apart  late v1 0.451 v2 0.353 units 84/78 chance 0.333
+R1-report C6 permanence prediction [novel]                        v1 0.983 v2 0.944 d -0.039 [-0.078, -0.006] not told apart  late v1 0.940 v2 0.926 units 82/84 chance 0.333
+R1-report C6 solidity pair                                        v1 1.000 v2 0.994 d -0.006 [-0.017, +0.000] same            late v1 0.999 v2 0.999 units 59/60 chance 0.500
+R1-report C6 solidity pair [novel]                                v1 0.994 v2 0.967 d -0.028 [-0.061, +0.000] not told apart  late v1 0.982 v2 0.967 units 60/58 chance 0.500
+R1-report C6 solidity prediction                                  v1 0.972 v2 0.961 d -0.011 [-0.044, +0.022] same            late v1 0.968 v2 0.968 units 82/82 chance 0.333
+R1-report C6 solidity prediction [novel]                          v1 0.800 v2 0.867 d +0.067 [-0.033, +0.167] not told apart  late v1 0.785 v2 0.853 units 87/85 chance 0.333
+R1        C6 support pair                                         v1 0.994 v2 0.994 d -0.000 [-0.017, +0.017] same            late v1 0.990 v2 0.994 units 60/60 chance 0.500
+R1-report C6 support pair [novel]                                 v1 0.956 v2 0.900 d -0.056 [-0.117, +0.006] not told apart  late v1 0.925 v2 0.926 units 58/59 chance 0.500
+R1        C6 support prediction                                   v1 0.850 v2 0.822 d -0.028 [-0.117, +0.056] not told apart  late v1 0.807 v2 0.790 units 83/82 chance 0.333
+R1-report C6 support prediction [novel]                           v1 0.550 v2 0.439 d -0.111 [-0.233, +0.011] not told apart  late v1 0.474 v2 0.382 units 83/84 chance 0.333
+R1        C7 story what                                           v1 0.420 v2 0.396 d -0.027 [-0.108, +0.054] not told apart  late v1 0.402 v2 0.394 units 276/280 chance 0.333
+R1-report C7 story when                                           v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 103/101 chance 0.359
+R1-report C7 story when (order)                                   v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 17/31 chance 0.287
+R2        C7 story where                                          v1 0.013 v2 0.048 d +0.040 [-0.029, +0.115] not told apart  late v1 0.034 v2 0.065 units 71/73 chance 0.040
+R2        C7 story where (order)                                  v1 0.052 v2 0.057 d -0.003 [-0.047, +0.043] same            late v1 0.066 v2 0.042 units 148/157 chance 0.040
+R1        C7 story who                                            v1 0.557 v2 0.636 d +0.080 [-0.010, +0.166] not told apart  late v1 0.582 v2 0.618 units 115/108 chance 0.500
+R1-report C7 story who (order)                                    v1 0.724 v2 0.400 d -0.308 [-0.592, -0.008] MOVED           late v1 0.648 v2 0.422 units 28/19 chance 0.500
+R2        C8 where before [long]                                  v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 58/63 chance 0.040
+R2        C8 where before [long] (order)                          v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 138/127 chance 0.040
+R2        C8 where before [normal]                                v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 55/53 chance 0.040
+R2        C8 where before [normal] (order)                        v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 129/123 chance 0.040
+R2        C8 where now [long]                                     v1 0.062 v2 0.088 d +0.049 [-0.040, +0.154] not told apart  late v1 0.043 v2 0.101 units 59/65 chance 0.040
+R2        C8 where now [long] (order)                             v1 0.080 v2 0.087 d +0.016 [-0.041, +0.077] not told apart  late v1 0.100 v2 0.082 units 135/137 chance 0.040
+R2        C8 where now [normal]                                   v1 0.046 v2 0.083 d +0.032 [-0.042, +0.108] not told apart  late v1 0.070 v2 0.065 units 60/56 chance 0.040
+R2        C8 where now [normal] (order)                           v1 0.097 v2 0.067 d -0.031 [-0.093, +0.027] not told apart  late v1 0.085 v2 0.072 units 142/143 chance 0.040
+R1        C9 event -> word                                        v1 0.500 v2 0.496 d -0.004 [-0.037, +0.025] same            late v1 0.497 v2 0.494 units 120/120 chance 0.250
+R1        C9 scene -> word                                        v1 0.327 v2 0.446 d +0.108 [+0.019, +0.200] MOVED           late v1 0.346 v2 0.443 units 109/109 chance 0.250
+R1-report C9 scene -> word (order)                                v1 0.329 v2 0.287 d -0.058 [-0.150, +0.033] not told apart  late v1 0.319 v2 0.290 units 111/115 chance 0.250
+R1        C9 word -> scene                                        v1 0.519 v2 0.461 d -0.072 [-0.191, +0.051] not told apart  late v1 0.478 v2 0.453 units 81/78 chance 0.333
+R1-report C9 word -> scene (order)                                v1 0.391 v2 0.446 d +0.043 [-0.053, +0.139] not told apart  late v1 0.408 v2 0.432 units 78/85 chance 0.333
+prediction 1 (no untargeted judgement group moves): WRONG: C1 new combination what; C9 scene -> word
+prediction 3 (every C8 group below 0.15): holds

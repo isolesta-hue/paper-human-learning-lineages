@@ -1,0 +1,27 @@
+=== D89: play (self-chosen acts) vs equal passive experience on @d72next, 10 seeds ===
+flag check: no collision ("+play" inside "+playrand" and "+playshuf" intended)
+WORLD check: ok
+END pooled: P 0.817 | H 0.589 | R 0.676 | NB 0.541
+M1 P - H pooled END +0.228 [+0.149, +0.306] (9:1, p = 0.0215) -> 판정 안 남
+M2 P - R pooled END +0.141 [+0.024, +0.259] (7:2, p = 0.1797) -> 판정 안 남
+M3 R - H pooled END +0.086 (6:3, p = 0.5078)
+DENS 1: P 1.000 (made 1.0, first session 4.6) | H 1.000 (made 1.0, first session 5.4) | R 1.000 (made 1.0, first session 6.2) | NB 1.000 (made 1.0, first session 7.3)
+DENS 2: P 1.000 (made 1.0, first session 7.5) | H 1.000 (made 1.0, first session 10.9) | R 1.000 (made 1.0, first session 11.1) | NB 1.000 (made 1.0, first session 12.4)
+DENS 4: P 1.000 (made 1.0, first session 11.8) | H 0.272 (made 0.2, first session 15.0) | R 0.626 (made 0.6, first session 14.8) | NB 0.087 (made 0.0, first session nan)
+DENS 8: P 0.268 (made 0.2, first session 14.5) | H 0.086 (made 0.0, first session nan) | R 0.077 (made 0.0, first session nan) | NB 0.075 (made 0.0, first session nan)
+R12 P: k 0: 0.107 (65) | k 1: 0.088 (103) | k 2: 0.113 (109) | k 3-4: 0.536 (117) | k 5-8: 0.973 (102) | k 9-16: 1.000 (76) | k 17+: 1.000 (40) | line at k >= 5; (a) +0.567 (10:0) (b) +0.695 (10:0) -> 배움
+R12 H: k 0: 0.095 (65) | k 1: 0.098 (103) | k 2: 0.080 (109) | k 3-4: 0.100 (117) | k 5-8: 0.658 (102) | k 9-16: 1.000 (76) | k 17+: 1.000 (40) | line at k >= 9; (a) +0.339 (10:0) (b) +0.485 (10:0) -> 배움
+R12 R: k 0: 0.089 (65) | k 1: 0.093 (103) | k 2: 0.078 (109) | k 3-4: 0.094 (117) | k 5-8: 0.657 (102) | k 9-16: 1.000 (76) | k 17+: 1.000 (40) | line at k >= 9; (a) +0.426 (10:0) (b) +0.581 (10:0) -> 배움
+R12 NB: k 0: 0.114 (65) | k 1: 0.091 (103) | k 2: 0.084 (109) | k 3-4: 0.091 (117) | k 5-8: 0.320 (102) | k 9-16: 1.000 (76) | k 17+: 1.000 (40) | line at k >= 9; (a) +0.291 (10:0) (b) +0.415 (10:0) -> 배움
+MECH P: acts 46.0 (bells 19.9, skipped 0.0, up answers 19.9); END bell branches 3.20, false 0.00, residuals 222
+MECH H: acts 46.0 (bells 11.7, skipped 0.0, up answers 11.7); END bell branches 2.20, false 0.00, residuals 222
+MECH R: acts 46.0 (bells 2.6, skipped 0.0, up answers 2.6); END bell branches 2.60, false 0.00, residuals 222
+MECH NB: acts 0.0 (bells 0.0, skipped 0.0, up answers 0.0); END bell branches 2.00, false 0.00, residuals 176
+MECH P bell moments in the record at a first branch: mean 9.2 (of them the world's k 4.0; 32 branches)
+HARM P - NB over 56 END keys: decided down 0 [], up 0 []
+HARM P - H over 56 END keys: decided down 0 [], up 0 []
+REF PS (seeds [0, 1, 2]): pooled END - NB [0.0, 0.018, -0.21]; END bell branches [2.0, 2.0, 1.0]; bell acts [42.0, 42.0, 44.0] -> as expected
+BODY END (world model silent): P 0.081 | H 0.076 | R 0.073 | NB 0.079
+COST CPU per life P 15.7 min vs NB 13.5; peak P 2.49 GB vs NB 2.42
+DECISION (c): M1 판정 안 남, harm [], reference as expected -> report and ask; nothing becomes a default
+exit 0

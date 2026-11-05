@@ -1,0 +1,21 @@
+premise peek both@ascii@d72next+rediscover+chain+wm+wmctx+wmlast+epi seed 0 after session 15 (cut exit 17, 850 s); ordered record 1804 moments; context book on: True
+(1) residual moves (one from, one to, no motion word): 168; lag-1 moment holds the thing's at: 168 by the world tables, 168 by the learner's own positions
+    move clusters after the room sign: [42, 42, 42, 42] (base shares [0.25, 0.25, 0.25, 0.25])
+(2) candidates 298, Bonferroni alpha 3.36e-05; promoted 2
+    bell0 lag1: k 12, top cluster 2 12/12 (base 0.250), p 5.96e-08, promoted True, first passes at k = 8
+    bell0 lag0: no residual
+    bell1 lag1: k 6, top cluster 2 6/6 (base 0.250), p 2.44e-04, promoted False, first passes at k = None
+    bell1 lag0: no residual
+    bell2 lag1: k 21, top cluster 2 21/21 (base 0.250), p 2.27e-13, promoted True, first passes at k = 8
+    bell2 lag0: no residual
+    bell3 lag1: k 3, top cluster 2 3/3 (base 0.250), p 1.56e-02, promoted False, first passes at k = None
+    bell3 lag0: no residual
+    false branches (promoted, not a bell): 0 []
+(3) residuals with a promoted lag-1 cause: 33; the branch lands on the heard next cell: 33
+(4) residual moves in the heard material of other worlds (seed 0, world tables)
+    ascii: 0
+    ascii-d72chain: 0
+    ascii-d72cat: 0
+    ascii-ten: 0
+    ascii-sp: 0
+    ascii-d72next: 176

@@ -1,0 +1,6 @@
+session 0: rows 546, cpu 67s, unchanged True
+session 1: rows 1097, cpu 131s, unchanged True
+session 0: rows 546, cpu 61s, unchanged True
+session 1: rows 1097, cpu 130s, unchanged True
+rows 1097 1097 new code == fingerprinted code (09a331ed9c14): True
+exit 0

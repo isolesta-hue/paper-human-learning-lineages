@@ -1,0 +1,33 @@
+=== run_d49 T0 piece 2026-11-03T05:15:27Z
+FLAGS (실-6): +evdeg / +evfull against 163 quoted names, both ways: clean
+SP: old both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen@askback
+    new both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evdeg@askback
+GRAV: old both@ascii@grav+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen@askback
+      new both@ascii@grav+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evdeg@askback
+LIFE LOST (D57): task (2, 'both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evdeg@askback') -- its process ended with exit code -9 (killed by a signal -- e.g. the kernel's out-of-memory kill)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@grav+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen@askback)
+Traceback (most recent call last):
+  File "/home/user/recursive-improvement-experiment/run_d49.py", line 118, in <module>
+    main()
+  File "/home/user/recursive-improvement-experiment/run_d49.py", line 100, in main
+    res = RL.map_lives(tasks, workers)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/recursive-improvement-experiment/run_long.py", line 2560, in map_lives
+    raise RuntimeError(f"D57: {len(lost)} task(s) lost by dead workers: {lost}; the finished lives are cached -- "
+RuntimeError: D57: 1 task(s) lost by dead workers: [(2, 'both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evdeg@askback')]; the finished lives are cached -- rerun the step (it skips them)
+=== end 2026-11-03T06:51:48Z exit 0
+=== run_d49 T0 piece 2 (rerun: 1 life lost to the kernel's out-of-memory kill at ~05:58:44Z -- 4 workers, ~14 GB container limit, the new conditions' gate guess 2 GB vs a ~3.8 GB peak; 2 lives left, 2 workers) 2026-11-03T06:53:28Z
+FLAGS (실-6): +evdeg / +evfull against 163 quoted names, both ways: clean
+SP: old both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen@askback
+    new both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evdeg@askback
+GRAV: old both@ascii@grav+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen@askback
+      new both@ascii@grav+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evdeg@askback
+D11 resume: session 16/16 on
+T0 SP seed 0: 3361 key values compared, differing 0; keys only old none, only new none -> SAME
+T0 SP seed 1: 3263 key values compared, differing 0; keys only old none, only new none -> SAME
+T0 SP seed 2: 3312 key values compared, differing 0; keys only old none, only new none -> SAME
+T0 GRAV seed 0: 2976 key values compared, differing 0; keys only old none, only new none -> SAME
+T0 GRAV seed 1: 2926 key values compared, differing 0; keys only old none, only new none -> SAME
+T0 GRAV seed 2: 2951 key values compared, differing 0; keys only old none, only new none -> SAME
+T0: PASS
+=== end 2026-11-03T07:27:26Z exit 0

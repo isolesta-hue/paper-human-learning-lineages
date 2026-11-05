@@ -1,0 +1,1 @@
+{"rows": 8784, "due": 8784, "keys_match": true, "unchanged_while_answering": true, "rehearse_rounds": 4, "rehearse_recall": 0.9972486243121561, "cpu_s": 3902.6, "V": 4023, "items": 624, "life": "life_002", "seed": 2, "smoke": false, "wall_s": 3967.4, "max_settings": null, "host": "vm", "peak_rss_gb": 2.4117164611816406}

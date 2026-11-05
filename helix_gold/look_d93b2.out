@@ -1,0 +1,20 @@
+=== D93 (b) partner 2 x 2s -- read-only look after the table (decides nothing) ===
+--- BELL seed 0: pair (wmctx, branch); 16 sessions
+  (1) FULL - branch vs FULL - wmctx - branch: common keys differing in any session none; keys only in FULL - branch: ['use wmctx changed', 'use wmctx forms', 'use wmctx net', 'use wmctx said rows', 'use wmctx says in']; only in FULL - wmctx - branch: none
+  (2) wmctx's counters in FULL - branch (max over sessions): changed 0, forms 0, says in 0, said rows 0 | in FULL at END: changed 19, forms 2, says in 2, said rows 69160
+--- BELL seed 1: pair (wmctx, branch); 16 sessions
+  (1) FULL - branch vs FULL - wmctx - branch: common keys differing in any session none; keys only in FULL - branch: ['use wmctx changed', 'use wmctx forms', 'use wmctx net', 'use wmctx said rows', 'use wmctx says in']; only in FULL - wmctx - branch: none
+  (2) wmctx's counters in FULL - branch (max over sessions): changed 0, forms 0, says in 0, said rows 0 | in FULL at END: changed 19, forms 2, says in 2, said rows 69231
+--- BELL seed 2: pair (wmctx, branch); 16 sessions
+  (1) FULL - branch vs FULL - wmctx - branch: common keys differing in any session none; keys only in FULL - branch: ['use wmctx changed', 'use wmctx forms', 'use wmctx net', 'use wmctx said rows', 'use wmctx says in']; only in FULL - wmctx - branch: none
+  (2) wmctx's counters in FULL - branch (max over sessions): changed 0, forms 0, says in 0, said rows 0 | in FULL at END: changed 19, forms 2, says in 2, said rows 69252
+--- SP seed 0: pair (contain, track); 16 sessions
+  (1) FULL - track vs FULL - contain - track: common keys differing in any session none; keys only in FULL - track: ['use contain changed', 'use contain forms', 'use contain net', 'use contain said rows', 'use contain says in']; only in FULL - contain - track: none
+  (2) contain's counters in FULL - track (max over sessions): changed 0, forms 0, says in 0, said rows 0 | in FULL at END: changed 46, forms 1, says in 1, said rows 227467
+--- SP seed 1: pair (contain, track); 16 sessions
+  (1) FULL - track vs FULL - contain - track: common keys differing in any session none; keys only in FULL - track: ['use contain changed', 'use contain forms', 'use contain net', 'use contain said rows', 'use contain says in']; only in FULL - contain - track: none
+  (2) contain's counters in FULL - track (max over sessions): changed 0, forms 0, says in 0, said rows 0 | in FULL at END: changed 46, forms 1, says in 1, said rows 216277
+--- SP seed 2: pair (contain, track); 16 sessions
+  (1) FULL - track vs FULL - contain - track: common keys differing in any session none; keys only in FULL - track: ['use contain changed', 'use contain forms', 'use contain net', 'use contain said rows', 'use contain says in']; only in FULL - contain - track: none
+  (2) contain's counters in FULL - track (max over sessions): changed 0, forms 0, says in 0, said rows 0 | in FULL at END: changed 46, forms 1, says in 1, said rows 218927
+exit 0

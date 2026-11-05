@@ -156,6 +156,27 @@ class World:
                 return True
         return False
 
+    def empty_out(self, c, b):
+        """(gen-v2) person c empties box b: everything inside comes out beside the box -- lowest cells first, the columns
+        nearest the box first, never in the box's column or a person's column; on top of what already stands there."""
+        if b not in self.box or b not in self.pos or not self.inside.get(b):
+            return False
+        bx = self.pos[b][0]
+        cols = [x for x in range(W) if x != bx and not any(self.pos[p][0] == x for p in self.people if p in self.pos)]
+        cells = []
+        for x in cols:
+            y = 0
+            while y < H and self.at(x, y) is not None:
+                y += 1
+            cells += [(x, yy) for yy in range(y, H)]
+        cells.sort(key=lambda p: (p[1], abs(p[0] - bx), p[0]))
+        if len(cells) < len(self.inside[b]):
+            return False
+        for t, cell in zip(self.inside[b], cells):
+            self.pos[t] = cell
+        self.inside[b] = []
+        return True
+
     def relation(self, a, b):
         """the spatial word for a with respect to b (closed-v1): on / under / in / beside, or None."""
         if b in self.box and a in self.inside.get(b, []):

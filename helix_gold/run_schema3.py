@@ -695,6 +695,11 @@ class NormPatternKnowDo(L.KnowDo2):
             # (cell = the row's best + its evidence; no new constant). Finding 124: a product of experts won the stories
             # only because the world model, silent on the calibration items, got an infinite weight when it spoke.
             fired = (wm_t > 0) & (out > -1e8)
+            br_ = getattr(self.wm, "branch_rows", None)
+            if br_ is not None and bool(br_.any()):
+                # D87 section 6 edition 2 ("+branch"): a made branch carries its own answer kind (the "to" cell one moment
+                # on), which the within-moment kind table cannot know -- the rows a branch answered pass the kind gate
+                fired = fired | ((wm_t > 0) & br_.unsqueeze(1))
             lift = torch.where(fired, out.max(1, keepdim=True).values - out + wm_t, torch.zeros_like(out))
             out = out + lift
             self.wm.last_out = wm_t + lift

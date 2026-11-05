@@ -1,0 +1,52 @@
+=== shuffle-edition format check (dev1000, 2 lives; format only, no body learns) ===
+shared HEAD 303f278c0148, clean before: True
+P1 build: exit 0; life_000 (1824, 1777) record (1824, 1777); life_001 (1825, 1777) record (1825, 1777) -> True
+P2 runner's edition check True; label dev1000 (source dev1000); source manifest sha256 recorded True; items/keys identical True; exposure differs True -> True
+P3 life_000: moments 8044 / 8044; elements 4058 / 4058; queries 626 / 626; equal: moments True, names True, first True, lines True, sents True, queries True
+P3 life_001: moments 7868 / 7868; elements 3971 / 3971; queries 619 / 619; equal: moments True, names True, first True, lines True, sents True, queries True
+P3 -> True
+P4 check_conv.py on the source edition: exit 0, ALL CHECKS PASS: True
+   life_000: 1824 exposure lines -> 8044 moments (1824 sentences + 6220 scene lines; line moments not [picture, at]: 0); 626 items; elements 4058 (25 at + boundary + 112 words + 3920 things; first met in the items: 1656)
+     (1) twice the same: True (digest 728051129b6270fa, fresh process 728051129b6270fa)
+     (2) records rebuilt from the moments == the originals: True
+   life_001: 1825 exposure lines -> 7868 moments (1825 sentences + 6043 scene lines; line moments not [picture, at]: 0); 619 items; elements 3971 (25 at + boundary + 112 words + 3833 things; first met in the items: 1644)
+     (1) twice the same: True (digest 805ccc16bd58a83c, fresh process 805ccc16bd58a83c)
+     (2) records rebuilt from the moments == the originals: True
+     (3) oracle body (grader's rule, judged answers; missing 0):
+         blank   1.000 (472/472); chance 0.094 [99%: 0.059, 0.129]
+         slot    1.000 (453/453); chance 0.285 [99%: 0.230, 0.340]
+         choice  1.000 (160/160); chance 0.312 [99%: 0.218, 0.407]
+         pair    1.000 (160/160); chance 0.500 [99%: 0.398, 0.602]
+     (5) answering left the body and the converted world unchanged (oracle): True
+     (4) random body (grader's rule, judged answers; missing 0):
+         blank   0.091 (43/472); chance 0.094 [99%: 0.059, 0.129]
+         slot    0.313 (142/453); chance 0.285 [99%: 0.230, 0.340]
+         choice  0.294 (47/160); chance 0.312 [99%: 0.218, 0.407]
+         pair    0.581 (93/160); chance 0.500 [99%: 0.398, 0.602]
+     (5) answering left the body and the converted world unchanged (random): True
+   ALL CHECKS PASS: True
+P4 check_conv.py on the shuffle edition: exit 0, ALL CHECKS PASS: True
+   life_000: 1824 exposure lines -> 8044 moments (1824 sentences + 6220 scene lines; line moments not [picture, at]: 0); 626 items; elements 4058 (25 at + boundary + 112 words + 3920 things; first met in the items: 1656)
+     (1) twice the same: True (digest 5ffb8f2479e7ff5f, fresh process 5ffb8f2479e7ff5f)
+     (2) records rebuilt from the moments == the originals: True
+   life_001: 1825 exposure lines -> 7868 moments (1825 sentences + 6043 scene lines; line moments not [picture, at]: 0); 619 items; elements 3971 (25 at + boundary + 112 words + 3833 things; first met in the items: 1644)
+     (1) twice the same: True (digest e6381973d823ad57, fresh process e6381973d823ad57)
+     (2) records rebuilt from the moments == the originals: True
+     (3) oracle body (grader's rule, judged answers; missing 0):
+         blank   1.000 (472/472); chance 0.094 [99%: 0.059, 0.129]
+         slot    1.000 (453/453); chance 0.285 [99%: 0.230, 0.340]
+         choice  1.000 (160/160); chance 0.312 [99%: 0.218, 0.407]
+         pair    1.000 (160/160); chance 0.500 [99%: 0.398, 0.602]
+     (5) answering left the body and the converted world unchanged (oracle): True
+     (4) random body (grader's rule, judged answers; missing 0):
+         blank   0.091 (43/472); chance 0.094 [99%: 0.059, 0.129]
+         slot    0.313 (142/453); chance 0.285 [99%: 0.230, 0.340]
+         choice  0.294 (47/160); chance 0.312 [99%: 0.218, 0.407]
+         pair    0.581 (93/160); chance 0.500 [99%: 0.398, 0.602]
+     (5) answering left the body and the converted world unchanged (random): True
+   ALL CHECKS PASS: True
+P4 -> True
+P5 grader --shuffle: exit 0; shuffle-edition block lines: ['== dami on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)'] -> True
+P6 shared HEAD 303f278c0148 (before 303f278c0148), clean after: True -> True
+PASS: True (P1 True, P2 True, P3 True, P4 True, P5 True, P6 True)
+exit 0

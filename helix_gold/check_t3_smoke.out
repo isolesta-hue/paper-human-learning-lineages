@@ -1,0 +1,7 @@
+GEN bell: 2 sessions, 10 'tl' keys, use timeline said rows 0.0, says in 0.0; tl gen bind []
+GEN @sp: 2 sessions, 10 'tl' keys, use timeline said rows 489.0, says in 0.0; tl gen bind []
+GEN @ten: 2 sessions, 10 'tl' keys, use timeline said rows 550.0, says in 0.0; tl gen bind []
+HAND bell: 2 sessions, 8 'tl' keys, use timeline said rows 0.0, says in 0.0; tl gen bind '-'
+HAND @sp: 2 sessions, 8 'tl' keys, use timeline said rows 0.0, says in 0.0; tl gen bind '-'
+HAND @ten: 2 sessions, 8 'tl' keys, use timeline said rows 0.0, says in 0.0; tl gen bind '-'
+SMOKE PASS

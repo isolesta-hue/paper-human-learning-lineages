@@ -31,6 +31,9 @@ def sentence(ev, lex, lang):
                 out += [b, SPATIAL[ev["rel"]]["ko"], particle(b, "location")]
             return out + ["있다"]
         a = _w(lex, ev["c"], "ko")
+        if t == "empty":                    # gen-v2: A가 Y를 V
+            y = _w(lex, ev["b"], "ko")
+            return [a, particle(a, "subject"), y, particle(y, "object"), lex["verbs"][t]["ko"]]
         x = _w(lex, ev["t"], "ko")
         v = lex["verbs"][t]["ko"]
         if t == "go":
@@ -55,6 +58,8 @@ def sentence(ev, lex, lang):
                 out += [SPATIAL[ev["rel"]]["en"], _w(lex, ev["b"], "en")]
             return out
         a = _w(lex, ev["c"], "en")
+        if t == "empty":                    # gen-v2: A V Y
+            return [a, lex["verbs"][t]["en"], _w(lex, ev["b"], "en")]
         x = _w(lex, ev["t"], "en")
         v = lex["verbs"][t]["en"]
         if t == "go":

@@ -1,0 +1,11 @@
+=== D93 ceiling: an ideal reader of the relation world (rel3t), seeds 0-19 ===
+rooms 23 T 12 watching only: true pair -> label counts [(('cause', 'cause or seq'), 20), (('corr', 'corr'), 40), (('mutual', 'mutual'), 40), (('seq', 'mutual'), 20)] | false 0.00 per life
+rooms 46 T 24 watching only: true pair -> label counts [(('cause', 'cause or seq'), 20), (('corr', 'corr'), 40), (('mutual', 'mutual'), 40), (('seq', 'mutual'), 20)] | false 0.00 per life
+rooms 23 T 12 acts 2: right cause 0.25 corr 1.00 mutual 0.05 seq 1.00 | false labels on unrelated pairs 0.00 per life
+rooms 23 T 24 acts 2: right cause 0.35 corr 1.00 mutual 0.00 seq 1.00 | false labels on unrelated pairs 0.00 per life
+rooms 46 T 12 acts 2: right cause 0.90 corr 1.00 mutual 0.75 seq 1.00 | false labels on unrelated pairs 0.00 per life
+rooms 23 T 12 acts 4: right cause 0.75 corr 1.00 mutual 0.55 seq 1.00 | false labels on unrelated pairs 0.00 per life
+rooms 23 T 24 acts 4: right cause 0.90 corr 1.00 mutual 0.80 seq 1.00 | false labels on unrelated pairs 0.00 per life
+rooms 46 T 12 acts 4: right cause 1.00 corr 1.00 mutual 1.00 seq 1.00 | false labels on unrelated pairs 0.00 per life
+rooms 46 T 24 acts 4: right cause 1.00 corr 1.00 mutual 1.00 seq 1.00 | false labels on unrelated pairs 0.00 per life
+exit 0

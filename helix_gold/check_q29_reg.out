@@ -1,0 +1,4 @@
+session 1: keys both 109, differing 0 []; only new 36 (not d72pick: []); only cached 0 []
+session 2: keys both 109, differing 0 []; only new 36 (not d72pick: []); only cached 0 []
+session 3: keys both 109, differing 0 []; only new 36 (not d72pick: []); only cached 0 []
+REGRESSION (keys both have) PASS

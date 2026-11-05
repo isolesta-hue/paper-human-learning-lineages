@@ -1,0 +1,52 @@
+{} seed 0: equal
+{} seed 1: equal
+{} seed 2: equal
+{'d72': 'next'} seed 0: equal
+{'d72': 'next'} seed 1: equal
+{'d72': 'next'} seed 2: equal
+{'d72': 'ice'} seed 0: equal
+{'d72': 'ice'} seed 1: equal
+{'d72': 'ice'} seed 2: equal
+{'d72': 'neg'} seed 0: equal
+{'d72': 'neg'} seed 1: equal
+{'d72': 'neg'} seed 2: equal
+{'d72': 'cat'} seed 0: equal
+{'d72': 'cat'} seed 1: equal
+{'d72': 'cat'} seed 2: equal
+{'d72': 'verb'} seed 0: equal
+{'d72': 'verb'} seed 1: equal
+{'d72': 'verb'} seed 2: equal
+{'d72': 'chain'} seed 0: equal
+{'d72': 'chain'} seed 1: equal
+{'d72': 'chain'} seed 2: equal
+{'d72': 'rel'} seed 0: equal
+{'d72': 'rel'} seed 1: equal
+{'d72': 'rel'} seed 2: equal
+{'d72': 'tick'} seed 0: equal
+{'d72': 'tick'} seed 1: equal
+{'d72': 'tick'} seed 2: equal
+{'korean': True} seed 0: equal
+{'korean': True} seed 1: equal
+{'korean': True} seed 2: equal
+{'scene': True} seed 0: equal
+{'scene': True} seed 1: equal
+{'scene': True} seed 2: equal
+{'seq': True} seed 0: equal
+{'seq': True} seed 1: equal
+{'seq': True} seed 2: equal
+{'nwf': True} seed 0: equal
+{'nwf': True} seed 1: equal
+{'nwf': True} seed 2: equal
+{'multi': True} seed 0: equal
+{'multi': True} seed 1: equal
+{'multi': True} seed 2: equal
+{'when': True} seed 0: equal
+{'when': True} seed 1: equal
+{'when': True} seed 2: equal
+rel -> srel seed 0: elements +GO True; heard equal True; items True (329 story items, prefix moments mean 8.7, max 16)
+rel -> srel seed 1: elements +GO True; heard equal True; items True (354 story items, prefix moments mean 9.4, max 20)
+rel -> srel seed 2: elements +GO True; heard equal True; items True (360 story items, prefix moments mean 9.2, max 19)
+tick -> stick seed 0: elements +GO True; heard equal True; items True (329 story items, prefix moments mean 8.7, max 16)
+tick -> stick seed 1: elements +GO True; heard equal True; items True (354 story items, prefix moments mean 9.4, max 20)
+tick -> stick seed 2: elements +GO True; heard equal True; items True (360 story items, prefix moments mean 9.2, max 19)
+REGRESSION PASS

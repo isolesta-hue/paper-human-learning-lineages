@@ -24,10 +24,15 @@ Judgement (pass lines of STAGE1 edition 2, approved 10-12; ratios by the Wilson 
       sentence, so word overlap answers it);
   C8  where now / where before each >= 0.85; the long stories each >= 0.80;
   C9  all spatial-word items >= 0.90 (pooled; per kind reported).
+Shuffle control (common condition (c); GENERATOR.md 11): the same body's answers on the shuffle edition (exam.shuffle, its
+first 10 lives) are graded the same way; a verdict line "collapses" when the shuffle answers' Wilson 95% UPPER bound is below
+the line's threshold; a criterion's (c) holds when every line of it with items collapses (C2's kept-at-the-end ratio is
+judged through its right-after line). Reported next to the verdicts, never folded into them by the grader.
 Curves: the accuracy of every judged "every" group after each session; start, the exposure sentences heard when it first
 reaches 90% of its end value, end. Comparisons between two answer sets: per life and judged group, the sign test of the
 accuracy differences.
-    python3 -m exam.grade --edition DIR --answers NAME=DIR [NAME=DIR ...] [--report-only FILE] [--out FILE]"""
+    python3 -m exam.grade --edition DIR --answers NAME=DIR [NAME=DIR ...] [--report-only FILE] [--out FILE]
+        [--shuffle-edition DIR --shuffle NAME=DIR ...]   (NAME = the same body's name in --answers)"""
 import argparse
 import json
 import math
@@ -244,6 +249,35 @@ def compare(a, b):
     return out
 
 
+def wilson_upper(k, n, z=1.96):
+    return 1 - wilson_lower(n - k, n, z) if n else float("nan")
+
+
+def collapse(res_shuffle):
+    """per criterion: each verdict line of the shuffle answers (acc, upper bound, threshold, collapsed) and (c) for the
+    criterion."""
+    v, _ = verdicts(res_shuffle)
+    out = {}
+    for c, d in v.items():
+        lines = {}
+        for k, x in d.items():
+            if not isinstance(x, dict) or "line" not in x or "n" not in x or not x["n"]:
+                continue
+            up = wilson_upper(round(x["acc"] * x["n"]), x["n"])
+            lines[k] = {"acc": x["acc"], "upper": up, "n": x["n"], "line": x["line"], "collapsed": bool(up < x["line"])}
+        out[c] = {"lines": lines, "(c) holds": bool(lines) and all(l["collapsed"] for l in lines.values())}
+    return out
+
+
+def show_collapse(name, col):
+    print(f"== {name} on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)")
+    for c, d in col.items():
+        print(f"  criterion {c}: (c) {'holds' if d['(c) holds'] else 'does NOT hold'}")
+        for k, x in d["lines"].items():
+            print(f"     {k}: acc {x['acc']:.3f}, upper {x['upper']:.3f}, n {x['n']}, line {x['line']:.2f}"
+                  f" -> {'collapsed' if x['collapsed'] else 'NOT collapsed'}")
+
+
 def show(name, res):
     v, passed = verdicts(res)
     print(f"== {name}: missing answers {res['missing']}")
@@ -267,6 +301,8 @@ if __name__ == "__main__":
     ap.add_argument("--answers", nargs="+", required=True, help="NAME=DIR")
     ap.add_argument("--report-only")
     ap.add_argument("--out")
+    ap.add_argument("--shuffle-edition")
+    ap.add_argument("--shuffle", nargs="*", default=[], help="NAME=DIR, answers on the shuffle edition")
     a = ap.parse_args()
     ro = json.load(open(a.report_only)) if a.report_only else []
     results = {}
@@ -280,8 +316,17 @@ if __name__ == "__main__":
             print(f"== {names[i]} vs {names[j]} (lives won / lost, sign test p)")
             for g, (w, l, p) in compare(results[names[i]], results[names[j]]).items():
                 print(f"     c{g[0]} {g[1]} {g[2]}: {w}/{l} p={p:.4f}")
+    if a.shuffle and not a.shuffle_edition:
+        ap.error("--shuffle needs --shuffle-edition")
+    cols = {}
+    for spec in a.shuffle:
+        name, d = spec.split("=", 1)
+        cols[name] = collapse(grade(a.shuffle_edition, d, ro))
+        show_collapse(name, cols[name])
     if a.out:
         dump = {n: {"verdicts": verdicts(r)[0], "passed": verdicts(r)[1],
                     "groups": {"|".join(map(str, g)): c for g, c in r["groups"].items()}} for n, r in results.items()}
+        for n, c in cols.items():
+            dump.setdefault(n, {})["shuffle"] = c
         with open(a.out, "w", encoding="utf-8") as f:
             json.dump(dump, f, ensure_ascii=False, indent=1, default=str)

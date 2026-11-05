@@ -1,0 +1,28 @@
+--- @ten AUPJ seed 0: sessions 16, partner added 212, pairs at the end 0
+    use pair contain+track: sessions with it 1
+    story              F 1.000  AU 0.000  AUPJ 1.000
+    story wm fired     F 1.000  AU 0.000  AUPJ 1.000
+    story wm right     F 1.000  AU 0.000  AUPJ 1.000
+    contain in         F 1.000  AU 0.058  AUPJ 1.000
+    contain by         F 1.000  AU 0.304  AUPJ 1.000
+    story body         F nan  AU nan  AUPJ 0.000
+    use bind: net +212 forms 1 says in 1 said rows 238102
+    use track: net +375 forms 3 says in 3 said rows 238102
+    use contain: net +92 forms 1 says in 1 said rows 234240
+    use wmctx: net +0 forms 0 says in 0 said rows 0
+    all-forms share 0.938 (AU 0.931)
+--- @sp AUPJ seed 0: sessions 16, partner added 212, pairs at the end 0
+    use pair contain+track: sessions with it 1
+    story              F 1.000  AU 0.000  AUPJ 1.000
+    story wm fired     F 1.000  AU 0.000  AUPJ 1.000
+    story wm right     F 1.000  AU 0.000  AUPJ 1.000
+    contain in         F 1.000  AU 0.058  AUPJ 1.000
+    contain by         F 1.000  AU 0.261  AUPJ 1.000
+    story body         F nan  AU nan  AUPJ 0.031
+    use bind: net +212 forms 1 says in 1 said rows 230799
+    use track: net +260 forms 2 says in 2 said rows 230799
+    use contain: net +92 forms 1 says in 1 said rows 227467
+    use wmctx: net +0 forms 0 says in 0 said rows 0
+    all-forms share 0.951 (AU 0.947)
+exit 0
+exit 0

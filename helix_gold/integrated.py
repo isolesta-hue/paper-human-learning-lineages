@@ -43,7 +43,8 @@ def build_world(world_name, seed):
         import data_ascii
         return data_ascii.build(seed, scene=world_name == "ascii-scene", scene_shuffle=world_name == "ascii-sceneshuf")
     if world_name in ("ascii-d72cat", "ascii-d72verb", "ascii-d72chain", "ascii-d72neg", "ascii-d72ice",
-                      "ascii-d72next"):   # D72: + a subject
+                      "ascii-d72next", "ascii-d72rel", "ascii-d72tick", "ascii-d72srel", "ascii-d72stick",
+                      "ascii-d72swhen"):   # D72: + a subject (D93: rel / tick; D95: "when" in the story edition)
         import data_ascii
         return data_ascii.build(seed, d72=world_name[len("ascii-d72"):])
     if world_name == "ascii-kor":                   # finding 123: Korean particle stories (sentence -> scene)
@@ -259,12 +260,64 @@ class Learner3:
         self.finish()
         return curves
 
+    def unexpl_observe(self, sents):
+        """D82 second step ("+unexpl", 2026-10-23; D82_DESIGN.md): before a session's new moments enter any memory, every
+        moment holding exactly one arrival cell ("to") is answered from the rest of the moment -- by the whole answer and
+        by the body alone (the world model and the scene part silent) -- and each element of the moment's rest records
+        whether the answer was right (the user's "predict first, compare after"; the tracker's own trust rule). A record
+        only: nothing reads it while learning; run_long.d72_keys reads it when measuring."""
+        import lab2 as L_
+        model, w = self.model, self.w
+        kinds = list(getattr(w, "kinds", []))
+        if "to" not in kinds or getattr(model, "kind_of", None) is None:
+            return
+        k_to, ko = kinds.index("to"), model.kind_of.tolist()
+        items, rests = [], []
+        for sent in sents:
+            tos = [x for x in sent if ko[x] == k_to]
+            if len(tos) != 1 or len(sent) < 2:
+                continue
+            rest = list(sent)
+            rest.remove(tos[0])
+            items.append((rest, tos[0]))
+            rests.append(set(rest))
+        if not items:
+            return
+        cx, truth = L_.items_tensor(items)
+        wm, sc = getattr(model, "wm", None), getattr(model, "scene", None)
+        keep = getattr(wm, "last_out", None) if wm is not None else None
+        with torch.no_grad():
+            right = {"whole": (model.complete(cx).argmax(1) == truth).tolist()}
+            was = getattr(wm, "silent", False) if wm is not None else False
+            if wm is not None:
+                wm.silent = True
+            if sc is not None:
+                model.scene = None
+            try:
+                right["body"] = (model.complete(cx).argmax(1) == truth).tolist()
+            finally:
+                if wm is not None:
+                    wm.silent = was
+                if sc is not None:
+                    model.scene = sc
+        if wm is not None:
+            wm.last_out = keep
+        for name, rs in right.items():
+            rec = model.__dict__.setdefault(f"unexpl_{name}", {})
+            for els, ok in zip(rests, rs):
+                for x in els:
+                    r_ = rec.setdefault(int(x), [0, 0])
+                    r_[0] += int(ok)
+                    r_[1] += 1
+
     def prepare(self, new_sents, old_by_cat, s, rng, weights=None):
         """everything before practice: review, connection seeds, templates + stakes, whole-sentence memory, format exam,
         and the practice phases (so that practice can run in stages -- successive halving continues a branch)."""
         model, pattern, chunks, memory, cats, w = self.model, self.pattern, self.chunks, self.memory, self.cats, self.w
         self.wake(s)
         model.kind_gate = bool(s.get("kind_first", False))
+        if getattr(self, "unexpl", False):         # D82 second step: predict first, compare after (a record only)
+            self.unexpl_observe(new_sents)
         if getattr(model, "kind_of", None) is not None:  # the kind-composition record, from first-hand moments only
             ko = model.kind_of.tolist()
             for sent in new_sents:

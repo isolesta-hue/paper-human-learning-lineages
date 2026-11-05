@@ -1,0 +1,88 @@
+{
+ "version": "sia-conv-v21",
+ "fingerprint": "4b839fd14888",
+ "expected": "4b839fd14888",
+ "runner_sha": "4e859d3ec703",
+ "body_seed": "1000 x 1000 + life number",
+ "edition": "/home/user/shared_v2open_export/exam/v2_shuffle",
+ "manifest_sha256": "7b4013d04f0761f319c7807330226cdfeaa6eb20e718b5ab5ff32983ed36c681",
+ "lives": [
+  "life_000",
+  "life_001",
+  "life_002",
+  "life_003",
+  "life_004",
+  "life_005",
+  "life_006",
+  "life_007",
+  "life_008",
+  "life_009"
+ ],
+ "started": "2026-11-02 16:31:15 UTC",
+ "lives_run": {
+  "life_000": {
+   "kept": false,
+   "rc": 0,
+   "secs": 12.6,
+   "tail": "life_000 노출 0.4초 · 답 9.6초 · 답 줄 8832\n"
+  },
+  "life_001": {
+   "kept": false,
+   "rc": 0,
+   "secs": 11.2,
+   "tail": "life_001 노출 0.4초 · 답 8.8초 · 답 줄 8864\n"
+  },
+  "life_002": {
+   "kept": false,
+   "rc": 0,
+   "secs": 11.1,
+   "tail": "life_002 노출 0.4초 · 답 8.5초 · 답 줄 8784\n"
+  },
+  "life_003": {
+   "kept": false,
+   "rc": 0,
+   "secs": 10.8,
+   "tail": "life_003 노출 0.3초 · 답 8.2초 · 답 줄 8880\n"
+  },
+  "life_004": {
+   "kept": false,
+   "rc": 0,
+   "secs": 11.0,
+   "tail": "life_004 노출 0.3초 · 답 8.7초 · 답 줄 8848\n"
+  },
+  "life_005": {
+   "kept": false,
+   "rc": 0,
+   "secs": 10.8,
+   "tail": "life_005 노출 0.3초 · 답 8.4초 · 답 줄 8800\n"
+  },
+  "life_006": {
+   "kept": false,
+   "rc": 0,
+   "secs": 10.9,
+   "tail": "life_006 노출 0.3초 · 답 8.1초 · 답 줄 8816\n"
+  },
+  "life_007": {
+   "kept": false,
+   "rc": 0,
+   "secs": 10.4,
+   "tail": "life_007 노출 0.4초 · 답 8.5초 · 답 줄 8880\n"
+  },
+  "life_008": {
+   "kept": false,
+   "rc": 0,
+   "secs": 10.6,
+   "tail": "life_008 노출 0.4초 · 답 8.2초 · 답 줄 8800\n"
+  },
+  "life_009": {
+   "kept": false,
+   "rc": 0,
+   "secs": 9.5,
+   "tail": "life_009 노출 0.3초 · 답 7.2초 · 답 줄 8848\n"
+  }
+ },
+ "errors": [],
+ "grade_rc": 1,
+ "grade_missing": [],
+ "finished": "2026-11-02 16:31:48 UTC"
+}

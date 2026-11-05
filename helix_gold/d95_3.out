@@ -1,0 +1,28 @@
+D11 resume: session 11/16 on
+=== D95: one general reader (+tlgen) against the hand-made reading; the new world @d72swhen ===
+G1 when to: WG 1.000 | WQ 1.000 | WG - WQ +0.000 [+0.000, +0.000] -> 만큼
+G1 when echo: WG 1.000 | WQ 1.000 | WG - WQ +0.000 [+0.000, +0.000] -> 만큼
+G1 -> 일반 읽기가 손으로 짠 읽기만큼
+BIND WG: 1: ['eodi:place/first/copy 138/138', 'eonje:t/first/table 270/276'] | 2: ['eodi:place/first/copy 137/138', 'eonje:t/first/table 272/276'] | 3: ['eodi:place/first/copy 137/138', 'eonje:t/first/table 271/276'] | 4: ['eodi:place/first/copy 138/138', 'eonje:t/first/table 271/276'] | 5: ['eodi:place/first/copy 138/138', 'eonje:t/first/table 271/276'] | 6: ['eodi:place/first/copy 137/138', 'eonje:t/first/table 269/276'] | 7: ['eodi:place/first/copy 138/138', 'eonje:t/first/table 276/276'] | 8: ['eodi:place/first/copy 138/138', 'eonje:t/first/table 270/276'] | 9: ['eodi:place/first/copy 138/138', 'eonje:t/first/table 267/276'] | 10: ['eodi:place/first/copy 138/138', 'eonje:t/first/table 272/276']
+SHUF WG: tl gen shuf bound [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+BIND GGW: 1: ['eonje:clock/first/copy 131/131'] | 2: ['eonje:clock/first/copy 132/132'] | 3: ['eonje:clock/first/copy 138/138'] | 4: ['eonje:clock/first/copy 138/138'] | 5: ['eonje:clock/first/copy 138/138'] | 6: ['eonje:clock/first/copy 138/138'] | 7: ['eonje:clock/first/copy 138/138'] | 8: ['eonje:clock/first/copy 132/132'] | 9: ['eonje:clock/first/copy 138/138'] | 10: ['eonje:clock/first/copy 138/138']
+SHUF GGW: tl gen shuf bound [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+BIND GGS: 1: [] | 2: [] | 3: [] | 4: [] | 5: [] | 6: [] | 7: [] | 8: [] | 9: [] | 10: []
+SHUF GGS: tl gen shuf bound [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+G2 d72 when: GGW 1.000 | GQW 0.217 | GGW - GQW +0.783 [+0.756, +0.809] (10:0, p = 0.0020) -> 새 코드 없이 답함; EONJE -> clock / copy in 10 of 10 lives; shuffle bound in 0
+G2 d72 when to: GGW 1.000 | GQW 0.207
+G2 d72 when echo: GGW 1.000 | GQW 0.228
+G2 baselines (from the items): (가) most common heard answer 0.245; (나) the clock word of the moments holding every known word 1.000 (chance 0.25)
+G3 GGS - GBS pooled story obs: +0.676 [+0.640, +0.712] (10:0, p = 0.0020) -> 되풀이
+N3 GQS - GGS (seeds 1-3) keys differing: none (of 668)
+HARM keys decided worse: [('WG', 'voe identity gap', -10.869), ('WG', 'voe permanence gap', -10.885)]
+SIGN when to WQ: right 1.00 c1 0.00 c2 0.00 c3 0.00
+SIGN when to WG: right 1.00 c1 0.00 c2 0.00 c3 0.00
+SIGN GGW d72 when to: c1 0.00 c2 0.00 c3 0.00
+SIGN GGW d72 when echo: c1 0.00 c2 0.00 c3 0.00
+CURVE first session with a binding: WG [3, 2, 3, 2, 1, 1, 1, 2, 1, 1] | GGW [4, 4, 5, 3, 4, 3, 2, 4, 5, 2]
+CURVE WG when to: [0.8, 0.9, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+CURVE WQ when to: [0.93, 0.99, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+COST CPU per life WG 66.6 min, WQ 58.9 min, GGW 84.0 min, GQW 82.6 min, GGS 24.5 min
+DECISION (d) report and ask
+exit 0

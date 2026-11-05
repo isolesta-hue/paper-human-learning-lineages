@@ -1,0 +1,32 @@
+=== D89: play (self-chosen acts) vs equal passive experience on @d72next, 1 seeds ===
+flag check: no collision ("+play" inside "+playrand" and "+playshuf" intended)
+WORLD check: ok
+END pooled: P 0.764 | H 0.529 | R 0.768 | NB 0.543
+/usr/local/lib/python3.11/dist-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/usr/local/lib/python3.11/dist-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+M1 P - H pooled END +0.236 [+nan, +nan] (1:0, p = 1.0000) -> 판정 안 남
+M2 P - R pooled END -0.004 [+nan, +nan] (0:1, p = 1.0000) -> 판정 안 남
+M3 R - H pooled END +0.239 (1:0, p = 1.0000)
+DENS 1: P 1.000 (made 1.0, first session 4.0) | H 1.000 (made 1.0, first session 4.0) | R 1.000 (made 1.0, first session 7.0) | NB 1.000 (made 1.0, first session 8.0)
+DENS 2: P 1.000 (made 1.0, first session 8.0) | H 1.000 (made 1.0, first session 10.0) | R 1.000 (made 1.0, first session 12.0) | NB 1.000 (made 1.0, first session 12.0)
+DENS 4: P 1.000 (made 1.0, first session 11.0) | H 0.072 (made 0.0, first session nan) | R 1.000 (made 1.0, first session 15.0) | NB 0.116 (made 0.0, first session nan)
+DENS 8: P 0.058 (made 0.0, first session nan) | H 0.043 (made 0.0, first session nan) | R 0.072 (made 0.0, first session nan) | NB 0.058 (made 0.0, first session nan)
+R12 P: k 0: 0.050 (6) | k 1: 0.028 (15) | k 2: 0.024 (8) | k 3-4: 0.477 (12) | k 5-8: 1.000 (11) | k 9-16: 1.000 (8) | k 17+: 1.000 (4) | line at k >= 5; (a) +0.514 (1:0) (b) +0.714 (1:0) -> 아직
+R12 H: k 0: 0.081 (6) | k 1: 0.049 (15) | k 2: 0.018 (8) | k 3-4: 0.083 (12) | k 5-8: 0.747 (11) | k 9-16: 1.000 (8) | k 17+: 1.000 (4) | line at k >= None; (a) +0.279 (1:0) (b) +0.448 (1:0) -> 아직
+R12 R: k 0: 0.033 (6) | k 1: 0.033 (15) | k 2: 0.088 (8) | k 3-4: 0.079 (12) | k 5-8: 0.484 (11) | k 9-16: 1.000 (8) | k 17+: 1.000 (4) | line at k >= None; (a) +0.518 (1:0) (b) +0.735 (1:0) -> 아직
+R12 NB: k 0: 0.080 (6) | k 1: 0.044 (15) | k 2: 0.047 (8) | k 3-4: 0.075 (12) | k 5-8: 0.237 (11) | k 9-16: 1.000 (8) | k 17+: 1.000 (4) | line at k >= None; (a) +0.293 (1:0) (b) +0.464 (1:0) -> 아직
+MECH P: acts 46.0 (bells 19.0, skipped 0.0, up answers 19.0); END bell branches 3.00, false 0.00, residuals 222
+MECH H: acts 46.0 (bells 13.0, skipped 0.0, up answers 13.0); END bell branches 2.00, false 0.00, residuals 222
+MECH R: acts 46.0 (bells 2.0, skipped 0.0, up answers 2.0); END bell branches 3.00, false 0.00, residuals 222
+MECH NB: acts 0.0 (bells 0.0, skipped 0.0, up answers 0.0); END bell branches 2.00, false 0.00, residuals 176
+MECH P bell moments in the record at a first branch: mean 9.0 (of them the world's k 4.0; 3 branches)
+HARM P - NB over 56 END keys: decided down 0 [], up 0 []
+HARM P - H over 56 END keys: decided down 0 [], up 0 []
+REF PS (seeds [0]): pooled END - NB [0.0]; END bell branches [2.0]; bell acts [42.0] -> as expected
+BODY END (world model silent): P 0.091 | H 0.058 | R 0.094 | NB 0.101
+COST CPU per life P 15.7 min vs NB 15.4; peak P 2.36 GB vs NB 2.32
+DECISION (c): M1 판정 안 남, harm [], reference as expected -> report and ask; nothing becomes a default
+exit 0
+exit 0

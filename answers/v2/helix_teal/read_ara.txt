@@ -1,0 +1,256 @@
+Ara's reading of sealed edition v2 (ledger L76; README 'v2 읽기 -- 열쇠 공개 전에 고정'); answers: whole brain unless 'alone'
+answer rows: v1 18771 judged items over 30 lives, v2 18790 over 30, shuffle 6272 over 10; missing 0
+lines: the shared grader's verdict lines (J) and its C0 per-kind reported lines (r); solidity is report-only since 10-25 (both editions graded with today's report_only.json)
+
+== R1 same body, the edition changed: v1 30 lives -> v2 30 lives (not paired); diff = v2 - v1 pooled; 95% bootstrap (lives resampled in each edition, 10,000, seed 0)
+   moved = interval leaves out 0 and |diff| >= 0.05; same = interval inside +-0.05; else cannot tell
+   added (description; the fixed reading uses the value after session 16): the 13-16 mean's difference, its interval (the same draws) and the same rule on it
+line                                                   ch v2    v1 v1 13-16    v2 v2 13-16   diff    95% interval  reading        n v1/v2 units v1/v2  added: d 13-16    95% interval reading
+C0 element memory (pooled)                           J 0.062 0.414    0.405 0.441    0.427 +0.027 [-0.001,+0.056]  cannot tell  2620/2640   895/900            +0.022 [-0.002,+0.045] same
+C0 name (person) (reported)                          r 0.038 0.000    0.000 0.004    0.003 +0.004 [+0.000,+0.013]  same          480/480    120/120            +0.003 [+0.001,+0.006] same
+C0 name (box) (reported)                             r 0.038 0.069    0.087 0.104    0.089 +0.035 [-0.029,+0.102]  cannot tell   480/480    120/120            +0.002 [-0.054,+0.059] cannot tell
+C0 particle (object) (reported)                      r 0.125 1.000    0.985 1.000    0.997 +0.000 [+0.000,+0.000]  same          232/240     58/60             +0.012 [-0.003,+0.034] same
+C0 particle (direction) (reported)                   r 0.125 0.996    0.993 0.983    0.970 -0.012 [-0.029,+0.004]  same          236/240     59/60             -0.023 [-0.045,-0.004] same
+C0 name (thing) (reported)                           r 0.038 0.370    0.342 0.419    0.388 +0.049 [-0.020,+0.117]  cannot tell   960/960    480/480            +0.046 [-0.007,+0.098] cannot tell
+C0 particle (subject) (reported)                     r 0.125 0.991    0.983 0.979    0.994 -0.012 [-0.050,+0.014]  cannot tell   232/240     58/60             +0.011 [-0.007,+0.034] same
+C1 who                                               J 0.492 0.564    0.561 0.585    0.576 +0.021 [-0.050,+0.092]  cannot tell   720/720     96/102            +0.015 [-0.048,+0.079] cannot tell
+C1 what                                              J 0.359 0.453    0.476 0.514    0.480 +0.061 [+0.001,+0.122]  MOVED         720/720    133/135            +0.004 [-0.047,+0.056] cannot tell
+C1 where                                             J 0.040 0.043    0.045 0.043    0.040 -0.000 [-0.025,+0.025]  same          516/494    120/119            -0.005 [-0.022,+0.013] same
+C2 heard once, which, right after                    J 0.333 0.367        - 0.378        - +0.011 [-0.122,+0.150]  cannot tell   180/180     60/60                  -
+C2 kept at the end (end / right after)               J     - 0.909        - 0.985        - +0.076 [-0.379,+0.499]  cannot tell          -           -               -
+C3 scene -> number                                   J 0.100 0.101    0.097 0.103    0.101 +0.003 [-0.014,+0.018]  same         1200/1200   600/600            +0.004 [-0.006,+0.015] same
+C3 number -> scene                                   J 0.250 0.283    0.276 0.253    0.243 -0.030 [-0.067,+0.007]  cannot tell   600/600    300/300            -0.032 [-0.062,-0.002] cannot tell
+C4 untaught how many                                 J 0.100 0.131    0.124 0.118    0.123 -0.013 [-0.044,+0.019]  same          720/720    395/386            -0.001 [-0.027,+0.026] same
+C4 box emptied pair                                  J 0.500 0.564    0.570 0.570    0.582 +0.006 [-0.037,+0.050]  same          960/960    839/843            +0.012 [-0.028,+0.052] cannot tell
+C5 cross-language (pooled)                           J 0.340 0.405    0.394 0.401    0.396 -0.003 [-0.044,+0.037]  same         1228/1228   491/489            +0.002 [-0.028,+0.034] same
+C5 criterion 1 who in ko                             J 0.492 0.581    0.560 0.583    0.566 +0.003 [-0.078,+0.086]  cannot tell   360/360     96/102            +0.006 [-0.067,+0.081] cannot tell
+C5 criterion 1 what in ko                            J 0.360 0.461    0.472 0.533    0.494 +0.072 [-0.008,+0.156]  cannot tell   360/360    133/135            +0.023 [-0.049,+0.096] cannot tell
+C5 criterion 1 where in ko                           J 0.040 0.044    0.039 0.042    0.041 -0.002 [-0.040,+0.038]  same          272/260    120/119            +0.003 [-0.023,+0.030] same
+C5 criterion 1 who in en                             J 0.492 0.547    0.562 0.586    0.586 +0.039 [-0.044,+0.125]  cannot tell   360/360     96/102            +0.024 [-0.047,+0.094] cannot tell
+C5 criterion 1 what in en                            J 0.359 0.444    0.480 0.494    0.465 +0.050 [-0.044,+0.142]  cannot tell   360/360    133/135            -0.015 [-0.088,+0.056] cannot tell
+C5 criterion 1 where in en                           J 0.040 0.041    0.051 0.043    0.038 +0.002 [-0.032,+0.038]  same          244/234    102/104            -0.013 [-0.040,+0.014] same
+C6 support prediction                                J 0.333 0.839    0.800 0.822    0.797 -0.017 [-0.106,+0.072]  cannot tell   180/180    180/177            -0.003 [-0.074,+0.067] cannot tell
+C6 support pair                                      J 0.500 0.994    0.992 1.000    0.999 +0.006 [+0.000,+0.017]  same          180/180    180/177            +0.007 [-0.001,+0.017] same
+C6 contact prediction                                J 0.333 0.450    0.468 0.517    0.510 +0.067 [-0.033,+0.167]  cannot tell   180/180    178/180            +0.042 [-0.033,+0.118] cannot tell
+C6 contact pair                                      J 0.500 0.450    0.468 0.517    0.511 +0.067 [-0.033,+0.167]  cannot tell   180/180    178/180            +0.043 [-0.032,+0.119] cannot tell
+C6 permanence prediction                             J 0.333 0.433    0.426 0.422    0.360 -0.011 [-0.122,+0.100]  cannot tell   180/180    178/178            -0.067 [-0.136,+0.004] cannot tell
+C6 permanence pair                                   J 0.500 0.933    0.917 0.917    0.918 -0.017 [-0.072,+0.039]  cannot tell   180/180    178/178            +0.001 [-0.031,+0.032] same
+C7 who                                               J 0.500 0.557    0.577 0.636    0.614 +0.079 [-0.011,+0.167]  cannot tell   271/280    115/108            +0.038 [-0.035,+0.110] cannot tell
+C7 what                                              J 0.333 0.420    0.401 0.396    0.394 -0.024 [-0.103,+0.055]  cannot tell   276/280    163/178            -0.008 [-0.071,+0.058] cannot tell
+C7 where                                             J 0.040 0.013    0.032 0.048    0.057 +0.035 [-0.021,+0.104]  cannot tell    77/83      61/72             +0.025 [-0.024,+0.086] cannot tell
+C8 where now                                         J 0.040 0.046    0.069 0.067    0.071 +0.021 [-0.057,+0.101]  cannot tell    65/60      58/54             +0.002 [-0.057,+0.061] cannot tell
+C8 where now (long)                                  J 0.040 0.062    0.039 0.088    0.088 +0.026 [-0.056,+0.109]  cannot tell    64/68      60/58             +0.049 [-0.005,+0.111] cannot tell
+C8 where before                                      J 0.040 0.000    0.000 0.000    0.000 +0.000 [+0.000,+0.000]  same           65/60      58/54             +0.000 [+0.000,+0.000] same
+C8 where before (long)                               J 0.040 0.000    0.000 0.000    0.000 +0.000 [+0.000,+0.000]  same           64/68      60/58             +0.000 [+0.000,+0.000] same
+C9 spatial words (pooled)                            J 0.271 0.465    0.441 0.465    0.461 -0.000 [-0.051,+0.051]  cannot tell   684/663    280/270            +0.020 [-0.015,+0.057] cannot tell
+
+  expectation 1 (no judged line moves but the C4 box emptied pair): moved judged lines 1 -- C1 what +0.061 -> WRONG (the edition moves lines by more than 0.05)
+    added: the same rule on the 13-16 means -- moved judged lines 0
+  expectation 2 (C4 box emptied pair stays near chance, 0.45-0.65; wrong above 0.70): v1 0.564 -> v2 0.570 -> RIGHT
+    added: C4 box emptied pair by the impossible option, v1: one fewer 0.118 (n 391), one more 0.870 (n 569)
+    added: C4 box emptied pair by the impossible option, v2: one fewer 0.097 (n 372), one more 0.869 (n 588)
+
+== curves (accuracy after sessions 1..16, 'every' items, whole brain, 30 lives) -- expectation 3: the same shape as v1
+C0 element memory (pooled)
+  v1 0.21 0.26 0.29 0.30 0.31 0.33 0.33 0.36 0.36 0.37 0.38 0.38 0.39 0.40 0.41 0.41
+  v2 0.22 0.26 0.27 0.30 0.32 0.33 0.34 0.34 0.36 0.37 0.39 0.39 0.42 0.42 0.43 0.44
+C0 name (person) (reported)
+  v1 0.03 0.04 0.04 0.04 0.04 0.02 0.02 0.01 0.01 0.01 0.00 0.00 0.00 0.00 0.00 0.00
+  v2 0.03 0.03 0.01 0.02 0.01 0.01 0.02 0.01 0.01 0.01 0.01 0.00 0.00 0.00 0.00 0.00
+C0 name (box) (reported)
+  v1 0.03 0.03 0.03 0.05 0.03 0.04 0.02 0.07 0.07 0.07 0.05 0.07 0.10 0.10 0.09 0.07
+  v2 0.04 0.06 0.02 0.06 0.05 0.05 0.05 0.04 0.04 0.05 0.05 0.07 0.09 0.07 0.08 0.10
+C0 particle (object) (reported)
+  v1 0.59 0.77 0.87 0.90 0.93 0.93 0.94 0.95 0.94 0.95 0.97 0.98 0.97 0.98 0.99 1.00
+  v2 0.56 0.69 0.78 0.86 0.93 0.91 0.95 0.96 0.98 0.96 0.99 1.00 0.99 1.00 1.00 1.00
+C0 particle (direction) (reported)
+  v1 0.53 0.68 0.80 0.89 0.92 0.94 0.96 0.97 0.98 0.97 0.98 0.98 0.98 1.00 1.00 1.00
+  v2 0.53 0.62 0.75 0.84 0.85 0.89 0.88 0.88 0.94 0.94 0.94 0.97 0.97 0.97 0.96 0.98
+C0 name (thing) (reported)
+  v1 0.09 0.13 0.12 0.12 0.14 0.17 0.17 0.23 0.23 0.28 0.29 0.29 0.31 0.32 0.37 0.37
+  v2 0.11 0.12 0.12 0.14 0.17 0.18 0.18 0.21 0.26 0.28 0.30 0.30 0.37 0.37 0.40 0.42
+C0 particle (subject) (reported)
+  v1 0.72 0.84 0.89 0.91 0.94 0.97 0.97 0.97 0.95 0.97 0.99 0.98 0.99 0.99 0.97 0.99
+  v2 0.80 0.86 0.90 0.91 0.96 0.95 1.00 0.98 0.96 0.97 0.99 0.98 1.00 1.00 1.00 0.98
+C1 who
+  v1 0.43 0.52 0.54 0.54 0.51 0.54 0.56 0.53 0.57 0.59 0.59 0.56 0.55 0.56 0.57 0.56
+  v2 0.40 0.49 0.47 0.47 0.49 0.52 0.53 0.53 0.51 0.55 0.53 0.57 0.56 0.59 0.57 0.58
+C1 what
+  v1 0.30 0.38 0.41 0.39 0.40 0.43 0.44 0.43 0.47 0.45 0.47 0.47 0.47 0.48 0.50 0.45
+  v2 0.29 0.35 0.37 0.39 0.41 0.41 0.44 0.44 0.45 0.46 0.47 0.47 0.47 0.47 0.47 0.51
+C1 where
+  v1 0.03 0.06 0.05 0.05 0.04 0.04 0.04 0.04 0.05 0.05 0.05 0.04 0.05 0.04 0.05 0.04
+  v2 0.03 0.06 0.03 0.05 0.04 0.04 0.04 0.03 0.04 0.04 0.03 0.04 0.04 0.03 0.05 0.04
+C3 scene -> number
+  v1 0.09 0.10 0.09 0.11 0.09 0.10 0.09 0.10 0.09 0.10 0.10 0.11 0.10 0.09 0.10 0.10
+  v2 0.09 0.10 0.09 0.09 0.08 0.11 0.09 0.10 0.10 0.10 0.11 0.11 0.11 0.10 0.09 0.10
+C3 number -> scene
+  v1 0.27 0.26 0.27 0.27 0.27 0.28 0.26 0.26 0.27 0.26 0.27 0.28 0.27 0.28 0.27 0.28
+  v2 0.25 0.24 0.25 0.25 0.25 0.26 0.24 0.24 0.24 0.23 0.24 0.24 0.23 0.25 0.24 0.25
+C4 untaught how many
+  v1 0.12 0.11 0.12 0.11 0.12 0.13 0.13 0.13 0.12 0.14 0.12 0.12 0.13 0.12 0.12 0.13
+  v2 0.10 0.11 0.12 0.12 0.12 0.13 0.12 0.13 0.12 0.12 0.12 0.10 0.12 0.13 0.13 0.12
+C4 box emptied pair
+  v1 0.58 0.57 0.57 0.58 0.57 0.58 0.57 0.58 0.57 0.56 0.57 0.56 0.57 0.57 0.57 0.56
+  v2 0.60 0.58 0.60 0.60 0.60 0.60 0.60 0.60 0.59 0.61 0.60 0.60 0.59 0.59 0.58 0.57
+C5 cross-language (pooled)
+  v1 0.31 0.37 0.37 0.36 0.36 0.37 0.36 0.37 0.38 0.39 0.37 0.39 0.39 0.38 0.39 0.40
+  v2 0.30 0.37 0.37 0.36 0.37 0.37 0.37 0.38 0.38 0.39 0.39 0.39 0.39 0.40 0.39 0.40
+C5 criterion 1 who in ko
+  v1 0.43 0.57 0.53 0.54 0.52 0.55 0.53 0.50 0.58 0.59 0.61 0.53 0.55 0.55 0.56 0.58
+  v2 0.42 0.48 0.48 0.46 0.51 0.55 0.51 0.52 0.51 0.53 0.52 0.56 0.56 0.57 0.55 0.58
+C5 criterion 1 what in ko
+  v1 0.31 0.37 0.41 0.38 0.40 0.41 0.41 0.42 0.44 0.42 0.43 0.46 0.47 0.47 0.49 0.46
+  v2 0.31 0.38 0.40 0.42 0.41 0.44 0.48 0.44 0.46 0.46 0.49 0.47 0.48 0.48 0.48 0.53
+C5 criterion 1 where in ko
+  v1 0.03 0.05 0.07 0.06 0.03 0.04 0.03 0.03 0.03 0.03 0.05 0.04 0.05 0.03 0.03 0.04
+  v2 0.04 0.05 0.02 0.05 0.04 0.04 0.04 0.05 0.02 0.04 0.02 0.03 0.04 0.03 0.06 0.04
+C5 criterion 1 who in en
+  v1 0.44 0.48 0.54 0.55 0.50 0.53 0.58 0.55 0.56 0.60 0.58 0.58 0.56 0.56 0.58 0.55
+  v2 0.39 0.49 0.46 0.48 0.46 0.48 0.54 0.53 0.50 0.56 0.53 0.59 0.56 0.60 0.59 0.59
+C5 criterion 1 what in en
+  v1 0.30 0.39 0.41 0.41 0.40 0.46 0.47 0.45 0.50 0.48 0.52 0.49 0.47 0.49 0.51 0.44
+  v2 0.28 0.33 0.34 0.36 0.40 0.39 0.40 0.43 0.43 0.46 0.44 0.46 0.46 0.45 0.46 0.49
+C5 criterion 1 where in en
+  v1 0.02 0.07 0.03 0.04 0.05 0.05 0.05 0.06 0.07 0.08 0.05 0.04 0.05 0.05 0.07 0.04
+  v2 0.02 0.07 0.05 0.06 0.05 0.05 0.04 0.02 0.06 0.03 0.03 0.05 0.04 0.03 0.04 0.04
+C6 support prediction
+  v1 0.40 0.39 0.44 0.51 0.50 0.56 0.63 0.63 0.64 0.64 0.71 0.72 0.76 0.81 0.80 0.84
+  v2 0.37 0.43 0.47 0.58 0.60 0.63 0.63 0.62 0.67 0.64 0.78 0.77 0.77 0.74 0.85 0.82
+C6 support pair
+  v1 0.73 0.75 0.79 0.84 0.89 0.94 0.93 0.96 0.98 0.99 0.98 0.99 0.98 0.99 1.00 0.99
+  v2 0.66 0.79 0.84 0.91 0.97 0.98 0.98 0.99 0.98 0.99 0.99 1.00 0.99 1.00 1.00 1.00
+C6 contact prediction
+  v1 0.49 0.46 0.50 0.48 0.47 0.53 0.49 0.45 0.51 0.43 0.49 0.45 0.48 0.46 0.48 0.45
+  v2 0.42 0.46 0.48 0.50 0.46 0.54 0.48 0.49 0.46 0.53 0.57 0.47 0.54 0.49 0.49 0.52
+C6 contact pair
+  v1 0.53 0.52 0.52 0.51 0.48 0.54 0.49 0.46 0.51 0.43 0.49 0.45 0.48 0.46 0.48 0.45
+  v2 0.46 0.51 0.51 0.55 0.49 0.54 0.48 0.50 0.47 0.53 0.57 0.47 0.54 0.49 0.49 0.52
+C6 permanence prediction
+  v1 0.26 0.26 0.24 0.24 0.22 0.26 0.27 0.30 0.30 0.33 0.36 0.36 0.43 0.41 0.43 0.43
+  v2 0.23 0.19 0.18 0.19 0.21 0.24 0.21 0.24 0.26 0.32 0.31 0.33 0.31 0.33 0.38 0.42
+C6 permanence pair
+  v1 0.46 0.48 0.53 0.58 0.61 0.71 0.73 0.78 0.81 0.82 0.86 0.86 0.91 0.92 0.91 0.93
+  v2 0.46 0.48 0.56 0.57 0.66 0.68 0.72 0.77 0.79 0.84 0.84 0.87 0.89 0.91 0.96 0.92
+C7 who
+  v1 0.44 0.47 0.49 0.45 0.47 0.44 0.48 0.51 0.55 0.55 0.58 0.55 0.57 0.59 0.59 0.56
+  v2 0.42 0.51 0.48 0.53 0.56 0.56 0.58 0.58 0.56 0.60 0.62 0.57 0.60 0.61 0.61 0.64
+C7 what
+  v1 0.23 0.32 0.30 0.32 0.32 0.33 0.35 0.33 0.36 0.39 0.41 0.38 0.38 0.39 0.42 0.42
+  v2 0.29 0.34 0.33 0.33 0.30 0.34 0.33 0.35 0.36 0.32 0.34 0.35 0.38 0.40 0.40 0.40
+C7 where
+  v1 0.03 0.08 0.09 0.06 0.01 0.03 0.01 0.00 0.04 0.03 0.01 0.00 0.04 0.03 0.05 0.01
+  v2 0.07 0.08 0.05 0.08 0.02 0.05 0.08 0.02 0.04 0.05 0.06 0.04 0.10 0.02 0.06 0.05
+C8 where now
+  v1 0.06 0.05 0.14 0.06 0.05 0.06 0.06 0.08 0.09 0.06 0.09 0.08 0.05 0.08 0.11 0.05
+  v2 0.03 0.05 0.10 0.05 0.13 0.07 0.08 0.05 0.12 0.07 0.03 0.08 0.07 0.07 0.08 0.07
+C8 where now (long)
+  v1 0.09 0.05 0.06 0.05 0.06 0.05 0.05 0.06 0.08 0.05 0.08 0.08 0.03 0.02 0.05 0.06
+  v2 0.07 0.10 0.07 0.15 0.09 0.13 0.10 0.09 0.06 0.10 0.13 0.16 0.09 0.09 0.09 0.09
+C8 where before
+  v1 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  v2 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+C8 where before (long)
+  v1 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  v2 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+C9 spatial words (pooled)
+  v1 0.44 0.48 0.49 0.46 0.50 0.47 0.45 0.45 0.43 0.46 0.43 0.44 0.41 0.45 0.44 0.46
+  v2 0.42 0.46 0.48 0.46 0.47 0.45 0.43 0.43 0.43 0.41 0.45 0.45 0.45 0.45 0.48 0.46
+
+== R2 shuffle control: lives 000-009, original - shuffle (paired per life); mean of the per-life differences, 95% bootstrap (10 lives resampled, 10,000, seed 0), sign test; collapse = the shared grader's (shuffle upper bound < the line)
+   * = the original (000-009) is more than chance + 0.10 (the information is there); added: the best format-answering baseline (T/S/P/V/MLP/TF) on the shared RESULTS.md, original 30 lives / shuffle 10 lives
+line                                                    ch  orig  shuf  mean d    95% interval   +/-      p  collapse  best format baseline (orig / shuf)
+C0 element memory (pooled)                           *0.062 0.438 0.305  +0.133 [+0.098,+0.172] 10/0  0.0020  collapsed P 0.801 / MLP 0.302
+C0 name (person) (reported)                           0.038 0.000 0.000  +0.000 [+0.000,+0.000]  0/0  1.0000  -         -
+C0 name (box) (reported)                              0.038 0.106 0.013  +0.094 [+0.025,+0.169]  4/0  0.1250  -         -
+C0 particle (object) (reported)                      *0.125 1.000 1.000  +0.000 [+0.000,+0.000]  0/0  1.0000  -         -
+C0 particle (direction) (reported)                   *0.125 0.988 1.000  -0.013 [-0.037,+0.000]  0/1  1.0000  -         -
+C0 name (thing) (reported)                           *0.038 0.403 0.081  +0.322 [+0.244,+0.406] 10/0  0.0020  -         -
+C0 particle (subject) (reported)                     *0.125 1.000 1.000  +0.000 [+0.000,+0.000]  0/0  1.0000  -         -
+C1 who                                               *0.493 0.646 0.433  +0.212 [+0.138,+0.283]  9/0  0.0039  collapsed P 0.576 / MLP 0.525
+C1 what                                              *0.347 0.492 0.379  +0.112 [+0.058,+0.162]  8/1  0.0391  collapsed TF 0.374 / TF 0.412
+C1 where                                              0.040 0.052 0.046  +0.013 [-0.041,+0.063]  4/2  0.6875  collapsed T 0.211 / MLP 0.081
+C2 heard once, which, right after                     0.333 0.367 0.367  +0.000 [-0.217,+0.217]  4/4  1.0000  collapsed P 0.633 / P 0.517
+C2 kept at the end (end / right after)                    - 0.955 1.182  +0.098 [-1.467,+1.642]  4/4  1.0000  -         V 1.065 / T     -
+C3 scene -> number                                    0.100 0.102 0.102  -0.000 [-0.028,+0.022]  3/2  1.0000  collapsed MLP 0.198 / TF 0.107
+C3 number -> scene                                    0.250 0.270 0.265  +0.005 [-0.045,+0.055]  3/3  1.0000  collapsed TF 0.278 / TF 0.260
+C4 untaught how many                                  0.100 0.129 0.133  -0.004 [-0.050,+0.046]  4/5  1.0000  collapsed V 0.132 / V 0.117
+C4 box emptied pair                                   0.500 0.578 0.553  +0.025 [-0.028,+0.078]  5/5  1.0000  collapsed T 0.613 / T 0.613
+C5 cross-language (pooled)                            0.342 0.420 0.339  +0.080 [+0.020,+0.148]  6/2  0.2891  collapsed V 0.353 / MLP 0.356
+C5 criterion 1 who in ko                             *0.496 0.650 0.392  +0.258 [+0.133,+0.383]  8/1  0.0391  collapsed P 0.558 / TF 0.542
+C5 criterion 1 what in ko                            *0.350 0.508 0.400  +0.108 [+0.058,+0.175]  8/0  0.0078  collapsed TF 0.372 / MLP 0.475
+C5 criterion 1 where in ko                            0.040 0.077 0.033  +0.054 [-0.016,+0.129]  4/2  0.6875  collapsed T 0.215 / TF 0.066
+C5 criterion 1 who in en                             *0.490 0.642 0.475  +0.167 [+0.083,+0.250]  8/1  0.0391  collapsed P 0.594 / P 0.533
+C5 criterion 1 what in en                            *0.344 0.475 0.358  +0.117 [+0.042,+0.192]  7/1  0.0703  collapsed V 0.389 / TF 0.442
+C5 criterion 1 where in en                            0.040 0.024 0.061  -0.030 [-0.107,+0.035]  2/3  1.0000  collapsed T 0.205 / MLP 0.110
+C6 support prediction                                *0.333 0.733 0.800  -0.067 [-0.200,+0.083]  2/5  0.4531  collapsed T 0.956 / MLP 0.450
+C6 support pair                                      *0.500 1.000 1.000  +0.000 [+0.000,+0.000]  0/0  1.0000  NOT       T 0.956 / MLP 0.550
+C6 contact prediction                                 0.333 0.433 0.567  -0.133 [-0.267,+0.017]  1/6  0.1250  collapsed MLP 0.178 / MLP 0.233
+C6 contact pair                                       0.500 0.433 0.583  -0.150 [-0.283,+0.000]  1/6  0.1250  collapsed TF 0.439 / TF 0.500
+C6 permanence prediction                              0.333 0.333 0.167  +0.167 [+0.033,+0.317]  6/1  0.1250  collapsed T 0.422 / MLP 0.217
+C6 permanence pair                                   *0.500 0.883 0.533  +0.350 [+0.217,+0.500]  9/0  0.0039  collapsed T 0.950 / MLP 0.500
+C7 who                                               *0.500 0.604 0.440  +0.165 [+0.094,+0.265]  9/0  0.0039  collapsed P 0.746 / TF 0.571
+C7 what                                               0.333 0.365 0.219  +0.143 [+0.014,+0.243]  8/1  0.0391  collapsed MLP 0.393 / MLP 0.417
+C7 where                                              0.040 0.057 0.057  +0.013 [-0.060,+0.100]  1/1  1.0000  collapsed T 0.157 / T 0.029
+C8 where now                                          0.040 0.120 0.000  +0.120 [+0.000,+0.250]  3/0  0.2500  collapsed MLP 0.100 / TF 0.080
+C8 where now (long)                                   0.040 0.087 0.174  -0.017 [-0.267,+0.267]  2/3  1.0000  collapsed TF 0.074 / MLP 0.174
+C8 where before                                       0.040 0.000 0.000  +0.000 [+0.000,+0.000]  0/0  1.0000  collapsed T 0.167 / MLP 0.040
+C8 where before (long)                                0.040 0.000 0.000  +0.000 [+0.000,+0.000]  0/0  1.0000  collapsed TF 0.059 / TF 0.087
+C9 spatial words (pooled)                            *0.272 0.463 0.519  -0.063 [-0.148,+0.024]  3/7  0.3438  collapsed MLP 0.557 / TF 0.514
+
+  expectation 4 (the three particles stay in the shuffle, >= 0.95; wrong below 0.90): particle (object) 1.000, particle (direction) 1.000, particle (subject) 1.000 -> RIGHT
+  expectation 5 (name (thing) falls: original > shuffle in 9 or more of 10 lives): 0.403 -> 0.081, 10 up / 0 down (p 0.0020) -> RIGHT
+  open question (criterion 6 physics -- (a) stays: learned from scene -> next scene; (b) collapses: leaned on the sentence-scene pairing):
+     C6 support prediction       orig 0.733 -> shuffle 0.800 (mean d -0.067, 2 up / 5 down, p 0.4531); chance 0.333; best format baseline T/S/P/V/MLP/TF on the original 30 lives: 0.956
+     C6 support pair             orig 1.000 -> shuffle 1.000 (mean d +0.000, 0 up / 0 down, p 1.0000); chance 0.500; best format baseline T/S/P/V/MLP/TF on the original 30 lives: 0.956
+     C6 contact prediction       orig 0.433 -> shuffle 0.567 (mean d -0.133, 1 up / 6 down, p 0.1250); chance 0.333; best format baseline T/S/P/V/MLP/TF on the original 30 lives: 0.178
+     C6 contact pair             orig 0.433 -> shuffle 0.583 (mean d -0.150, 1 up / 6 down, p 0.1250); chance 0.500; best format baseline T/S/P/V/MLP/TF on the original 30 lives: 0.439
+     C6 permanence prediction    orig 0.333 -> shuffle 0.167 (mean d +0.167, 6 up / 1 down, p 0.1250); chance 0.333; best format baseline T/S/P/V/MLP/TF on the original 30 lives: 0.422
+     C6 permanence pair          orig 0.883 -> shuffle 0.533 (mean d +0.350, 9 up / 0 down, p 0.0039); chance 0.500; best format baseline T/S/P/V/MLP/TF on the original 30 lives: 0.950
+
+== R3 the experience memory mix: whole - alone (expectation 6: |diff| < 0.02 on every line)
+line                                                  whole  alone    diff   shuffle w  alone    diff  per-life +/- p (v2)
+C0 element memory (pooled)                            0.441  0.442  -0.001       0.305  0.307  -0.002   5/6  1.0000
+C0 name (person) (reported)                           0.004  0.004  +0.000       0.000  0.000  +0.000   0/0  1.0000
+C0 name (box) (reported)                              0.104  0.117  -0.012       0.013  0.013  +0.000   0/4  0.1250
+C0 particle (object) (reported)                       1.000  0.996  +0.004       1.000  1.000  +0.000   1/0  1.0000
+C0 particle (direction) (reported)                    0.983  0.963  +0.021       1.000  1.000  +0.000   3/0  0.2500
+C0 name (thing) (reported)                            0.419  0.422  -0.003       0.081  0.087  -0.006   2/4  0.6875
+C0 particle (subject) (reported)                      0.979  0.979  +0.000       1.000  1.000  +0.000   0/0  1.0000
+C1 who                                                0.585  0.585  +0.000       0.433  0.433  +0.000   0/0  1.0000
+C1 what                                               0.514  0.514  +0.000       0.379  0.379  +0.000   0/0  1.0000
+C1 where                                              0.043  0.043  +0.000       0.046  0.046  +0.000   0/0  1.0000
+C2 heard once, which, right after                     0.378  0.389  -0.011       0.367  0.433  -0.067   2/4  0.6875
+C2 kept at the end (end / right after)                0.985  0.929  +0.057       1.182  0.923  +0.259   5/3  0.7266
+C3 scene -> number                                    0.103  0.102  +0.002       0.102  0.098  +0.005   6/5  1.0000
+C3 number -> scene                                    0.253  0.252  +0.002       0.265  0.260  +0.005  10/9  1.0000
+C4 untaught how many                                  0.118  0.119  -0.001       0.133  0.129  +0.004   5/5  1.0000
+C4 box emptied pair                                   0.570  0.558  +0.011       0.553  0.531  +0.022  13/8  0.3833
+C5 cross-language (pooled)                            0.401  0.401  +0.000       0.339  0.339  +0.000   0/0  1.0000
+C5 criterion 1 who in ko                              0.583  0.583  +0.000       0.392  0.392  +0.000   0/0  1.0000
+C5 criterion 1 what in ko                             0.533  0.533  +0.000       0.400  0.400  +0.000   0/0  1.0000
+C5 criterion 1 where in ko                            0.042  0.042  +0.000       0.033  0.033  +0.000   0/0  1.0000
+C5 criterion 1 who in en                              0.586  0.586  +0.000       0.475  0.475  +0.000   0/0  1.0000
+C5 criterion 1 what in en                             0.494  0.494  +0.000       0.358  0.358  +0.000   0/0  1.0000
+C5 criterion 1 where in en                            0.043  0.043  +0.000       0.061  0.061  +0.000   0/0  1.0000
+C6 support prediction                                 0.822  0.822  +0.000       0.800  0.783  +0.017   3/2  1.0000
+C6 support pair                                       1.000  0.994  +0.006       1.000  1.000  +0.000   1/0  1.0000
+C6 contact prediction                                 0.517  0.528  -0.011       0.567  0.567  +0.000   3/6  0.5078
+C6 contact pair                                       0.517  0.528  -0.011       0.583  0.583  +0.000   3/6  0.5078
+C6 permanence prediction                              0.422  0.411  +0.011       0.167  0.217  -0.050   6/5  1.0000
+C6 permanence pair                                    0.917  0.928  -0.011       0.533  0.567  -0.033   1/4  0.3750
+C7 who                                                0.636  0.636  +0.000       0.440  0.440  +0.000   0/0  1.0000
+C7 what                                               0.396  0.396  +0.000       0.219  0.219  +0.000   0/0  1.0000
+C7 where                                              0.048  0.048  +0.000       0.057  0.057  +0.000   0/0  1.0000
+C8 where now                                          0.067  0.083  -0.017       0.000  0.000  +0.000   0/1  1.0000
+C8 where now (long)                                   0.088  0.088  +0.000       0.174  0.174  +0.000   0/0  1.0000
+C8 where before                                       0.000  0.000  +0.000       0.000  0.000  +0.000   0/0  1.0000
+C8 where before (long)                                0.000  0.000  +0.000       0.000  0.000  +0.000   0/0  1.0000
+C9 spatial words (pooled)                             0.465  0.468  -0.003       0.519  0.532  -0.014   9/10 1.0000
+  expectation 6: WRONG -- C0 particle (direction) (reported) +0.021; C2 kept at the end (end / right after) +0.057
+
+== added: C2 'heard once, which, right after' and the familiarity cue (Sia L75: the option seen in the most exposure moments)
+  original 30 lives, whole: items 180; Ara right 0.378; the familiarity rule right 0.506; Ara = the familiar option 0.283; Ara right when the answer is the familiar option 33/91, when it is not 35/89
+  original 30 lives, alone: items 180; Ara right 0.389; the familiarity rule right 0.506; Ara = the familiar option 0.283; Ara right when the answer is the familiar option 34/91, when it is not 36/89
+  shuffle 10 lives, whole: items 60; Ara right 0.367; the familiarity rule right 0.517; Ara = the familiar option 0.367; Ara right when the answer is the familiar option 15/31, when it is not 7/29
+  shuffle 10 lives, alone: items 60; Ara right 0.433; the familiarity rule right 0.517; Ara = the familiar option 0.383; Ara right when the answer is the familiar option 16/31, when it is not 10/29

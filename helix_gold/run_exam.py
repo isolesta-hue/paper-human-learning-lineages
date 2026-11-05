@@ -132,12 +132,14 @@ def life_seed(life_dir):
     return int(name.rsplit("_", 1)[1]) if name.startswith("life_") else 0
 
 
-def exam_life(life_dir, out_path, seed=0, n_sessions=None):
+def exam_life(life_dir, out_path, seed=0, n_sessions=None, extra=None):
+    """extra (D81 (나), 2026-10-29): a dict of session settings added on top of the body's (exam_max.SETTINGS -- the
+    "max brain (body settings)" answer set); None = the body as it is, byte for byte (check_exam_extra.out)."""
     t0 = time.process_time()
     w, qs = CV.convert_life(life_dir)
     me = Learner3(w, seed, content=True, where="linear", rehearse=True)
     rng = np.random.default_rng(70_000 + seed)
-    settings = dict(START, kind_first=True, cue_templates=True)
+    settings = dict(START, kind_first=True, cue_templates=True, **(extra or {}))
     sents = {c: [s for _, s, _ in w.categories[c]["heard"]] for c in range(w.n_cat)}
     rows, unchanged, seen = [], True, [0]
     n = len(w.sessions) if n_sessions is None else n_sessions

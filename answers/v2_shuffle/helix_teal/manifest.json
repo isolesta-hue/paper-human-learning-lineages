@@ -1,0 +1,56 @@
+{
+ "model": "ara (Pioneer)",
+ "converter": "ara-conv v1",
+ "converter_fingerprint": "1577ace667de",
+ "runner_fingerprint": "131385ea7675",
+ "body": "s1+win2",
+ "code_commit": "1a1b285cedc38a021f7b9628cf615ff3e4ba01b3",
+ "edition_manifest_sha12": "4cbc28271999",
+ "answers": {
+  "whole": "the whole brain (transformer + experience memory mix)",
+  "alone": "the transformer part alone (memory mix off) -- 'body alone'"
+ },
+ "body_seed": "life number",
+ "python": "3.11.17",
+ "torch": "2.14.0+cu130",
+ "numpy": "2.4.6",
+ "not_supported": [
+  "when (report-only in gen-v1)",
+  "where before"
+ ],
+ "started": "2026-11-02 14:48:37 UTC",
+ "run_record": {
+  "note": "added after the run (the runner rewrites manifest.json on every resume; started / code_commit restored to the first start)",
+  "edition": "exam/v2_shuffle (shared repo commit 37c2e53, opened with exam/v2 at 2026-11-02 14:41 UTC; v2's first 10 lives, shuffled); edition_manifest_sha12 above = sha256 of the edition manifest JSON dumped with sorted keys; the manifest FILE sha256 is 7b4013d04f07 -- the same edition; the 20 model files matched the manifest's files_sha256 before the start; only lives/ and manifest.json were read (no keys/ in the repo; the runner refuses a keys path)",
+  "finished": "2026-11-04 20:12:04 UTC",
+  "segments": "32 runs of the same command: 4 stopped by the 2-hour background limit (11-02), 22 by hand right after a session end (from 11-03 00:00, to lose less than the limit would; a scratchpad helper, plan_stop.py, chose when), 5 by restarts (container 11-02 17:57, VM reboots 11-03 00:45 and 11-04 01:54, session worker 11-03 13:42 and 11-04 14:51); each resumed from the per-session checkpoints (a cut and resumed life answers exactly as an uncut one: exam_day_check_dev1000_gen-v2.txt); the runner records HEAD at each launch as code_commit (the logs were committed between segments) and pioneer/*.py is identical to 1a1b285c at every one of the 32 recorded commits",
+  "reproduction": "torch threads 1 per life process (the runner sets it), numpy OpenBLAS default threads, 4 CPUs, no GPU; Python 3.11.17, torch 2.14.0+cu130, numpy 2.4.6; 1 life at a time beside v2's 3; hosts changed with the VM reboots -- until 11-03 00:45 kernel 6.18.44-fc-v185, 11-03 00:48 to 11-04 01:54 fc-v230, from 11-04 01:56 fc-v233 on Intel Xeon @ 2.10GHz (practice CPU per session about 0.8x and 0.45x of the first host); the environment check (env_check_v2.py: fingerprints + the v1 body re-answers session 1 of v1 life_026 row for row, whole and alone) passed on all three hosts -- at the opening (env_check_v2_open.txt), after both reboots (env_check_v2_reboot1103.txt, env_check_v2_reboot1104.txt) and at the close (env_check_v2_close.txt)",
+  "timing": "timing.log (UTC time of every runner line; the segment lines at its end were reconstructed at the close: starts = the runner's own 'started' in each committed manifest.json, stops = the TaskStop time or the background task's kill mark) and timing_summary.txt (pioneer/exam_timing.py <timing.log> 2026-11-02T14:41:00Z 2026-11-03T00:45:33Z,2026-11-04T01:54:36Z 2026-11-02T14:48:37Z 1)",
+  "answers_sha256_plain_jsonl": {
+   "whole/life_000.jsonl": "349ee80857b7a0bc75b881aba8dcf665c522e72fa42f7de0d18415ec969695d0",
+   "whole/life_001.jsonl": "cee4c3bb5addc89c08eccdfff84a351fc28a5742528ea44970b2e50d1d1d352b",
+   "whole/life_002.jsonl": "7246b4e5b892ea15d67acac3acfe3e0eb8a85d7cc82c6d37bcced57d32f8ff3b",
+   "whole/life_003.jsonl": "d996a3050b8b21c8629cc5ecbbcbf7abf6bd717e183119db830f30cd976db450",
+   "whole/life_004.jsonl": "0ab1e0fa11d6a73ce7def6c2f211a7bd6fb766cfc293fa2f5d7b7f5379629f85",
+   "whole/life_005.jsonl": "ae32813eb359961ae3275c30df9a8d120861df6c18faca1ff7c1d7c39eed4821",
+   "whole/life_006.jsonl": "e110f99e956fc0ca02c3b8c643ae28b0d28e63e165208470378226a598f8f6f4",
+   "whole/life_007.jsonl": "410375fc1c17ce9744ad4328dd2e9acc1b5eafb37c246dcd718c9a6df3216d5e",
+   "whole/life_008.jsonl": "afc6845b26a43bca373ac21a77d404d0fa1fade875b96ee954fabeacb293592d",
+   "whole/life_009.jsonl": "f677dfc27ff16b3455e0ea4e39f002f53a90b416889d3baa75cbac0c3981b328",
+   "alone/life_000.jsonl": "959292f1bbb8dc3795d6f559a8ac0cf3476ea01fcd6875cb73c375f7bbb416ce",
+   "alone/life_001.jsonl": "82104cd8e96d1f25d4cf08925d3ffc8721cfe5a61381e08a71ff2edcc863fe32",
+   "alone/life_002.jsonl": "eed637b1286e8f59e63745fad0fde20d57e776cce777122da243ca14689ddc6c",
+   "alone/life_003.jsonl": "dfad1b3c1b914bcdb21f35b6545204fc980caa51fa076116d574bec8005e488d",
+   "alone/life_004.jsonl": "df1db96e11bd68b24ac6450749cf256558e9f5bc982ef6f06996750f7b759d60",
+   "alone/life_005.jsonl": "9bb35cb55e4a0cae4d4b371bebdf3e317a33f25eccdc606704e57970e7a251a0",
+   "alone/life_006.jsonl": "f11388cc8d3af837a8b21e5ed05c449c3016989737f174d724fc0891e72c8c31",
+   "alone/life_007.jsonl": "1b3df251e148fd13b0f69342fbcde452db001ea09c5aee7ee525faecfc765c75",
+   "alone/life_008.jsonl": "a09553ab997f6f9ff3c0baef5e5dd7f00c65f357bf9ec059ed9d9db2084cf859",
+   "alone/life_009.jsonl": "9fe3b2f9e792e1744646183df2dbeb9c933bc21f7936485e00086430bbcca27a"
+  },
+  "rows": {
+   "whole": 88352,
+   "alone": 88352
+  }
+ }
+}

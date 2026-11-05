@@ -1,0 +1,89 @@
+=== D49 device: first check on stub inputs (no life) ===
+--- ascii-grav seed 0: 16 sessions, 3516 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions [3]
+     falls per session (device / given): 1:u:edge+meet/until 2:u:edge+meet/until 3:u:edge+meet/until 4:u:edge+meet/until 5:u:edge+meet/until 6:u:edge+meet/until 7:u:edge+meet/until 8:u:edge+meet/until 9:u:edge+meet/until 10:u:edge+meet/until 11:u:edge+meet/until 12:u:edge+meet/until 13:u:edge+meet/until 14:u:edge+meet/until 15:u:edge+meet/until 16:u:edge+meet/until
+     falls   device until:edge+meet        given until votes [(92, 'until:edge+meet'), (54, 'until:meet+near'), (54, 'until:edge+meet+near'), (46, 'until:meet')]
+     rises   device once                   given once  votes [(13, 'once'), (8, 'until:edge+meet'), (7, 'until:edge'), (4, 'until:meet+near')]
+     pushed  device once                   given once  votes [(12, 'once'), (5, 'until:edge+meet'), (4, 'until:edge'), (3, 'until:meet+near')]
+     pulled  device once                   given once  votes [(16, 'once'), (4, 'until:near'), (4, 'until:meet+near'), (4, 'until:edge+near')]
+     rolls   device once                   given once  votes [(5, 'once'), (2, 'until:edge+meet'), (2, 'until:edge')]
+     test items answered differently at the end: none
+     time of one vote until at the end: given 0.027s, full device 0.188s
+--- ascii-grav seed 1: 16 sessions, 3522 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions [12, 13]
+     falls per session (device / given): 1:once/once 2:once/once 3:u:edge+meet/until 4:u:edge+meet/until 5:u:edge+meet/until 6:u:edge+meet/until 7:u:edge+meet/until 8:u:edge+meet/until 9:u:edge+meet/until 10:u:edge+meet/until 11:u:edge+meet/until 12:u:edge+meet/until 13:u:edge+meet/until 14:u:edge+meet/until 15:u:edge+meet/until 16:u:edge+meet/until
+     falls   device until:edge+meet        given until votes [(92, 'until:edge+meet'), (51, 'until:meet+near'), (51, 'until:edge+meet+near'), (46, 'until:meet')]
+     rises   device once                   given once  votes [(11, 'once'), (5, 'until:edge+meet'), (5, 'until:edge'), (3, 'until:near')]
+     pushed  device once                   given once  votes [(21, 'once'), (2, 'until:near'), (2, 'until:meet+near'), (2, 'until:edge+near')]
+     pulled  device once                   given once  votes [(11, 'once'), (6, 'until:edge+meet'), (4, 'until:edge'), (2, 'until:meet+near')]
+     rolls   device once                   given once  votes [(3, 'once'), (1, 'until:near'), (1, 'until:meet+near'), (1, 'until:edge+near')]
+     test items answered differently at the end: none
+     time of one vote until at the end: given 0.026s, full device 0.217s
+--- ascii-grav seed 2: 16 sessions, 3522 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions [2, 3, 4, 5, 9]
+     falls per session (device / given): 1:once/once 2:u:edge+meet/until 3:u:edge+meet/until 4:u:edge+meet/until 5:u:edge+meet/until 6:u:edge+meet/until 7:u:edge+meet/until 8:u:edge+meet/until 9:u:edge+meet/until 10:u:edge+meet/until 11:u:edge+meet/until 12:u:edge+meet/until 13:u:edge+meet/until 14:u:edge+meet/until 15:u:edge+meet/until 16:u:edge+meet/until
+     falls   device until:edge+meet        given until votes [(92, 'until:edge+meet'), (54, 'until:meet+near'), (54, 'until:edge+meet+near'), (46, 'until:meet')]
+     rises   device once                   given once  votes [(15, 'once'), (4, 'until:edge+meet'), (4, 'until:edge'), (3, 'until:near')]
+     pushed  device once                   given once  votes [(16, 'once'), (3, 'until:edge+meet'), (3, 'until:edge'), (1, 'until:near')]
+     pulled  device once                   given once  votes [(9, 'once'), (5, 'until:edge+meet'), (5, 'until:edge'), (1, 'until:near')]
+     rolls   device once                   given once  votes [(6, 'once'), (2, 'until:near'), (2, 'until:meet+near'), (2, 'until:edge+near')]
+     test items answered differently at the end: none
+     time of one vote until at the end: given 0.030s, full device 0.203s
+--- ascii-contain seed 0: 16 sessions, 3539 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions none
+     ane    device follow  given carried votes {'none': 0, 'follow': 46, 'lead': 0, 'rigid': 46}
+     yeope  device none    given not     votes {'none': 46, 'follow': 0, 'lead': 46, 'rigid': 0}
+     extra readings tie with the given ones every session: yes
+     test items answered differently at the end: none
+     time of one vote rel at the end: given 0.017s, full device 0.029s
+--- ascii-contain seed 1: 16 sessions, 3545 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions none
+     ane    device follow  given carried votes {'none': 0, 'follow': 46, 'lead': 0, 'rigid': 46}
+     yeope  device none    given not     votes {'none': 46, 'follow': 0, 'lead': 46, 'rigid': 0}
+     extra readings tie with the given ones every session: yes
+     test items answered differently at the end: none
+     time of one vote rel at the end: given 0.015s, full device 0.027s
+--- ascii-contain seed 2: 16 sessions, 3545 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions none
+     ane    device follow  given carried votes {'none': 0, 'follow': 46, 'lead': 0, 'rigid': 46}
+     yeope  device none    given not     votes {'none': 46, 'follow': 0, 'lead': 46, 'rigid': 0}
+     extra readings tie with the given ones every session: yes
+     test items answered differently at the end: none
+     time of one vote rel at the end: given 0.021s, full device 0.043s
+--- ascii-sp seed 0: 16 sessions, 4275 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions none
+     ane    device follow  given carried votes {'none': 0, 'follow': 46, 'lead': 0, 'rigid': 46}
+     yeope  device none    given not     votes {'none': 46, 'follow': 0, 'lead': 46, 'rigid': 0}
+     extra readings tie with the given ones every session: yes
+     test items answered differently at the end: none
+     time of one vote rel at the end: given 0.016s, full device 0.028s
+  K3 forced until + follow on 46 inside stories: full carries, degen leaves
+--- ascii-sp seed 1: 16 sessions, 4281 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions none
+     ane    device follow  given carried votes {'none': 0, 'follow': 46, 'lead': 0, 'rigid': 46}
+     yeope  device none    given not     votes {'none': 46, 'follow': 0, 'lead': 46, 'rigid': 0}
+     extra readings tie with the given ones every session: yes
+     test items answered differently at the end: none
+     time of one vote rel at the end: given 0.015s, full device 0.028s
+  K3 forced until + follow on 46 inside stories: full carries, degen leaves
+--- ascii-sp seed 2: 16 sessions, 4281 items
+  K1 degen = given: equal
+  K2 full device vs given: bool tables differ after sessions none
+     ane    device follow  given carried votes {'none': 0, 'follow': 46, 'lead': 0, 'rigid': 46}
+     yeope  device none    given not     votes {'none': 46, 'follow': 0, 'lead': 46, 'rigid': 0}
+     extra readings tie with the given ones every session: yes
+     test items answered differently at the end: none
+     time of one vote rel at the end: given 0.015s, full device 0.026s
+  K3 forced until + follow on 46 inside stories: full carries, degen leaves
+K1 (degen = given, 136104 item comparisons + tables every session): PASS
+K2 reading (a) @contain/@sp decided by the code: True; (b) @grav device picks the given readings at the end: True
+K3 (composition): PASS
+exit 0

@@ -1,0 +1,3 @@
+@d72rel: sessions 3 / 3; every other key equal True; records present / absent True; wall 48 s with records, 47 s without
+@d72tick: sessions 3 / 3; every other key equal True; records present / absent True; wall 54 s with records, 52 s without
+RECORDS REGRESSION PASS

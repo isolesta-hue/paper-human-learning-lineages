@@ -55,6 +55,8 @@ def apply(w, e):
         return w.put_on(e["c"], e["t"], e["b"]) if e["rel"] == "on" else w.put_in(e["c"], e["t"], e["b"])
     if t == "take":
         return w.take_out(e["c"], e["t"], e["b"])
+    if t == "empty":
+        return w.empty_out(e["c"], e["b"])
     raise ValueError(e)
 
 
@@ -424,8 +426,9 @@ class Items:
         return None
 
     def reveal(self, w, box, show, extra=None):
-        """the box emptied with no event told (the screen lowered): the shown things stand beside the box, nearest
-        columns first, lowest cells first (never in a person's column)."""
+        """the scene after the box is emptied, showing the given things (an option of the criterion-4 pair): they stand
+        beside the box, nearest columns first, lowest cells first (never in a person's column) -- World.empty_out's rule.
+        (gen-v1 showed this with no event told; gen-v2 tells the emptying in the item.)"""
         v = w.copy()
         v.inside[box] = []
         bx = v.pos[box][0]
@@ -466,8 +469,15 @@ class Items:
                     bad, how = self.reveal(w, box, hidden[:-1]), "one fewer"         # one of them is gone
                 else:
                     bad, how = self.reveal(w, box, hidden, extra=L.new_id(k)), "one more"   # one more than went in
-                opts, where = self.options(r, [self.reveal(w, box, hidden), bad])
-                self.add(4, "box emptied (possible vs impossible)", lang, "pair", {"moments": moments}, {"slot": "pair"},
+                good = self.reveal(w, box, hidden)
+                # gen-v2: the emptying is told (the asked event, as in criterion 6), so "one fewer" is impossible from the
+                # item's own information; the possible scene is the world's emptying rule itself
+                c = sorted(w.people)[0]
+                emptied = w.copy()
+                assert emptied.empty_out(c, box) and scene(emptied) == good
+                ctx = {"moments": moments, "sentences": [sentence({"type": "empty", "c": c, "b": box}, self.lex, lang)]}
+                opts, where = self.options(r, [good, bad])
+                self.add(4, "box emptied (possible vs impossible)", lang, "pair", ctx, {"slot": "pair"},
                          [o["label"] for o in opts], {"impossible": where[1], "possible": where[0]}, options=opts,
                          detail=dict(detail, impossible=how))
 

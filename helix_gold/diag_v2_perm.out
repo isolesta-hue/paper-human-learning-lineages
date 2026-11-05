@@ -1,0 +1,8 @@
+C6 permanence pair (judged items, the grader's session and rule)
+set      ed  n    acc    A>B    tie    keys possible=A   acc|possible=A   acc|possible=B
+dami     v1  180  0.456  0.489  0.000  0.456             0.439 (n 82)      0.469 (n 98)
+dami     v2  180  0.572  0.467  0.000  0.528             0.537 (n 95)      0.612 (n 85)
+ara_whole v1  180  0.933  0.511  0.000  0.456             0.988 (n 82)      0.888 (n 98)
+ara_whole v2  180  0.917  0.511  0.000  0.528             0.905 (n 95)      0.929 (n 85)
+ara_alone v1  180  0.933  0.511  0.000  0.456             0.988 (n 82)      0.888 (n 98)
+ara_alone v2  180  0.928  0.522  0.000  0.528             0.926 (n 95)      0.929 (n 85)

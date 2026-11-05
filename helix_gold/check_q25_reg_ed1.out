@@ -1,0 +1,9 @@
+F both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain seed 0, sessions compared 4 (cut exit 17): 0 other keys differ
+  multi trust: (session, old, new) [(1, 1.0, 1.0), (2, 1.0, 1.0), (3, 1.0, 1.0), (4, 1.0, 1.0)]
+  contain table right: (session, old, new) [(1, 1.0, 1.0), (2, 1.0, 1.0), (3, 1.0, 1.0), (4, 1.0, 1.0)]
+  reading keys as expected: True
+AUPJ both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+useful+usepair@askback seed 0, sessions compared 4 (cut exit 17): 0 other keys differ
+  multi trust: (session, old, new) [(1, 0.0, 0.8), (2, 0.0, 1.0), (3, 0.0, 1.0), (4, 0.0, 1.0)]
+  contain table right: (session, old, new) [(1, 0.0, 0.0), (2, 0.0, 0.0), (3, 0.0, 0.0), (4, 0.0, 0.0)]
+  reading keys as expected: False
+REGRESSION FAIL

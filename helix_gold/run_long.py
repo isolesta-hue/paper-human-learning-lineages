@@ -958,12 +958,35 @@ def d72_keys(model, w, seen, tag, scorer=None, conf=False):
         out[f"{key}{tag}"] = float(right[sel].mean())
         if getattr(w, "d72", None) not in (None, "cat", "verb"):     # every subject from 2 on
             out[f"{key}{tag} abstain"] = float(tied[sel].mean())
+            # Q28 (CLAUDE.md 실-8 (4) "틀리는 결", 2026-10-26): where the answers go -- per wrong candidate c (the item's own
+            # candidate order: for "next", c1 = stay and c2, c3 = the two other neighbours), the share of items whose
+            # strictly highest candidate is c. A record only; the "d72pick" name keeps it out of every "d72 <kind> " reading
+            for c_ in range(1, sc.shape[1]):
+                rest_ = [q_ for q_ in range(sc.shape[1]) if q_ != c_]
+                won_ = (sc[:, c_] > sc[:, rest_].max(1).values).float()
+                out[f"d72pick {key[4:]}{tag} c{c_}"] = float(won_[sel].mean())
     if conf:                                        # D82: the answer's confidence among the item's own candidates
         cf = torch.softmax(sc, dim=1).max(1).values
         for key in sorted(set(kinds_)):
             sel = torch.tensor([k_ == key for k_ in kinds_])
             out[f"d82 {key}{tag} conf"] = float(cf[sel].mean())
             out[f"d82 {key}{tag} pairs"] = [[round(float(a), 5), float(b)] for a, b in zip(cf[sel], right[sel])]
+        for name in ("whole", "body"):              # D82 second step ("+unexpl"): the least-explained element of the item
+            rec = getattr(model, f"unexpl_{name}", None)
+            if rec is None:
+                continue
+            els = sorted(rec)
+            shuf = dict(zip(els, [rec[els[i]] for i in np.random.RandomState(0).permutation(len(els)).tolist()]))
+            for var, rr in (("", rec), (" shuf", shuf)):
+                ex = torch.tensor([min([(rr.get(x, (0, 0))[0] + 1) / (rr.get(x, (0, 0))[1] + 2) for x in s_] or [0.5])
+                                   for _, s_, _ in items])
+                c2 = cf * ex
+                for key in sorted(set(kinds_)):
+                    sel = torch.tensor([k_ == key for k_ in kinds_])
+                    lab = f"d82e {key}{tag} {name}{var}"
+                    out[f"{lab} expl"] = float(ex[sel].mean())
+                    out[f"{lab} conf"] = float(c2[sel].mean())
+                    out[f"{lab} pairs"] = [[round(float(a), 5), float(b)] for a, b in zip(c2[sel], right[sel])]
     return out
 
 
@@ -1192,6 +1215,28 @@ def c8_keys(model, items, w, tag):
     return out
 
 
+def answering_view(wm, sents):
+    """finding 178 (2026-10-25): the world model that answers these questions, for the reading keys ("contain table right",
+    "multi trust"). Under "+useful" every answer goes through a copy made of the parts that speak in the question's form and
+    the original never builds its books, so its tables stay empty; read a fresh copy of the speaking parts in the commonest
+    form of `sents` (made from the learner as the answering copies are, never stored, so measuring changes no state). Without
+    "+useful": the world model itself, read as before."""
+    if not getattr(wm, "useful", False):
+        return wm
+    import worldmodel as WM_
+    from collections import Counter
+    sig = Counter(wm.use_sig([x for x in s_ if x >= 0]) for s_ in sents).most_common(1)[0][0]
+    speak = frozenset(a for p, a in WM_.GATED if getattr(wm, a, False) and wm.use_say(p, sig))
+    old = wm.use_views.pop(speak, None)
+    v = wm._use_view(speak)
+    del wm.use_views[speak]
+    if old is not None:
+        wm.use_views[speak] = old
+    v.refresh()
+    v.learn_particles()                             # as the copy does before it answers (track_state); without it the
+    return v                                        # fresh copy has no start particle and its relation table stays empty
+
+
 def life(cond, seed):
     global _cpu0
     LIFE_CPU["ref"], LIFE_CPU["cum"], LIFE_CPU["resumed"] = ref_job(), [], False
@@ -1204,6 +1249,7 @@ def life(cond, seed):
                      "ascii-d72cat" if "@d72cat" in cond else "ascii-d72verb" if "@d72verb" in cond else
                      "ascii-d72chain" if "@d72chain" in cond else "ascii-d72neg" if "@d72neg" in cond else
                      "ascii-d72ice" if "@d72ice" in cond else "ascii-d72next" if "@d72next" in cond else
+                     "ascii-d72rel" if "@d72rel" in cond else "ascii-d72tick" if "@d72tick" in cond else "ascii-d72srel" if "@d72srel" in cond else "ascii-d72stick" if "@d72stick" in cond else "ascii-d72swhen" if "@d72swhen" in cond else
                      "ascii-hold" if "@hold" in cond else "ascii-nwf" if "@nwf" in cond else "ascii-nw" if "@nw" in cond else "ascii-kor" if "@kor" in cond else
                      "ascii-spshuf" if "@spshuf" in cond else "ascii-sp" if "@sp" in cond else
                      "ascii-whenshuf" if "@whenshuf" in cond else "ascii-when" if "@when" in cond else
@@ -1218,6 +1264,12 @@ def life(cond, seed):
                      "ascii-viewpt" if "@viewpt" in cond else "ascii-goal" if "@goal" in cond else "ascii-self" if "@self" in cond else
                      "ascii") if ascii_world else "life32blind" if "@blind" in cond else
                     "life32share" if "@share" in cond else WORLD, seed)
+    if "@askback" in cond or "@asknone" in cond:    # D85: the reactive partner asks from the words, answer back or not
+        import partner
+        partner.add(w, answer="@askback" in cond)
+    if "@nopoint" in cond:                          # D113 T1: the world does not point (nopoint.py) -- after the partner
+        import nopoint
+        nopoint.apply(w)
     torch.manual_seed(seed)
     rng = np.random.default_rng(70_000 + seed)
     mrng = np.random.default_rng(60_000 + seed)
@@ -1230,6 +1282,7 @@ def life(cond, seed):
                       rehearse="+rehearse" in cond)   # readiness step 2 (2026-10-17): Module A rehearses until recalled
     me.model.known_only = "+knownonly" in cond       # D26 (1) S1: only words heard so far are answer candidates
     me.bg_pool = "+bgpool" in cond                  # finding 118: the world-shaped eye's background from partnerless words
+    me.unexpl = "+unexpl" in cond                   # D82 second step: predict first, compare after (record only)
     d25_mode = next((m for m in "NUFKME" if f"+d25{m}" in cond), None)   # D25 (2026-10-13): parts -> body, edition 1
     if d25_mode:
         import d25
@@ -1278,6 +1331,21 @@ def life(cond, seed):
         me.model.wm.gate = "+gate" in cond                                         # D69: each part earns its say (self-trust)
         me.model.wm.useful = "+useful" in cond                                     # D83 (1): a part speaks where it helped
         me.model.wm.use_mode = ("quiet" if "+usequiet" in cond else "shuf" if "+useshuf" in cond else None)  # references
+        me.model.wm.use_pair = "+usepair" in cond                                 # D85: a part graded with a half part
+        me.model.wm.branch = "+branch" in cond                                    # D87 section 6: branches made from the record
+        me.model.wm.branch_shuf = "+branchshuf" in cond                           # (reference: the residual moves permuted)
+        me.model.wm.timeline = "+timeline" in cond                                # D93 / finding 182: the time axis
+        me.model.wm.tl_pred = "+tlpred" in cond                                   # T2: kinds by the wall-aware landing
+        me.model.wm.tl_when = "+tlwhen" in cond                                   # T2: "when" on the story's axis
+        me.model.wm.tl_quiet = "+tlquiet" in cond                                 # Q33: out of the learner's own choices
+        me.model.wm.tl_gen = "+tlgen" in cond                                     # D95: one general reader
+        me.model.wm.tl_hush = me.model.wm.tl_quiet                                # (on from birth until a measurement)
+        me.model.wm.xsit = "+xsit" in cond                                        # D113: names -> places across situations
+        if "+evdeg" in cond or "+evfull" in cond:     # D49 (11-03, after v2's answers): the distance-event device on the
+            import distev                             # slots of "+grav" / "+contain" (distev.py; "+evdeg" = the parts'
+            if "+evdeg" in cond and "+evfull" in cond:    # two readings -- T0, "+evfull" = every reading -- T1)
+                raise ValueError("D49: one device mode per life")
+            distev.install(me.model.wm, "degen" if "+evdeg" in cond else "full")
         me.keep_order, me.order_log = True, []
     method = cond.startswith("both") or cond == "tf+method"
     wake, aware = "wake" in cond, "aware" in cond
@@ -1327,7 +1395,9 @@ def life(cond, seed):
         settings["d25_mark"] = "none"
         if "+fix" in cond:                          # finding 92: the four template repairs
             settings.update(cue_kinds=True, cue_specific=True, cue_members_vote=True, cue_pure=True)
-    if "+world" in cond:                            # finding 82: connections and templates from first-hand evidence only
+    # finding 82: connections and templates from first-hand evidence only. Q23 (2026-10-24): "+world" was also true for the
+    # "+worldeye" flag (finding 102's glyph lives had it on in one arm only); the eye flag no longer turns it on
+    if "+world" in cond.replace("+worldeye", ""):
         settings["hebb_source"] = "world"
     if "-side" in cond:                             # self-made practice through its own side part (source axis in learning)
         settings["self_side"] = True
@@ -1437,16 +1507,26 @@ def life(cond, seed):
     if _sd:
         import statediff_voy as SD
         _sd_x = lambda: {"rpe": rpe, "expect": expect, "acc_now": acc_now, "settings": settings, "rng": rng, "mrng": mrng}
-    _start, _rs = 0, resume_load(cond, seed)      # D11: a restarted life goes on after its last finished session
-    if _rs is not None:
-        resume_restore(sys._getframe(), _rs)
-        _start = _rs["i"] + 1
-        _cpu0 = time.process_time() - (_rs["cum"][-1] if _rs["cum"] else 0.0)
     # D80 v1: the episode store; "+epi" (D72 subject 4, 2026-10-22): the same store in any world, its EQ1 answers kept beside
     epi = EpisodeStore(w.channel_of) if "@seq" in cond or "+epi" in cond else None
     # D80 v2: with the scene part, a second store whose where lines also hold the cells told in words (expected scenes)
     epi2 = EpisodeStore(w.channel_of, books=me.model.scene) if epi is not None and \
         getattr(me.model, "scene", None) is not None else None
+    # (2026-10-26, found while writing D89: the two stores were made AFTER the resume below, so a resumed life went on with
+    # empty stores -- its " eq1" / seq keys after the resume point differed from an unbroken life's; no resumed "+epi" or
+    # "@seq" life is found in the logs; made before it now, a resumed life gets its saved stores back; an unbroken life is
+    # unchanged -- check_d89_reg.py)
+    _start, _rs = 0, resume_load(cond, seed)      # D11: a restarted life goes on after its last finished session
+    if _rs is not None:
+        resume_restore(sys._getframe(), _rs)
+        _start = _rs["i"] + 1
+        _cpu0 = time.process_time() - (_rs["cum"][-1] if _rs["cum"] else 0.0)
+    # D89 (play.py): Dami's acts in the bell rooms it meets ("+play", "+playrand", "+playshuf") or as many more heard pairs
+    # ("+hearmore"), after each room's heard material; None (every other condition) = as before
+    play_mode = None
+    if "@d72next" in cond:
+        import play as PLAY_
+        play_mode = PLAY_.mode_of(cond)
     for i, new_cats in enumerate(sessions):
         if i < _start:
             continue
@@ -1454,6 +1534,8 @@ def life(cond, seed):
             SD.mark(i, "top", me, _sd_x())
         if getattr(getattr(me.model, "wm", None), "measure_only", False):
             me.model.wm.silent = True               # "+wmmeasure": the part keeps silent through the session
+        if getattr(getattr(me.model, "wm", None), "tl_quiet", False):
+            me.model.wm.tl_hush = True              # Q33 "+tlquiet": the time-axis part keeps out of the session's choices
         if "recomb-alt" in cond:
             # diagnostic (finding 79): the trend signal's partial gain may come from its flicker = practice every other
             # session (spacing), not from detecting anything -- practice on even sessions, off on odd, told from outside
@@ -1464,6 +1546,7 @@ def life(cond, seed):
             settings = dict(settings, setter=None)
         old = list(seen)
         seen += new_cats
+        play_rec = PLAY_.session(me, w, sents, new_cats, play_mode, seed, i) if play_mode is not None else None   # D89
         if getattr(me.model, "scene", None) is not None:   # D75: the scene part reads the new rooms' moments in time order
             for c in new_cats:
                 me.model.scene.observe([s_ for _, s_, _ in w.categories[c]["heard"]])
@@ -1810,6 +1893,8 @@ def life(cond, seed):
         if getattr(getattr(me.model, "wm", None), "measure_only", False):
             me.model.wm.silent = False              # "+wmmeasure": it answers when measured (after the method layer's own
                                                     # forgetting check above -- that check is one of the learner's decisions)
+        if getattr(getattr(me.model, "wm", None), "tl_quiet", False):
+            me.model.wm.tl_hush = False             # Q33 "+tlquiet": it answers when measured (the same place)
         st = measure(me, tests, seen, new_cats, curves, seed)
         st["older"] = acc_items(me.model, [(cx, t) for c in old for kind, cx, t in tests[c]]) if old else np.nan
         if d25_mode:                                # D25: the body alone (world model silent), then the sleep
@@ -1876,6 +1961,10 @@ def life(cond, seed):
                     st.update(me.model.scene.record())
         if "@d72" in cond:                          # D72 (learning-power test): times heard so far + the four-way keys
             st.update(d72_keys(me.model, w, seen, "", conf="+d82" in cond))
+            if any(f_ in cond for f_ in ("@d72rel", "@d72tick", "@d72srel", "@d72stick")):   # D93 (a): the relation probe's
+                # readings (records only; in the story editions on the first items, beside the story items' own keys)
+                import rel_probe
+                st.update(rel_probe.d93_keys(me, w, seen, seed))
             if epi is not None:                     # the same items answered with the order device (D80 v1.1 rule EQ1)
                 st.update(d72_keys(me.model, w, seen, " eq1", scorer=lambda m_, c_: epi.scores(m_, c_, "EQ1")))
             wm_7 = getattr(me.model, "wm", None)
@@ -1898,6 +1987,8 @@ def life(cond, seed):
             wh_ = [(k_, s_, ans) for c in seen for k_, s_, ans in w.categories[c].get("when", [])]
             if wh_:
                 st.update(when_keys(me.model, wh_, ""))
+                import when_probe                   # D94 (a): the "when" probe's readings (records only)
+                st.update(when_probe.d94_keys(me, w, seen, seed))
                 wm_w = getattr(me.model, "wm", None)
                 if wm_w is not None:                # the body alone (the world model silent; D21)
                     was_w = getattr(wm_w, "silent", False)
@@ -1974,6 +2065,13 @@ def life(cond, seed):
                     st[f"chain {tag_}"] = acc_items(me.model, it_) if it_ else np.nan
             sto = [(s_, ans[0]) for c in seen for _, s_, ans in w.categories[c].get("story", [])]
             st["story"] = acc_items(me.model, sto) if sto else np.nan
+            if sto and ("@askback" in cond or "@asknone" in cond):    # D85: the body alone on the stories (world model
+                wm_k = getattr(me.model, "wm", None)                   # silent, D21) -- does the answer given back teach it?
+                if wm_k is not None:
+                    was_k = getattr(wm_k, "silent", False)
+                    wm_k.silent = True
+                    st["story body"] = acc_items(me.model, sto)
+                    wm_k.silent = was_k
             if sto and getattr(me.model, "wm", None) is not None:   # diagnostic: the world model's own answer alone
                 import lab2 as L_
                 cx_, tg_ = L_.items_tensor(sto)
@@ -2051,10 +2149,11 @@ def life(cond, seed):
                     st[f"contain {kc}"] = acc_items(me.model, sub) if sub else np.nan
                 wm_ = getattr(me.model, "wm", None)
                 if wm_ is not None:
-                    wm_.learn_rel()
+                    rv_ = answering_view(wm_, [s_ for _, s_, _ in ct])     # finding 178: the copy that answers
+                    rv_.learn_rel()
                     pof = getattr(w, "particle_of", {})
-                    st["contain table right"] = float(wm_.rel_effect.get(pof.get("ANE"), None) is True and
-                                                      wm_.rel_effect.get(pof.get("YEOPE"), None) is False)
+                    st["contain table right"] = float(rv_.rel_effect.get(pof.get("ANE"), None) is True and
+                                                      rv_.rel_effect.get(pof.get("YEOPE"), None) is False)
             gr = [(kind_, s_, ans[0]) for c in seen for kind_, s_, ans in w.categories[c].get("grav", [])]
             if gr:                                  # stage-1 step 4+: gravity / support
                 for kg in ("floor", "stack", "step"):
@@ -2076,6 +2175,11 @@ def life(cond, seed):
                     wm_.learn_until()
                     st["grav falls repeats"] = float(wm_.until_of.get(int(w.verbs[0]), False))
                     st["grav others repeat"] = float(np.mean([wm_.until_of.get(int(v), False) for v in w.verbs[1:]]))
+                    if getattr(wm_, "dev_mode", None) == "full":    # D49 T1 (11-03): the device's own reading of "falls"
+                        import distev as DV_                         # (record only; "+evfull" lives alone -- the "+evdeg"
+                        r_ = wm_.move_of.get(int(w.verbs[0]), "once")  # records of T0 stay as they were)
+                        st["ev falls given"] = float(r_ == DV_.GIVEN_UNTIL)
+                        st["ev falls reading"] = float(DV_.MOVE_READINGS.index(r_))
             if any(w.categories[c].get("tale") for c in seen):     # D22: frames vs reality (record only)
                 for kt in ("in", "transfer"):
                     sub = [(s_, ans[0]) for c in seen for k_, s_, ans in w.categories[c].get("tale", []) if k_ == f"tale {kt}"]
@@ -2144,7 +2248,10 @@ def life(cond, seed):
                     wt_ = me.model.wm.term(cx_)
                     st["multi wm fired"] = float((wt_.sum(1) > 0).float().mean())
                     st["multi wm right"] = float(((wt_.argmax(1) == tg_) & (wt_.sum(1) > 0)).float().mean())
-                    st["multi trust"] = me.model.wm.track_trust[0] / max(me.model.wm.track_trust[1], 1)
+                    rv_ = answering_view(me.model.wm, [s_ for _, s_, _ in mu])   # finding 178: the copy that answers
+                    if rv_ is not me.model.wm:
+                        rv_.trusted()
+                    st["multi trust"] = rv_.track_trust[0] / max(rv_.track_trust[1], 1)
         if graded and last_pick is not None:        # finding 119, checking only: the eye's latest choice on the outside test
             m_ = me.model
             keep_ = (getattr(m_, "chunk_w", 1.0), getattr(m_, "assoc_w", 1.0))
@@ -2197,8 +2304,30 @@ def life(cond, seed):
                     st[f"use {p_} says in"] = float(sum(wm_g.use_say(p_, s_) for s_ in sg_))
                     st[f"use {p_} said rows"] = float(wm_g.use_count.get(f"say {p_}", 0))
             st["use rows"] = float(wm_g.use_count.get("rows", 0))
+            if getattr(wm_g, "tl_quiet", False):    # Q33: the learner's own calls the time-axis part would have answered
+                st["use timeline hushed rows"] = float(wm_g.use_count.get("tl hushed", 0))
             dec_ = wm_g.use_count.get("backoff", 0) + wm_g.use_count.get("in form", 0)
             st["use backoff share"] = float(wm_g.use_count.get("backoff", 0) / max(dec_, 1))  # of decisions made by a record
+            if getattr(wm_g, "use_pair", False):        # D85 "+usepair": the pairs that earned a say at the last grading
+                st["use pairs"] = float(len(wm_g.use_pairs))
+                for (p_, q_, s_) in wm_g.use_pairs:
+                    st[f"use pair {p_}+{q_}"] = st.get(f"use pair {p_}+{q_}", 0.0) + 1.0
+        if wm_g is not None and getattr(wm_g, "branch", False):   # D87 section 6: the branches made so far (a record only)
+            wm_g.learn_branches()
+            bells_ = {int(t) for t in getattr(w, "d72_words", [])}
+            st["branch residuals"] = float(wm_g.branch_stats.get("residuals", 0))
+            st["branch candidates"] = float(wm_g.branch_stats.get("candidates", 0))
+            st["branch made"] = float(len(wm_g.branch_books))
+            st["branch bell made"] = float(sum(1 for (lag_, x_) in wm_g.branch_books if lag_ == "lag1" and x_ in bells_))
+            st["branch false"] = float(sum(1 for (lag_, x_) in wm_g.branch_books if not (lag_ == "lag1" and x_ in bells_)))
+            for j_, b_ in enumerate(getattr(w, "d72_words", [])):
+                st[f"branch bell{j_}"] = float(("lag1", int(b_)) in wm_g.branch_books)
+        if wm_g is not None and getattr(wm_g, "timeline", False):   # D93: what the time axis has learned (a record only)
+            st.update(wm_g.tl_record())
+        if play_rec is not None:                    # D89: this session's acts / more heard pairs (counts; a record)
+            st.update(play_rec)
+        if getattr(w, "partner_added", None) is not None:      # D85: the partner's exchanges in this world
+            st["partner added"] = float(w.partner_added)
         steps.append(st)
         LIFE_CPU["cum"].append(time.process_time() - _cpu0)
         progress_line(cond, seed, i, len(sessions))                # D57: a record only, never part of the result
@@ -2242,7 +2371,8 @@ def ref_job():
 # (3) map_lives(): one process per life (= chunksize 1); a dead worker (e.g. the kernel's out-of-memory kill, exit -9) is
 #     named on stderr at once and the step FAILS at the end (the other lives finish and are cached first) instead of
 #     waiting forever as Pool.map did (10-14: three lives lost silently); a new life starts only when the free memory
-#     covers the running lives' expected peaks (recorded "peak_rss_gb" of the condition, else RIE_LIFE_GB, else 2 GB)
+#     covers the running lives' expected peaks (recorded "peak_rss_gb" of the condition, else the larger of RIE_LIFE_GB
+#     (else 2 GB) and the nearest recorded condition's -- nearest_peak_gb, 11-04)
 #     plus its own -- at least one life always runs.
 PROGRESS = CACHE + "_progress"
 _ALARM = {}
@@ -2298,7 +2428,10 @@ def progress_line(cond, seed, i, n):
 
 
 def _mem_free_gb():
-    """the smaller of MemAvailable and the cgroup's room (memory.max - memory.current); None if unreadable"""
+    """the smaller of MemAvailable and the cgroup's room (memory.max - memory.current); None if unreadable.
+    (2026-10-29: the container's limit sits on a cgroup-v1 memory controller at this process's own path -- 13.4 GiB under
+    a 16 GB machine -- which the v2 files above do not show; the gate counted 2.6 GB too many and a D95 life was killed by
+    the kernel (exit -9). v1: limit_in_bytes - (usage_in_bytes - total_inactive_file), the reclaimable cache added back.)"""
     free = None
     try:
         with open("/proc/meminfo") as f:
@@ -2316,6 +2449,24 @@ def _mem_free_gb():
             free = room if free is None else min(free, room)
     except Exception:
         pass
+    try:
+        with open("/proc/self/cgroup") as f:
+            rel = next(l.strip().split(":", 2)[2] for l in f if l.split(":")[1:2] == ["memory"])
+        base = os.path.join("/sys/fs/cgroup/memory", rel.lstrip("/"))
+        with open(os.path.join(base, "memory.limit_in_bytes")) as f:
+            lim = int(f.read())
+        if lim < 2 ** 60:
+            with open(os.path.join(base, "memory.usage_in_bytes")) as f:
+                use = int(f.read())
+            inactive = 0
+            with open(os.path.join(base, "memory.stat")) as f:
+                for l in f:
+                    if l.startswith("total_inactive_file "):
+                        inactive = int(l.split()[1])
+            room = (lim - use + inactive) / 2 ** 30
+            free = room if free is None else min(free, room)
+    except Exception:
+        pass
     return free
 
 
@@ -2330,8 +2481,58 @@ def _rss_gb(pid):
     return 0.0
 
 
+def _parts(c):
+    """a condition's parts: its head and each "+..." / "@..." flag"""
+    import re
+    return frozenset(re.findall(r"[+@][^+@]+", c)) | {re.match(r"[^+@]*", c).group(0)}
+
+
+def _world_name(c):
+    """the world's name in a condition ("both@ascii@sp@nopoint+..." -> "sp"; "both@ascii+..." -> "")"""
+    head = c.split("+")[0].split("@")
+    return head[2] if len(head) > 2 else ""
+
+
+_NEAR = {}
+
+
+def nearest_peak_gb(cond, least=0.8):
+    """(2026-11-04: the third life lost to a fallback set too low -- 10-28 D95, 11-03 D49 T0, 11-04 D113, each a new
+    condition name with no record of its own and RIE_LIFE_GB taken from another world's brain) 1.1 x the largest
+    whole-life peak among the recorded conditions nearest to this one: the same world first, then the most parts shared
+    (Jaccard of the parts, at least `least`); None if no record is that near. life_peak_gb takes the larger of it and
+    RIE_LIFE_GB, so it can only hold a life back, never start one sooner -- scheduling only, never part of a result."""
+    if cond not in _NEAR:
+        import glob
+        import json
+        import re
+        mine, world, best, peaks = _parts(cond), _world_name(cond), None, []
+        for f in glob.glob(os.path.join(CACHE + "_cpu", "seed*.json")):
+            m = re.fullmatch(r"seed\d+_(.+)\.json", os.path.basename(f))
+            if not m or m.group(1) == cond:
+                continue
+            theirs = _parts(m.group(1))
+            s = len(mine & theirs) / len(mine | theirs)
+            key = (_world_name(m.group(1)) == world, s)
+            if s < least or (best is not None and key < best):
+                continue
+            try:
+                with open(f) as fh:
+                    d = json.load(fh)
+            except Exception:
+                continue
+            if not d.get("peak_rss_gb") or d.get("resumed"):
+                continue
+            if best is None or key > best:
+                best, peaks = key, []
+            peaks.append(d["peak_rss_gb"])
+        _NEAR[cond] = 1.1 * max(peaks) if peaks else None
+    return _NEAR[cond]
+
+
 def life_peak_gb(task):
-    """the expected peak memory of a task: the recorded peaks of its condition, else RIE_LIFE_GB, else 2 GB; a life that
+    """the expected peak memory of a task: the recorded peaks of its condition, else the larger of RIE_LIFE_GB (else 2 GB)
+    and the nearest recorded condition's (nearest_peak_gb, 11-04); a life that
     will go on from a written D11 state needs more -- x1.6 (check_resume: the @ten life with every part on, resumed after
     session 11, held 6.8 GB late in life against a 4.3 GB peak uninterrupted; a gate only, never part of a result)"""
     base = None
@@ -2345,6 +2546,12 @@ def life_peak_gb(task):
         pass
     if base is None:
         base = float(os.environ.get("RIE_LIFE_GB", 2.0))
+        try:
+            near = nearest_peak_gb(task[1])
+            if near is not None:
+                base = max(base, near)
+        except Exception:
+            pass
     try:
         if _resume_ok() and os.path.exists(resume_path(task[1], task[0])):
             return 1.6 * base
@@ -2386,8 +2593,14 @@ def map_lives(tasks, workers, fn=None, peak=None):
         return free - owed >= need[j]
 
     while todo or running:
-        while todo and len(running) < workers and room(todo[0]):
-            j = todo.pop(0)
+        # (2026-10-28, D95: the head of the list alone was tried -- a resumed "@when" life needing ~8 GB held back every
+        # small life behind it, so a piece ran one life at a time) the first task in order that fits; scheduling only --
+        # every life is its own seed's, cached, so the order never changes a result
+        while todo and len(running) < workers:
+            j = next((j_ for j_ in todo if room(j_)), None)
+            if j is None:
+                break
+            todo.remove(j)
             if j not in need:
                 need[j] = peak(tasks[j])
             p = ctx.Process(target=child, args=(j,))

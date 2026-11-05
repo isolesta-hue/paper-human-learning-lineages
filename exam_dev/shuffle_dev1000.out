@@ -1,0 +1,365 @@
+# GENERATOR 11 dev check (dev seed 1000, 10 lives; 2026-10-25)
+{"generator": "gen-v2", "label": "dev1000", "lives": 10}
+life_000: moments 1824, sentence changed 1777
+life_001: moments 1825, sentence changed 1777
+life_002: moments 1836, sentence changed 1795
+life_003: moments 1889, sentence changed 1843
+life_004: moments 1883, sentence changed 1835
+life_005: moments 1886, sentence changed 1836
+life_006: moments 1851, sentence changed 1797
+life_007: moments 1847, sentence changed 1804
+life_008: moments 1767, sentence changed 1722
+life_009: moments 1882, sentence changed 1833
+invariants: lives 10, items/keys identical, fields, per-session sentence multisets -> OK
+moments 18490, sentence changed 18019 (0.975) -> OK
+per group: normal -> shuffle (each baseline)
+c0 name (box)                                M 0.00>0.00 C 0.85>0.00 N 1.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c0 name (person)                             M 0.25>0.25 C 0.94>0.01 N 0.94>0.00 B 0.12>0.12 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c0 name (thing)                              M 0.00>0.00 C 0.98>0.21 N 1.00>0.26 B 0.06>0.06 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c0 particle (direction)                      M 0.00>0.00 C 0.00>0.00 N 0.57>0.51 B 1.00>1.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c0 particle (object)                         M 0.00>0.00 C 0.09>0.11 N 0.60>0.65 B 1.00>1.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c0 particle (subject)                        M 0.50>0.50 C 0.50>0.50 N 0.65>0.56 B 1.00>1.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c1 new combination what                      M 0.33>0.33 C 0.22>0.27 N 0.19>0.30 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c1 new combination where                     M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.26>0.03 S 0.00>0.00
+c1 new combination who                       M 0.33>0.33 C 0.47>0.38 N 0.51>0.41 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name end x1                      M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name end x2                      M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name end x4                      M 0.00>0.00 C 0.00>0.00 N 0.15>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name end x8                      M 0.00>0.00 C 0.00>0.00 N 0.45>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name right after x1              M 0.00>0.00 C 0.00>0.00 N 0.05>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name right after x2              M 0.00>0.00 C 0.00>0.00 N 0.15>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name right after x4              M 0.00>0.00 C 0.00>0.00 N 0.50>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word name right after x8              M 0.00>0.00 C 0.05>0.00 N 0.80>0.05 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which end x1                     M 0.58>0.58 C 0.55>0.62 N 0.10>0.65 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which end x2                     M 0.42>0.42 C 0.55>0.40 N 0.55>0.42 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which end x4                     M 0.57>0.57 C 0.77>0.53 N 0.65>0.45 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which end x8                     M 0.45>0.45 C 0.95>0.38 N 0.90>0.40 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which right after x1             M 0.42>0.42 C 0.45>0.40 N 0.10>0.38 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which right after x2             M 0.50>0.50 C 0.58>0.55 N 0.50>0.53 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which right after x4             M 0.52>0.52 C 0.78>0.57 N 0.70>0.57 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c2 new word which right after x8             M 0.63>0.63 C 0.97>0.57 N 0.95>0.43 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c3 next number (report only)                 M 0.02>0.02 C 0.01>0.01 N 0.04>0.04 B 0.04>0.04 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c3 number -> scene                           M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c3 scene -> number                           M 0.10>0.10 C 0.10>0.10 N 0.10>0.10 B 0.08>0.08 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c4 box emptied (possible vs impossible)      M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.58>0.58 S 0.58>0.58
+c4 how many inside taught                    M 0.40>0.40 C 0.38>0.38 N 0.35>0.36 B 0.31>0.31 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c4 how many inside untaught                  M 0.12>0.12 C 0.10>0.10 N 0.10>0.10 B 0.06>0.06 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c5 cross-language what                       M 0.34>0.34 C 0.23>0.36 N 0.21>0.39 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c5 cross-language where                      M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.20>0.00 S 0.00>0.00
+c5 cross-language who                        M 0.52>0.52 C 0.62>0.50 N 0.59>0.47 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c6 contact pair                              M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.18>0.00 S 0.00>0.00
+c6 contact pair novel                        M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.15>0.00 S 0.00>0.00
+c6 contact prediction                        M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.18>0.00 S 0.00>0.00
+c6 contact prediction novel                  M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c6 permanence pair                           M 0.47>0.47 C 0.78>0.47 N 0.85>0.48 B 0.00>0.00 L 0.00>0.00 T 0.95>0.00 S 0.00>0.00
+c6 permanence pair novel                     M 0.38>0.38 C 0.70>0.48 N 0.80>0.53 B 0.00>0.00 L 0.00>0.00 T 0.80>0.00 S 0.00>0.00
+c6 permanence prediction                     M 0.30>0.30 C 0.50>0.30 N 0.53>0.30 B 0.00>0.00 L 0.00>0.00 T 0.58>0.00 S 0.00>0.00
+c6 permanence prediction novel               M 0.37>0.37 C 0.70>0.47 N 0.80>0.47 B 0.00>0.00 L 0.00>0.00 T 0.85>0.37 S 0.37>0.37
+c6 solidity pair                             M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.88>1.00 S 1.00>1.00
+c6 solidity pair novel                       M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.87>1.00 S 1.00>1.00
+c6 solidity prediction                       M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.88>1.00 S 1.00>1.00
+c6 solidity prediction novel                 M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.87>1.00 S 1.00>1.00
+c6 support pair                              M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.93>0.00 S 0.00>0.00
+c6 support pair novel                        M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c6 support prediction                        M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.93>0.00 S 0.00>0.00
+c6 support prediction novel                  M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c7 story what                                M 0.33>0.33 C 0.30>0.34 N 0.35>0.27 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c7 story when                                M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 1.00>1.00 T 0.00>0.00 S 0.00>0.00
+c7 story where                               M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.19>0.07 S 0.00>0.00
+c7 story who                                 M 0.51>0.51 C 0.74>0.52 N 0.75>0.53 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c8 where before long                         M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c8 where before normal                       M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.13>0.00 S 0.00>0.00
+c8 where now long                            M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c8 where now normal                          M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.07>0.00 S 0.00>0.00
+c9 event -> word                             M 0.50>0.50 C 0.50>0.50 N 0.50>0.50 B 0.50>0.50 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c9 scene -> word                             M 0.00>0.00 C 0.38>0.23 N 0.51>0.38 B 0.31>0.31 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+c9 word -> scene                             M 0.00>0.00 C 0.00>0.00 N 0.00>0.00 B 0.00>0.00 L 0.00>0.00 T 0.00>0.00 S 0.00>0.00
+DONE
+
+== M on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)
+  criterion 0: (c) holds
+     element memory (pooled): acc 0.091, upper 0.112, n 880, line 0.99 -> collapsed
+  criterion 1: (c) holds
+     who: acc 0.333, upper 0.395, n 240, line 0.85 -> collapsed
+     what: acc 0.325, upper 0.387, n 240, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.023, n 166, line 0.85 -> collapsed
+  criterion 2: (c) holds
+     heard once, which, right after: acc 0.417, upper 0.543, n 60, line 0.60 -> collapsed
+  criterion 3: (c) holds
+     scene -> number: acc 0.100, upper 0.133, n 400, line 0.90 -> collapsed
+     number -> scene: acc 0.000, upper 0.019, n 200, line 0.90 -> collapsed
+  criterion 4: (c) holds
+     untaught how many: acc 0.125, upper 0.173, n 240, line 0.80 -> collapsed
+     box emptied pair: acc 0.000, upper 0.012, n 320, line 0.85 -> collapsed
+  criterion 5: (c) holds
+     cross-language (pooled): acc 0.335, upper 0.382, n 409, line 0.70 -> collapsed
+     criterion 1 who in ko: acc 0.342, upper 0.430, n 120, line 0.85 -> collapsed
+     criterion 1 what in ko: acc 0.342, upper 0.430, n 120, line 0.85 -> collapsed
+     criterion 1 where in ko: acc 0.000, upper 0.042, n 88, line 0.85 -> collapsed
+     criterion 1 who in en: acc 0.325, upper 0.413, n 120, line 0.85 -> collapsed
+     criterion 1 what in en: acc 0.308, upper 0.396, n 120, line 0.85 -> collapsed
+     criterion 1 where in en: acc 0.000, upper 0.047, n 78, line 0.85 -> collapsed
+  criterion 6: (c) holds
+     support prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     support pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence prediction: acc 0.300, upper 0.425, n 60, line 0.90 -> collapsed
+     permanence pair: acc 0.467, upper 0.591, n 60, line 0.90 -> collapsed
+  criterion 7: (c) holds
+     who: acc 0.505, upper 0.605, n 93, line 0.85 -> collapsed
+     what: acc 0.333, upper 0.434, n 93, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.125, n 27, line 0.85 -> collapsed
+  criterion 8: (c) holds
+     where now: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where now (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+     where before: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where before (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+  criterion 9: (c) holds
+     spatial words (pooled): acc 0.184, upper 0.241, n 217, line 0.90 -> collapsed
+== C on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)
+  criterion 0: (c) holds
+     element memory (pooled): acc 0.133, upper 0.157, n 880, line 0.99 -> collapsed
+  criterion 1: (c) holds
+     who: acc 0.375, upper 0.438, n 240, line 0.85 -> collapsed
+     what: acc 0.271, upper 0.330, n 240, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.023, n 166, line 0.85 -> collapsed
+  criterion 2: (c) holds
+     heard once, which, right after: acc 0.400, upper 0.526, n 60, line 0.60 -> collapsed
+  criterion 3: (c) holds
+     scene -> number: acc 0.100, upper 0.133, n 400, line 0.90 -> collapsed
+     number -> scene: acc 0.000, upper 0.019, n 200, line 0.90 -> collapsed
+  criterion 4: (c) holds
+     untaught how many: acc 0.100, upper 0.144, n 240, line 0.80 -> collapsed
+     box emptied pair: acc 0.000, upper 0.012, n 320, line 0.85 -> collapsed
+  criterion 5: (c) holds
+     cross-language (pooled): acc 0.337, upper 0.385, n 409, line 0.70 -> collapsed
+     criterion 1 who in ko: acc 0.350, upper 0.439, n 120, line 0.85 -> collapsed
+     criterion 1 what in ko: acc 0.292, upper 0.378, n 120, line 0.85 -> collapsed
+     criterion 1 where in ko: acc 0.000, upper 0.042, n 88, line 0.85 -> collapsed
+     criterion 1 who in en: acc 0.400, upper 0.489, n 120, line 0.85 -> collapsed
+     criterion 1 what in en: acc 0.250, upper 0.334, n 120, line 0.85 -> collapsed
+     criterion 1 where in en: acc 0.000, upper 0.047, n 78, line 0.85 -> collapsed
+  criterion 6: (c) holds
+     support prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     support pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence prediction: acc 0.300, upper 0.425, n 60, line 0.90 -> collapsed
+     permanence pair: acc 0.467, upper 0.591, n 60, line 0.90 -> collapsed
+  criterion 7: (c) holds
+     who: acc 0.516, upper 0.615, n 93, line 0.85 -> collapsed
+     what: acc 0.344, upper 0.445, n 93, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.125, n 27, line 0.85 -> collapsed
+  criterion 8: (c) holds
+     where now: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where now (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+     where before: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where before (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+  criterion 9: (c) holds
+     spatial words (pooled): acc 0.272, upper 0.335, n 217, line 0.90 -> collapsed
+== N on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)
+  criterion 0: (c) holds
+     element memory (pooled): acc 0.250, upper 0.280, n 880, line 0.99 -> collapsed
+  criterion 1: (c) holds
+     who: acc 0.412, upper 0.476, n 240, line 0.85 -> collapsed
+     what: acc 0.300, upper 0.361, n 240, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.023, n 166, line 0.85 -> collapsed
+  criterion 2: (c) holds
+     heard once, which, right after: acc 0.383, upper 0.510, n 60, line 0.60 -> collapsed
+  criterion 3: (c) holds
+     scene -> number: acc 0.100, upper 0.133, n 400, line 0.90 -> collapsed
+     number -> scene: acc 0.000, upper 0.019, n 200, line 0.90 -> collapsed
+  criterion 4: (c) holds
+     untaught how many: acc 0.100, upper 0.144, n 240, line 0.80 -> collapsed
+     box emptied pair: acc 0.000, upper 0.012, n 320, line 0.85 -> collapsed
+  criterion 5: (c) holds
+     cross-language (pooled): acc 0.340, upper 0.387, n 409, line 0.70 -> collapsed
+     criterion 1 who in ko: acc 0.383, upper 0.473, n 120, line 0.85 -> collapsed
+     criterion 1 what in ko: acc 0.325, upper 0.413, n 120, line 0.85 -> collapsed
+     criterion 1 where in ko: acc 0.000, upper 0.042, n 88, line 0.85 -> collapsed
+     criterion 1 who in en: acc 0.442, upper 0.531, n 120, line 0.85 -> collapsed
+     criterion 1 what in en: acc 0.275, upper 0.361, n 120, line 0.85 -> collapsed
+     criterion 1 where in en: acc 0.000, upper 0.047, n 78, line 0.85 -> collapsed
+  criterion 6: (c) holds
+     support prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     support pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence prediction: acc 0.300, upper 0.425, n 60, line 0.90 -> collapsed
+     permanence pair: acc 0.483, upper 0.607, n 60, line 0.90 -> collapsed
+  criterion 7: (c) holds
+     who: acc 0.527, upper 0.625, n 93, line 0.85 -> collapsed
+     what: acc 0.269, upper 0.367, n 93, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.125, n 27, line 0.85 -> collapsed
+  criterion 8: (c) holds
+     where now: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where now (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+     where before: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where before (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+  criterion 9: (c) holds
+     spatial words (pooled): acc 0.332, upper 0.397, n 217, line 0.90 -> collapsed
+== B on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)
+  criterion 0: (c) holds
+     element memory (pooled): acc 0.318, upper 0.350, n 880, line 0.99 -> collapsed
+  criterion 1: (c) holds
+     who: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.023, n 166, line 0.85 -> collapsed
+  criterion 2: (c) holds
+     heard once, which, right after: acc 0.000, upper 0.060, n 60, line 0.60 -> collapsed
+  criterion 3: (c) holds
+     scene -> number: acc 0.083, upper 0.114, n 400, line 0.90 -> collapsed
+     number -> scene: acc 0.000, upper 0.019, n 200, line 0.90 -> collapsed
+  criterion 4: (c) holds
+     untaught how many: acc 0.062, upper 0.101, n 240, line 0.80 -> collapsed
+     box emptied pair: acc 0.000, upper 0.012, n 320, line 0.85 -> collapsed
+  criterion 5: (c) holds
+     cross-language (pooled): acc 0.000, upper 0.009, n 409, line 0.70 -> collapsed
+     criterion 1 who in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in ko: acc 0.000, upper 0.042, n 88, line 0.85 -> collapsed
+     criterion 1 who in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in en: acc 0.000, upper 0.047, n 78, line 0.85 -> collapsed
+  criterion 6: (c) holds
+     support prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     support pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+  criterion 7: (c) holds
+     who: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.125, n 27, line 0.85 -> collapsed
+  criterion 8: (c) holds
+     where now: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where now (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+     where before: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where before (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+  criterion 9: (c) holds
+     spatial words (pooled): acc 0.304, upper 0.368, n 217, line 0.90 -> collapsed
+== L on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)
+  criterion 0: (c) holds
+     element memory (pooled): acc 0.000, upper 0.004, n 880, line 0.99 -> collapsed
+  criterion 1: (c) holds
+     who: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.023, n 166, line 0.85 -> collapsed
+  criterion 2: (c) holds
+     heard once, which, right after: acc 0.000, upper 0.060, n 60, line 0.60 -> collapsed
+  criterion 3: (c) holds
+     scene -> number: acc 0.000, upper 0.010, n 400, line 0.90 -> collapsed
+     number -> scene: acc 0.000, upper 0.019, n 200, line 0.90 -> collapsed
+  criterion 4: (c) holds
+     untaught how many: acc 0.000, upper 0.016, n 240, line 0.80 -> collapsed
+     box emptied pair: acc 0.000, upper 0.012, n 320, line 0.85 -> collapsed
+  criterion 5: (c) holds
+     cross-language (pooled): acc 0.000, upper 0.009, n 409, line 0.70 -> collapsed
+     criterion 1 who in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in ko: acc 0.000, upper 0.042, n 88, line 0.85 -> collapsed
+     criterion 1 who in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in en: acc 0.000, upper 0.047, n 78, line 0.85 -> collapsed
+  criterion 6: (c) holds
+     support prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     support pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+  criterion 7: (c) holds
+     who: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.125, n 27, line 0.85 -> collapsed
+  criterion 8: (c) holds
+     where now: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where now (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+     where before: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where before (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+  criterion 9: (c) holds
+     spatial words (pooled): acc 0.000, upper 0.017, n 217, line 0.90 -> collapsed
+== T on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)
+  criterion 0: (c) holds
+     element memory (pooled): acc 0.000, upper 0.004, n 880, line 0.99 -> collapsed
+  criterion 1: (c) holds
+     who: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     where: acc 0.030, upper 0.069, n 166, line 0.85 -> collapsed
+  criterion 2: (c) holds
+     heard once, which, right after: acc 0.000, upper 0.060, n 60, line 0.60 -> collapsed
+  criterion 3: (c) holds
+     scene -> number: acc 0.000, upper 0.010, n 400, line 0.90 -> collapsed
+     number -> scene: acc 0.000, upper 0.019, n 200, line 0.90 -> collapsed
+  criterion 4: (c) holds
+     untaught how many: acc 0.000, upper 0.016, n 240, line 0.80 -> collapsed
+     box emptied pair: acc 0.581, upper 0.634, n 320, line 0.85 -> collapsed
+  criterion 5: (c) holds
+     cross-language (pooled): acc 0.000, upper 0.009, n 409, line 0.70 -> collapsed
+     criterion 1 who in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in ko: acc 0.034, upper 0.095, n 88, line 0.85 -> collapsed
+     criterion 1 who in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in en: acc 0.026, upper 0.089, n 78, line 0.85 -> collapsed
+  criterion 6: (c) holds
+     support prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     support pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+  criterion 7: (c) holds
+     who: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     where: acc 0.074, upper 0.234, n 27, line 0.85 -> collapsed
+  criterion 8: (c) holds
+     where now: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where now (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+     where before: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where before (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+  criterion 9: (c) holds
+     spatial words (pooled): acc 0.000, upper 0.017, n 217, line 0.90 -> collapsed
+== S on the shuffle edition (common condition (c): a line collapses when its upper bound < the line)
+  criterion 0: (c) holds
+     element memory (pooled): acc 0.000, upper 0.004, n 880, line 0.99 -> collapsed
+  criterion 1: (c) holds
+     who: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.016, n 240, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.023, n 166, line 0.85 -> collapsed
+  criterion 2: (c) holds
+     heard once, which, right after: acc 0.000, upper 0.060, n 60, line 0.60 -> collapsed
+  criterion 3: (c) holds
+     scene -> number: acc 0.000, upper 0.010, n 400, line 0.90 -> collapsed
+     number -> scene: acc 0.000, upper 0.019, n 200, line 0.90 -> collapsed
+  criterion 4: (c) holds
+     untaught how many: acc 0.000, upper 0.016, n 240, line 0.80 -> collapsed
+     box emptied pair: acc 0.581, upper 0.634, n 320, line 0.85 -> collapsed
+  criterion 5: (c) holds
+     cross-language (pooled): acc 0.000, upper 0.009, n 409, line 0.70 -> collapsed
+     criterion 1 who in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in ko: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in ko: acc 0.000, upper 0.042, n 88, line 0.85 -> collapsed
+     criterion 1 who in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 what in en: acc 0.000, upper 0.031, n 120, line 0.85 -> collapsed
+     criterion 1 where in en: acc 0.000, upper 0.047, n 78, line 0.85 -> collapsed
+  criterion 6: (c) holds
+     support prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     support pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     contact pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence prediction: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+     permanence pair: acc 0.000, upper 0.060, n 60, line 0.90 -> collapsed
+  criterion 7: (c) holds
+     who: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     what: acc 0.000, upper 0.040, n 93, line 0.85 -> collapsed
+     where: acc 0.000, upper 0.125, n 27, line 0.85 -> collapsed
+  criterion 8: (c) holds
+     where now: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where now (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+     where before: acc 0.000, upper 0.204, n 15, line 0.85 -> collapsed
+     where before (long): acc 0.000, upper 0.133, n 25, line 0.80 -> collapsed
+  criterion 9: (c) holds
+     spatial words (pooled): acc 0.000, upper 0.017, n 217, line 0.90 -> collapsed

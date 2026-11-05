@@ -1822,7 +1822,7 @@ def build(seed, n_cat=32, shift2=True, roles=True, curriculum=False, hold=False,
     # bell moment as heard, at a cell never heard with that bell in the room, asks to(?) among one up (right), stay, and two
     # other neighbours.
     if d72:
-        assert d72 in ("cat", "verb", "chain", "neg", "ice", "next"), d72
+        assert d72 in ("cat", "verb", "chain", "neg", "ice", "next", "rel", "tick", "srel", "stick", "swhen"), d72
         d7 = np.random.default_rng(seed * 1409 + 149_000_301)
         dens = [int(x) for x in d7.permutation([1, 2, 4, 8])]
         rooms7 = [c for c in range(1, n_cat) if not (d72 != "cat" and w.categories[c]["placement"])]
@@ -1993,6 +1993,211 @@ def build(seed, n_cat=32, shift2=True, roles=True, curriculum=False, hold=False,
                                                                      fill7(objs_, o)),
                                            [w.pos_to[move(p, UP, fl)], w.pos_to[p]] + [w.pos_to[move(p, k, fl)] for k in two]))
                         made += 1
+        elif d72 in ("rel", "tick", "srel", "stick", "swhen"):
+            # Subject 5 (D93, 2026-10-27 -- the user's question "... 시간축 t를 처음부터 적용한 월드모델을 사용해서 실험 했어야
+            # 하는게 아니였을까?" and decision "응, 그렇게 진행해줘."; D93_DESIGN.md 10-1): the relation world (rel3t.py) --
+            # eight new things (words) playing four hidden relations at once in a 3 x 3 x 3 space with its own cell words
+            # (x, y, z in 8 where-features each; made only with this subject, so every other world is unchanged): cause
+            # (A moves -> LAG ticks later B the same way; LAG one of 1-3 per life), correlation (a hidden driver moves C and
+            # D the same way in one tick), mutual (E <-> F, one bounce the opposite way a tick later), sequence (G and J on
+            # a timetable, J two ticks after G). The letters' words are shuffled per life (the name never tells the role).
+            # Every room met hears T_HEARD ticks in order, ONE MOVE PER MOMENT ([thing, from, to]; the moves of one tick in
+            # a random order; a tick where nothing moves is not heard) -- so with time only as the order of moments, "the
+            # same tick" and the empty ticks between moves vanish; "tick" adds the tick word t(k) to every moment (a time
+            # line: the words' features lie on one line). Tests (cat["d72"]): the room's next T_TEST ticks, never heard --
+            # observation items on the moves a relation made (cause / driver / bounce) and the spontaneous moves (control),
+            # and intervention items from a copy of the room in which Dami moves A, C or G (a timetable-free tick for G):
+            # the asked moment [thing, from(r)] (+ its tick word) -> to(?) among the right cell, stay, the opposite cell
+            # and one other neighbour. Each item's last WIN ticks of moves (heard or test, with Dami's act) are kept in
+            # w.rel_prefix for the relation probe (D93 (a)); the body answers the asked moment as any item.
+            import copy
+            import itertools
+            import rel3t as R3
+            assert roles and WHERE_DIMS - ROLE_DIMS == 24, "subject 5 needs the role markers (24 coordinate features)"
+            T_HEARD, T_TEST, WIN, N_FORK = 12, 8, 4, 2
+            w.d72_words = [token(np.clip(d7.uniform(0.2, 0.8, RAW_DIM), 0, 1), 0, f"thing{j}", "word") for j in range(8)]
+            w.d72_dens = [1] * 8
+            perm = [int(i) for i in d7.permutation(8)]
+            w.rel_thing = {R3.THINGS[i]: w.d72_words[perm[i]] for i in range(8)}
+            sg = [d7.choice([-1, 1], 8) for _ in range(3)]
+            w.pos3 = {}
+            for r in ROLES:
+                for c3 in itertools.product((-1, 0, 1), repeat=3):
+                    v = np.full(RAW_DIM, 0.5)
+                    v[:24] = np.concatenate([0.5 + STEP * c3[a] * sg[a] for a in range(3)]) + d7.normal(0, POS_NOISE, 24)
+                    v[24:WHERE_DIMS] = role_code[r]
+                    tk = token(np.clip(v, 0, 1), 0, f"{r}3({c3[0]},{c3[1]},{c3[2]})", "element")
+                    w.pos3[(r, c3)] = tk
+                    w.pos_of[tk] = c3
+                    w.role_of[tk] = r
+            w.rel_ticks, CLOCK = None, 16           # the clock: CLOCK words in a circle; a room starts at a random reading,
+            tk7 = np.random.default_rng(seed * 4241 + 93_002)   # so every word is heard in some room; the clock's own
+            if d72 in ("tick", "stick", "swhen"):   # random stream -- "rel" and "tick" are the same world but the words
+                # (element check 10-27, check_d93_elements.out: a pure circle -- amplitude 0.3, noise 0.02 -- left one
+                # word of 16 unrecognised in one seed of three; each word now has its own random part, like every word,
+                # plus the circle that carries the reading)
+                cu, cv = tk7.choice([-1, 1], RAW_DIM), tk7.choice([-1, 1], RAW_DIM)
+                w.rel_ticks = [token(np.clip(0.5 + 0.3 * tk7.uniform(-1, 1, RAW_DIM) +
+                                             0.15 * (np.cos(2 * np.pi * k / CLOCK) * cu + np.sin(2 * np.pi * k / CLOCK) * cv),
+                                             0, 1), 0, f"t({k})", "word")
+                               for k in range(CLOCK)]
+            w.rel_clock = CLOCK
+            w.rel_lag = lag = int(d7.integers(1, 4))
+            w.rel_prefix = {}
+
+            def with_tick(s_, t):
+                """the moment shuffled by the world's stream; in "tick" the tick word joins at a place drawn from the
+                clock's own stream (the world's stream is used the same way in both editions)"""
+                s_ = shuffled(s_)
+                if w.rel_ticks:
+                    s_.insert(int(tk7.integers(len(s_) + 1)), w.rel_ticks[(clock0 + t) % CLOCK])
+                return s_
+
+            def moment(x, f3, q3, t):
+                return with_tick([w.rel_thing[x], w.pos3[("from", f3)], w.pos3[("to", q3)]], t)
+
+            def flat(ticks, t0):
+                """the moves of ticks in hearing order: (tick, thing letter, from, to, why); a random order within a tick"""
+                ev = []
+                for i, out in enumerate(ticks):
+                    xs = list(out)
+                    for j_ in d7.permutation(len(xs)):
+                        f3, q3, why = out[xs[int(j_)]]
+                        ev.append((t0 + i, xs[int(j_)], f3, q3, why))
+                return ev
+
+            def options(r, d):
+                """[right, stay, opposite, another neighbour] cells for a thing at r whose right move is d (d None: stay)"""
+                cells = [r] if d is None else [R3.add(r, d), r]
+                for d_ in ([R3.neg(d)] if d is not None else []) + [R3.DIRS[int(i)] for i in d7.permutation(6)]:
+                    q = R3.add(r, d_)
+                    if R3.inside(q) and q not in cells:
+                        cells.append(q)
+                    if len(cells) == 4:
+                        break
+                return cells
+
+            for c in rooms7:
+                cat = w.categories[c]
+                clock0 = int(d7.integers(CLOCK))   # the room's first clock reading (used only in "tick")
+                cat["rel_clock0"] = clock0
+                room = R3.Room(d7, lag=lag)
+                heard_ev = flat(room.run(T_HEARD), 0)
+                cat["heard"] = cat["heard"] + [("d72-heard", moment(x, f3, q3, t), [w.pos3[("to", q3)]])
+                                               for t, x, f3, q3, why in heard_ev]
+                cat["rel_heard"] = heard_ev
+                snap = copy.deepcopy(room)          # the room before the test ticks (the intervention copies start here)
+                test_ev = flat(room.run(T_TEST, t0=T_HEARD), T_HEARD)
+                if d72 == "swhen":
+                    cat["rel_test"] = test_ev     # D95: the test ticks' moments for the "when" items (below)
+                def add_item(kind, x, r, d, t, ev_all, k):
+                    s_ = with_tick([w.rel_thing[x], w.pos3[("from", r)]], t)
+                    cand = [w.pos3[("to", q)] for q in options(r, d)]
+                    cat["d72"].append((kind, s_, cand))
+                    w.rel_prefix[(c, len(cat["d72"]) - 1)] = [e for e in ev_all[:k] if e[0] > t - 1 - WIN]
+                obs_all = heard_ev + test_ev
+                for k, (t, x, f3, q3, why) in enumerate(obs_all):
+                    if t < T_HEARD:
+                        continue
+                    d = tuple(b - a for a, b in zip(f3, q3))
+                    kind = {"cause": "d72 rel ocause", "bounce": "d72 rel omutual", "self": "d72 rel oself"}.get(why)
+                    if why == "driver" and any(e[0] == t and e[4] == "driver" and e[1] != x for e in obs_all[:k]):
+                        kind = "d72 rel ocorr"      # the second of the driver's pair (its partner moved first, same tick)
+                    if kind:
+                        add_item(kind, x, f3, d, t, obs_all, k)
+                for x in ("A", "C", "G"):           # one act per copy (a controlled comparison: the copy keeps the room's
+                    y, dt_ = {"A": ("B", lag), "C": ("D", 0), "G": ("J", 2)}[x]     # own future draws but the act)
+                    for _ in range(N_FORK):
+                        fork = copy.deepcopy(snap)
+                        free = [t for t in range(T_HEARD, T_HEARD + T_TEST - dt_)
+                                if x != "G" or (t - fork.phase) % fork.period != 0]
+                        t = free[int(d7.integers(len(free)))]
+                        fork_ev = flat(fork.run(T_TEST, acts={t: (x, R3.DIRS[int(d7.integers(6))])}, t0=T_HEARD), T_HEARD)
+                        fork_all = heard_ev + fork_ev
+                        ty = t + dt_
+                        k = next((i for i, e in enumerate(fork_all) if e[0] > ty or (e[0] == ty and e[1] == y)), len(fork_all))
+                        r = next((e[3] for e in reversed(fork_all[:k]) if e[1] == y), None)   # y's cell before its tick
+                        if r is None:
+                            r = snap.pos[y]         # y had not moved before: where it stood from the start
+                        mv = next((e for e in fork_all[k:] if e[0] == ty and e[1] == y), None)
+                        if x == "A":
+                            if mv is None or mv[4] != "cause":
+                                continue            # B's caused move did not happen as the act's answer -- no item
+                            d = tuple(b - a for a, b in zip(mv[2], mv[3]))
+                        else:
+                            if mv is not None:
+                                continue            # D or J moved anyway that tick (the driver, its own move) -- no item
+                            d = None
+                        add_item({"A": "d72 rel icause", "C": "d72 rel icorr", "G": "d72 rel iseq"}[x], y, r, d, ty,
+                                 fork_all, k)
+            if d72 in ("srel", "stick", "swhen"):
+                # the time-axis part's edition (D93_DESIGN.md 14-1, after finding 182): a part sees only its question and its
+                # own record, so every relation item is asked again as a STORY -- its recent moments (the item's prefix:
+                # heard, or seen as the test unfolds), each [thing, from, to (+ clock word)] in an order drawn here, joined by
+                # the connective GO (a new word, made last), then the asked moment as asked before. Its own random stream;
+                # the world, its heard moments and its first items are those of "rel" / "tick" ("d72 relq <kind>" items are
+                # added after them, so every earlier item keeps its place and its w.rel_prefix entry).
+                q7 = np.random.default_rng(seed * 4243 + 93_003)
+                w.go = token(np.clip(q7.uniform(0.2, 0.8, RAW_DIM), 0, 1), 0, "go", "word")
+                for c in rooms7:
+                    cat = w.categories[c]
+                    story = []
+                    for i, (k_, s_, cand) in enumerate(cat["d72"]):
+                        if not k_.startswith("d72 rel "):
+                            continue
+                        mom = []
+                        for t, x, f3, q3, why in w.rel_prefix.get((c, i), []):
+                            m = [w.rel_thing[x], w.pos3[("from", f3)], w.pos3[("to", q3)]]
+                            if w.rel_ticks:
+                                m.append(w.rel_ticks[(cat["rel_clock0"] + t) % CLOCK])
+                            mom += [m[int(j)] for j in q7.permutation(len(m))] + [w.go]
+                        story.append(("d72 relq " + k_[len("d72 rel "):], mom + list(s_), list(cand)))
+                    cat["d72"] = cat["d72"] + story
+                if d72 == "swhen":
+                    # D95 (2026-10-28, D95_DESIGN.md 4; the user: "그렇구나. 좋아 그럼 너가 분석하고 제안한 방식대로 진행해
+                    # 보자."): "when" in the relation world -- another shape of world for the time-axis part's general
+                    # reader: no particles, no verbs, each moment's words in a drawn order, a clock word on every moment.
+                    # A story = L consecutive moments of the room (its heard ticks for the heard items, its test ticks for
+                    # the tests) spanning at least four ticks, joined by GO; asked: "[x] to(q) EONJE" (when did x go to q?
+                    # -- x's only arrival at q in the story) or "EONJE" + a moment without its clock word (words drawn in
+                    # order; the only such moment in the story); the answer is that moment's CLOCK WORD (not its place in
+                    # the story). Heard 3 per form per room with the answer last; tests 4 per form per room, answered among
+                    # four of the story's clock words. Its own random stream; EONJE is made last -- every other world, and
+                    # "stick"'s rooms, moments and items, are unchanged.
+                    e7 = np.random.default_rng(seed * 4253 + 93_007)
+                    w.when_q = token(np.clip(e7.uniform(0.2, 0.8, RAW_DIM), 0, 1), 0, "eonje", "word")   # (a word, as GO)
+                    L_W = 6
+                    for c in rooms7:
+                        cat = w.categories[c]
+                        ck = lambda t: w.rel_ticks[(cat["rel_clock0"] + t) % CLOCK]
+                        for bucket, evs, n_per in (("heard", cat["rel_heard"], 3), ("test", cat["rel_test"], 4)):
+                            for form in ("to", "echo"):
+                                made, tries = 0, 0
+                                while made < n_per and tries < 200 and len(evs) >= L_W:
+                                    tries += 1
+                                    i0 = int(e7.integers(len(evs) - L_W + 1))
+                                    win = evs[i0:i0 + L_W]
+                                    ticks = sorted({e[0] for e in win})
+                                    t, x, f3, q3, _ = win[int(e7.integers(L_W))]
+                                    same = [e for e in win if e[1] == x and e[3] == q3 and (form == "to" or e[2] == f3)]
+                                    if len(ticks) < 4 or len(same) != 1:
+                                        continue
+                                    st_ = []
+                                    for tt, xx, ff, qq, _ in win:
+                                        m = [w.rel_thing[xx], w.pos3[("from", ff)], w.pos3[("to", qq)], ck(tt)]
+                                        st_ += [m[int(j)] for j in e7.permutation(4)] + [w.go]
+                                    if form == "to":
+                                        qn = [w.rel_thing[x], w.pos3[("to", q3)], w.when_q]
+                                    else:
+                                        mm = [w.rel_thing[x], w.pos3[("from", f3)], w.pos3[("to", q3)]]
+                                        qn = [w.when_q] + [mm[int(j)] for j in e7.permutation(3)]
+                                    if bucket == "heard":
+                                        cat["heard"] = cat["heard"] + [("d72-heard-when", st_ + qn + [ck(t)], [])]
+                                    else:
+                                        others = [ck(tt) for tt in ticks if tt != t]
+                                        pick = [others[int(j)] for j in e7.permutation(len(others))[:3]]
+                                        cat["d72"] = cat["d72"] + [(f"d72 when {form}", st_ + qn, [ck(t)] + pick)]
+                                    made += 1
         else:
             w.d72_words = []
             for j in range(len(D72_MOVES)):

@@ -1,0 +1,53 @@
+== (1) WorldBooks methods reading noun_at (directly / through self calls)
+   learn_particles    line  435: direct
+   story_state        line  471: direct
+   track_state        line  502: direct
+   learn_numbers      line  609: through calls
+   number_word        line  634: through calls
+   repeats            line  648: through calls
+   learn_until        line  659: through calls
+   relation_particles line  685: through calls
+   learn_rel          line  699: through calls
+   prop_of            line  738: through calls
+   learn_props        line  751: through calls
+   trusted            line  804: through calls
+   term               line 1152: through calls
+   tl_when_t          line 1502: through calls
+   tl_when_table      line 1536: through calls
+   tl_when_answer     line 1555: through calls
+   tlg_graph          line 1579: through calls
+   tlg_bind           line 1652: through calls
+   tlg_answer         line 1724: through calls
+   tl_record          line 1755: through calls
+   _term              line 1940: through calls
+   per part (diag_q40_s0.OWNER):
+   world-model books (+wm, stage A)           reads noun_at via repeats
+   particles / start place (+bind)            reads noun_at via learn_particles, story_state
+   following (+track)                         reads noun_at via track_state
+   counting (+count, +succ)                   reads noun_at via learn_numbers, number_word
+   until (stops)                              reads noun_at via learn_until
+   containment / relations (+contain)         reads noun_at via relation_particles, learn_rel
+   object properties (+props)                 reads noun_at via prop_of, learn_props
+   gravity (+grav)                            -
+   scale (+scale)                             -
+   room frame (+wmframe)                      -
+   trust / gate (+gate, +useful)              reads noun_at via trusted
+   branches (+branch)                         -
+   views (+views, +vturn)                     -
+   goal (+goal)                               -
+   self (+self)                               -
+   time axis (+timeline, +tlpred, +tlwhen)    reads noun_at via tl_when_t, tl_when_table, tl_when_answer, tl_record
+   general reader (+tlgen)                    reads noun_at via tlg_graph, tlg_bind, tlg_answer
+   answer mixing (term)                       reads noun_at via term, _term
+   distev.py (the device, base brain since Q39) functions reading noun_at / learn_particles: ['track_state']
+
+== (2) the base brain's homes: naming moments (learn_particles' form) in the heard record
+   BELL seed 0: heard moments   1948; naming moments   633 (0.325); names named  128 of  128; moments with a name right before a particle     0
+   BELL seed 1: heard moments   1948; naming moments   633 (0.325); names named  128 of  128; moments with a name right before a particle     0
+   BELL seed 2: heard moments   1948; naming moments   633 (0.325); names named  128 of  128; moments with a name right before a particle     0
+   SP   seed 0: heard moments   2434; naming moments   589 (0.242); names named  124 of  124; moments with a name right before a particle   838
+   SP   seed 1: heard moments   2438; naming moments   589 (0.242); names named  124 of  124; moments with a name right before a particle   842
+   SP   seed 2: heard moments   2438; naming moments   589 (0.242); names named  124 of  124; moments with a name right before a particle   842
+   TEN  seed 0: heard moments   2365; naming moments   589 (0.249); names named  124 of  124; moments with a name right before a particle   769
+   TEN  seed 1: heard moments   2369; naming moments   589 (0.249); names named  124 of  124; moments with a name right before a particle   773
+   TEN  seed 2: heard moments   2369; naming moments   589 (0.249); names named  124 of  124; moments with a name right before a particle   773

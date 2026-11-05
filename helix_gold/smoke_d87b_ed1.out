@@ -1,0 +1,22 @@
+=== D87 section 6: branches made from the record (+branch) on @d72next, 1 seeds ===
+flag check: no collision ("+branch" inside "+branchshuf" intended)
+B1/R1 NB: k 0: 0.080 (6) | k 1: 0.044 (15) | k 2: 0.047 (8) | k 3-4: 0.075 (12) | k 5-8: 0.099 (11) | k 9-16: 0.234 (8) | k 17+: 0.284 (4) | does not reach 0.80
+B1/R1 NEXT: k 0: 0.080 (6) | k 1: 0.036 (15) | k 2: 0.044 (8) | k 3-4: 0.079 (12) | k 5-8: 0.064 (11) | k 9-16: 0.039 (8) | k 17+: 0.070 (4) | does not reach 0.80
+B1/R2 NB END 0.185: (a) - chance -0.065 (0:1, p = 1.0000); (b) - own k = 0 +0.105 (1:0, p = 1.0000)
+B2 NB - NEXT pooled END +0.105 (1:0, p = 1.0000)
+    bell0: NB 0.246 NEXT 0.058 diff +0.188 (1:0, p = 1.0000); END k 12.0
+    bell1: NB 0.116 NEXT 0.101 diff +0.014 (1:0, p = 1.0000); END k 6.0
+    bell2: NB 0.319 NEXT 0.087 diff +0.232 (1:0, p = 1.0000); END k 23.0
+    bell3: NB 0.058 NEXT 0.072 diff -0.014 (0:1, p = 1.0000); END k 3.0
+B3 NB - NEXT over 56 END keys: decided down 0 [], up 0 []
+B4 CHAIN - NB over 1 <= k <= 8: +0.934 (1:0, p = 1.0000) -> 차이 없음/판정 안 남
+REF NBS (seeds [0]): pooled END - NEXT [0.0]; branches made at END [0.0] -> as expected (no cause -> effect without the true pairing)
+REF BB (seeds [0]): values differing from BASE 0; branches made (max over sessions) 0
+MECH NB at END (per seed): s0 res 176 cand 325 made 2 bell 2 false 0
+    bell0 first made (session, k): [(12, 8.0)]
+    bell1 first made (session, k): [None]
+    bell2 first made (session, k): [(8, 7.0)]
+    bell3 first made (session, k): [None]
+BODY END (world model silent): NB 0.101 vs NEXT 0.080
+DECISION: NB 아직, reliance 차이 없음/판정 안 남, harm none, references as expected -> nothing becomes a default
+exit 0

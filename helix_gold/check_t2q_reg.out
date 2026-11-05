@@ -1,0 +1,6 @@
+OFF T2 WT (part, @when) seed 1: every common key equal
+OFF T2 GT2 (part, relation world) seed 1: every common key equal
+OFF @when W94 seed 1: every common key equal
+OFF bell GB seed 0: every common key equal
+OFF @sp FULL seed 0: every common key equal
+REGRESSION PASS

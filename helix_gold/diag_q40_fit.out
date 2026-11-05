@@ -1,0 +1,48 @@
+== (1) tags over 8058 sentences (exposure + item contexts + questions; languages {'ko': 3940, 'en': 4118})
+   kinds given: {'name': 15968, 'particle': 17181, 'verb': 4691, 'number': 368}; words left without a kind: 0
+   verb slot holding a closed word: 0
+   Korean-like sentences with a Latin word: 0
+   item sentences whose verb slot holds a word never read as a verb in the exposure: 0
+
+== (2) fit of a fixed-move book, per verb (exposure, the scene before = the story's previous moment)
+   leend      sentences  155; moved things per sentence {0: 107, 1: 41, 2: 7} (3 = 3 or more); (appeared, vanished) {(False, True): 109, (False, False): 46}
+              moves   55: distinct  20, most common (0, -1) 0.16 (next [((1, 1), 0.13), ((-2, 1), 0.11)]); landing {'on top of another thing': 46, 'neither': 2, 'beside another thing': 7}
+   gloot      sentences  146; moved things per sentence {0: 108, 1: 34, 2: 4} (3 = 3 or more); (appeared, vanished) {(False, True): 114, (False, False): 32}
+              moves   42: distinct  17, most common (0, -1) 0.24 (next [((-1, 1), 0.14), ((1, 1), 0.12)]); landing {'on top of another thing': 32, 'beside another thing': 8, 'neither': 2}
+   막미다        sentences  145; moved things per sentence {0: 110, 1: 29, 2: 6} (3 = 3 or more); (appeared, vanished) {(False, False): 33, (False, True): 112}
+              moves   41: distinct  18, most common (0, -1) 0.20 (next [((3, 1), 0.12), ((2, 1), 0.1)]); landing {'on top of another thing': 33, 'beside another thing': 6, 'neither': 2}
+   호하다        sentences  143; moved things per sentence {0: 104, 1: 33, 2: 6} (3 = 3 or more); (appeared, vanished) {(False, False): 34, (False, True): 109}
+              moves   45: distinct  17, most common (0, -1) 0.24 (next [((1, 1), 0.13), ((3, 1), 0.11)]); landing {'on top of another thing': 34, 'beside another thing': 10, 'neither': 1}
+   raidren    sentences  130; moved things per sentence {0: 75, 1: 55} (3 = 3 or more); (appeared, vanished) {(False, False): 130}
+              moves   55: distinct   8, most common (1, 0) 0.38 (next [((-1, 0), 0.24), ((2, 0), 0.13)]); landing {'beside another thing': 55}
+   puk        sentences  130; moved things per sentence {0: 80, 1: 24, 2: 20, 3: 6} (3 = 3 or more); (appeared, vanished) {(False, False): 130}
+              moves   85: distinct   2, most common (1, 0) 0.61 (next [((-1, 0), 0.39)]); landing {'neither': 72, 'beside another thing': 9, 'on top of another thing': 4}
+   klo        sentences  128; moved things per sentence {0: 74, 1: 54} (3 = 3 or more); (appeared, vanished) {(False, False): 128}
+              moves   54: distinct   8, most common (-1, 0) 0.35 (next [((1, 0), 0.17), ((2, 0), 0.15)]); landing {'beside another thing': 54}
+   tred       sentences  128; moved things per sentence {0: 84, 1: 19, 2: 18, 3: 7} (3 = 3 or more); (appeared, vanished) {(False, False): 128}
+              moves   78: distinct   2, most common (-1, 0) 0.67 (next [((1, 0), 0.33)]); landing {'neither': 67, 'beside another thing': 8, 'on top of another thing': 3}
+   수그다        sentences  124; moved things per sentence {0: 66, 1: 58} (3 = 3 or more); (appeared, vanished) {(False, False): 124}
+              moves   58: distinct   7, most common (1, 0) 0.34 (next [((-1, 0), 0.21), ((3, 0), 0.14)]); landing {'beside another thing': 58}
+   보구다        sentences  124; moved things per sentence {0: 81, 1: 16, 2: 20, 3: 7} (3 = 3 or more); (appeared, vanished) {(False, False): 124}
+              moves   79: distinct   2, most common (1, 0) 0.54 (next [((-1, 0), 0.46)]); landing {'beside another thing': 13, 'neither': 62, 'on top of another thing': 4}
+   콘조다        sentences  121; moved things per sentence {0: 72, 1: 49} (3 = 3 or more); (appeared, vanished) {(False, False): 121}
+              moves   49: distinct   7, most common (1, 0) 0.37 (next [((-1, 0), 0.2), ((3, 0), 0.14)]); landing {'beside another thing': 49}
+   밸즈다        sentences  121; moved things per sentence {0: 89, 1: 9, 2: 16, 3: 7} (3 = 3 or more); (appeared, vanished) {(False, False): 121}
+              moves   64: distinct   2, most common (1, 0) 0.56 (next [((-1, 0), 0.44)]); landing {'neither': 52, 'on top of another thing': 5, 'beside another thing': 7}
+   lub        sentences   44; moved things per sentence {0: 44} (3 = 3 or more); (appeared, vanished) {(True, False): 44}
+              no thing moved (only appeared / vanished)
+   벤커다        sentences   42; moved things per sentence {0: 42} (3 = 3 or more); (appeared, vanished) {(True, False): 42}
+              no thing moved (only appeared / vanished)
+   fap        sentences   33; moved things per sentence {0: 33} (3 = 3 or more); (appeared, vanished) {(True, False): 33}
+              no thing moved (only appeared / vanished)
+   녹파다        sentences   33; moved things per sentence {0: 33} (3 = 3 or more); (appeared, vanished) {(True, False): 33}
+              no thing moved (only appeared / vanished)
+   mivix      sentences   16; moved things per sentence {0: 16} (3 = 3 or more); (appeared, vanished) {(True, False): 16}
+              no thing moved (only appeared / vanished)
+   dreprai    sentences   15; moved things per sentence {0: 15} (3 = 3 or more); (appeared, vanished) {(True, False): 15}
+              no thing moved (only appeared / vanished)
+   시노다        sentences   11; moved things per sentence {0: 11} (3 = 3 or more); (appeared, vanished) {(True, False): 11}
+              no thing moved (only appeared / vanished)
+   티스다        sentences    7; moved things per sentence {0: 7} (3 = 3 or more); (appeared, vanished) {(True, False): 7}
+              no thing moved (only appeared / vanished)
+   all verbs: a one-entry fixed-move book matches 299 of 705 moves (0.42)

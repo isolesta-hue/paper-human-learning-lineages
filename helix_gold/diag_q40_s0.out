@@ -1,0 +1,73 @@
+== worldmodel.WorldBooks: kinds read (direct / through self calls)
+   __init__           line   72: direct ['at', 'from', 'name', 'number', 'particle', 'to', 'verb']; with calls []
+   refresh            line  340: direct ['from', 'to', 'verb']; with calls ['from', 'to', 'verb']
+   learn_particles    line  435: direct ['at', 'from', 'name', 'particle']; with calls ['at', 'from', 'name', 'particle']
+   story_state        line  471: direct ['name']; with calls ['at', 'from', 'name', 'particle']
+   track_state        line  502: direct ['at', 'from', 'name', 'particle', 'to', 'verb']; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   learn_numbers      line  609: direct ['number']; with calls ['at', 'from', 'name', 'number', 'particle', 'to', 'verb']
+   number_word        line  634: direct -; with calls ['at', 'from', 'name', 'number', 'particle', 'to', 'verb']
+   repeats            line  648: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   learn_until        line  659: direct ['to', 'verb']; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   relation_particles line  685: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   learn_rel          line  699: direct ['name', 'particle', 'to']; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   prop_of            line  738: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   learn_props        line  751: direct ['to']; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   land               line  776: direct ['to']; with calls ['to']
+   trusted            line  804: direct ['to']; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   learn_branches     line  863: direct ['at', 'from', 'to', 'verb']; with calls ['at', 'from', 'to', 'verb']
+   view_coords        line  936: direct ['at', 'from', 'to']; with calls ['at', 'from', 'to']
+   learn_views        line  958: direct ['verb']; with calls ['at', 'from', 'to', 'verb']
+   view_answer        line 1038: direct ['at', 'to', 'verb']; with calls ['at', 'from', 'to', 'verb']
+   goal_answer        line 1079: direct ['at', 'name', 'verb']; with calls ['at', 'from', 'name', 'to', 'verb']
+   self_answer        line 1110: direct ['from', 'name', 'to']; with calls ['at', 'from', 'name', 'to']
+   term               line 1152: direct -; with calls ['at', 'from', 'name', 'number', 'particle', 'to', 'verb']
+   tl_learn           line 1273: direct ['from', 'name', 'to', 'verb']; with calls ['from', 'name', 'to', 'verb']
+   tl_answer          line 1453: direct ['from', 'name', 'to']; with calls ['from', 'name', 'to', 'verb']
+   tl_when_t          line 1502: direct ['name', 'particle', 'to', 'verb']; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   tl_when_table      line 1536: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   tl_when_answer     line 1555: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   tlg_graph          line 1579: direct ['name', 'particle', 'to']; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   tlg_values         line 1621: direct ['particle', 'to']; with calls ['particle', 'to']
+   tlg_bind           line 1652: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   tlg_answer         line 1724: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   timeline_items     line 1740: direct -; with calls ['from', 'name', 'to', 'verb']
+   tl_record          line 1755: direct -; with calls ['at', 'from', 'name', 'particle', 'to', 'verb']
+   next_items         line 1776: direct ['at', 'from', 'to', 'verb']; with calls ['at', 'from', 'to', 'verb']
+   grade_use          line 1800: direct ['to']; with calls ['at', 'from', 'name', 'to', 'verb']
+   _term              line 1940: direct ['at', 'from', 'particle', 'to', 'verb']; with calls ['at', 'from', 'name', 'number', 'particle', 'to', 'verb']
+   methods reading kinds but not in the owner table: none
+
+== per part: kinds read (with calls); the exam (conv-v1) gives only 'at' of these
+   world-model books (+wm, stage A)           reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   particles / start place (+bind)            reads ['at', 'from', 'name', 'particle']; missing on the exam: ['from', 'name', 'particle']
+   following (+track)                         reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   counting (+count, +succ)                   reads ['at', 'from', 'name', 'number', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'number', 'particle', 'to', 'verb']
+   until (stops)                              reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   containment / relations (+contain)         reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   object properties (+props)                 reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   gravity (+grav)                            reads ['to']; missing on the exam: ['to']
+   scale (+scale)                             reads -; missing on the exam: none
+   room frame (+wmframe)                      reads -; missing on the exam: none
+   trust / gate (+gate, +useful)              reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   branches (+branch)                         reads ['at', 'from', 'to', 'verb']; missing on the exam: ['from', 'to', 'verb']
+   views (+views, +vturn)                     reads ['at', 'from', 'to', 'verb']; missing on the exam: ['from', 'to', 'verb']
+   goal (+goal)                               reads ['at', 'from', 'name', 'to', 'verb']; missing on the exam: ['from', 'name', 'to', 'verb']
+   self (+self)                               reads ['at', 'from', 'name', 'to']; missing on the exam: ['from', 'name', 'to']
+   time axis (+timeline, +tlpred, +tlwhen)    reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   general reader (+tlgen)                    reads ['at', 'from', 'name', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'particle', 'to', 'verb']
+   answer mixing (term)                       reads ['at', 'from', 'name', 'number', 'particle', 'to', 'verb']; missing on the exam: ['from', 'name', 'number', 'particle', 'to', 'verb']
+
+== integrated.py: functions reading kinds (direct)
+   unexpl_observe           line  263: ['to']
+
+== distev.py: functions reading kinds (direct)
+   learn_until              line  134: ['to', 'verb']
+   learn_rel                line  164: ['name', 'particle', 'to']
+   track_state              line  229: ['at', 'from', 'name', 'particle', 'to', 'verb']
+
+== run_long.py: functions reading kinds (direct)
+   speak_probe              line  377: ['at', 'name', 'particle', 'verb']
+   tell_probe               line  456: ['from', 'name', 'particle', 'to', 'verb']
+   tell                     line  492: ['from', 'to']
+
+== the converter's kinds (conv_v1.py line 160): ['at', 'word', 'picture', 'boundary']

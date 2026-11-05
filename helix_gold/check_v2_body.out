@@ -1,0 +1,9 @@
+exam-code fingerprint now: e94db3823e0b
+session 0: rows 546, cpu 68s, unchanged True
+session 1: rows 1097, cpu 134s, unchanged True
+session 0: rows 546, cpu 64s, unchanged True
+session 1: rows 1097, cpu 137s, unchanged True
+A: 1097 rows (sessions [0, 1]); Dami's v1 answers, first 1097 rows: equal row for row: True
+B: 1097 rows, ids in the same order: True; untargeted rows equal to A: True; targeted rows 144, of them different from A: 144
+R0: PASS -- the v2 body is the v1 body except the target reading (Q20)
+exit 0

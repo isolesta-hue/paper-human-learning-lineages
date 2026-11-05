@@ -1,0 +1,11 @@
+peek both@ascii@d72neg+rediscover+chain+wm+wmctx+wmlast+d82+unexpl seed 0 after session 6 (cut exit 17):
+  whole the subject's new words : elements    3, element-moments      8, right share 0.250, explained median 0.333 min 0.286
+  whole all other elements      : elements   65, element-moments    763, right share 0.214, explained median 0.250 min 0.050
+  body  the subject's new words : elements    3, element-moments      8, right share 0.250, explained median 0.333 min 0.286
+  body  all other elements      : elements   65, element-moments    763, right share 0.214, explained median 0.250 min 0.050
+peek both@ascii@d72chain+rediscover+chain+wm+wmctx+wmlast+d82+unexpl seed 0 after session 6 (cut exit 17):
+  whole the subject's new words : elements    3, element-moments      8, right share 0.000, explained median 0.250 min 0.143
+  whole all other elements      : elements   65, element-moments    760, right share 0.220, explained median 0.243 min 0.050
+  body  the subject's new words : elements    3, element-moments      8, right share 0.000, explained median 0.250 min 0.143
+  body  all other elements      : elements   65, element-moments    760, right share 0.220, explained median 0.243 min 0.050
+exit 0

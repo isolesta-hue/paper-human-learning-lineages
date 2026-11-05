@@ -1,0 +1,18 @@
+D11 resume: session 14/16 on
+D11 resume: session 16/16 on
+=== D93 (b) partner 2 x 2s, seeds 0-2, FULL background, Δ/2 = 0.025 ===
+--- BELL: pair (wmctx, branch); S FULL [0.547, 0.547, 0.543] -wmctx [0.25, 0.254, 0.243] -branch [0.091, 0.116, 0.083] -both [0.091, 0.116, 0.083]
+  D_wmctx (its removal with branch absent) [0.0, 0.0, 0.0] mean +0.000; D_branch [0.159, 0.138, 0.159] mean +0.152; X [0.297, 0.293, 0.301] mean +0.297
+  'wmctx needs branch': True
+  'branch needs wmctx (beyond its alone share)': True (alone share per seed [0.178, 0.141, 0.149])
+  SIGN -both (END, 3 lives x 4 bells): right 0.097 abstain 0.674 wrong [0.081, 0.057, 0.092] -> not gathered
+/home/user/recursive-improvement-experiment/run_d93b2.py:60: RuntimeWarning: Mean of empty slice
+  return float(np.nanmean([d72score(stats[i], j, "next") for j in range(4)]))
+  D_wmctx per session: +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00
+  D_branch per session: +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.07 +0.23 +0.25 +0.23 +0.23 +0.39 +0.34 +0.18 +0.16 +0.15
+--- SP: pair (contain, track); S FULL [0.735, 0.775, 0.735] -contain [0.669, 0.719, 0.674] -track [0.578, 0.573, 0.562] -both [0.578, 0.573, 0.562]
+  D_contain (its removal with track absent) [0.0, 0.0, 0.0] mean +0.000; D_track [0.092, 0.146, 0.111] mean +0.117; X [0.066, 0.055, 0.061] mean +0.060
+  'contain needs track': True
+  D_contain per session: +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00
+  D_track per session: +0.04 +0.08 +0.12 +0.11 +0.11 +0.11 +0.11 +0.12 +0.13 +0.12 +0.12 +0.13 +0.12 +0.12 +0.12 +0.12
+exit 0

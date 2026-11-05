@@ -1,0 +1,41 @@
+premise peek D89, both@ascii@d72next+rediscover+chain+wm+wmctx+wmlast+epi+branch seed 0
+(1) bell rooms per life 23 of 31; acts per life 46; heard moments in all rooms 1948
+    play cells per room (inner 9, none asked by a test of the room): min 3, median 4, max 7 -> S1 ok
+    the NB life cut after session 15 (exit 17, 849 s); ordered record 1804 moments
+    bell0: density 2, k at END 12, first heard in session 0
+    bell1: density 4, k at END 6, first heard in session 6
+    bell2: density 1, k at END 23, first heard in session 0
+    bell3: density 8, k at END 3, first heard in session 0
+(2) choice points 21; the most promising undecided lag-1 candidate is a bell at 20.2 of 21 (0.96); where an undecided bell has >= 2 residuals: 20.0 of 20 (1.00) -> S2 ok
+    bells' share among the undecided lag-1 candidates (a uniform chooser's bell rate): mean 0.056, min 0.013, max 0.176
+    session 0 room 29: best p 2.50e-01 tied 4 bell share of top 0.25; undecided 7 (bells [(2, 1, '2.5e-01')]); made []
+    session 0 room 13: best p 6.25e-02 tied 1 bell share of top 1.00; undecided 17 (bells [(2, 2, '6.2e-02'), (3, 1, '2.5e-01'), (0, 1, '2.5e-01')]); made []
+    session 2 room 7: best p 1.56e-02 tied 1 bell share of top 1.00; undecided 23 (bells [(2, 3, '1.6e-02'), (3, 1, '2.5e-01'), (0, 1, '2.5e-01')]); made []
+    session 3 room 5: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 29 (bells [(2, 4, '3.9e-03'), (3, 1, '2.5e-01'), (0, 1, '2.5e-01')]); made []
+    session 3 room 15: best p 9.77e-04 tied 1 bell share of top 1.00; undecided 36 (bells [(2, 5, '9.8e-04'), (3, 1, '2.5e-01'), (0, 2, '6.2e-02')]); made []
+    session 6 room 31: best p 2.44e-04 tied 1 bell share of top 1.00; undecided 45 (bells [(2, 6, '2.4e-04'), (3, 1, '2.5e-01'), (0, 3, '1.6e-02'), (1, 1, '2.5e-01')]); made []
+    session 7 room 21: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 52 (bells [(3, 1, '2.5e-01'), (0, 4, '3.9e-03'), (1, 1, '2.5e-01')]); made [2]
+    session 8 room 23: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 59 (bells [(3, 1, '2.5e-01'), (0, 4, '3.9e-03'), (1, 2, '6.2e-02')]); made [2]
+    session 8 room 18: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 64 (bells [(3, 1, '2.5e-01'), (0, 4, '3.9e-03'), (1, 2, '6.2e-02')]); made [2]
+    session 9 room 10: best p 9.77e-04 tied 1 bell share of top 1.00; undecided 71 (bells [(3, 1, '2.5e-01'), (0, 5, '9.8e-04'), (1, 3, '1.6e-02')]); made [2]
+    session 9 room 2: best p 9.77e-04 tied 1 bell share of top 1.00; undecided 75 (bells [(3, 1, '2.5e-01'), (0, 5, '9.8e-04'), (1, 3, '1.6e-02')]); made [2]
+    session 10 room 30: best p 9.77e-04 tied 1 bell share of top 1.00; undecided 83 (bells [(3, 2, '6.2e-02'), (0, 5, '9.8e-04'), (1, 3, '1.6e-02')]); made [2]
+    session 10 room 22: best p 2.44e-04 tied 1 bell share of top 1.00; undecided 91 (bells [(3, 2, '6.2e-02'), (0, 6, '2.4e-04'), (1, 3, '1.6e-02')]); made [2]
+    session 11 room 26: best p 6.10e-05 tied 1 bell share of top 1.00; undecided 99 (bells [(3, 2, '6.2e-02'), (0, 7, '6.1e-05'), (1, 4, '3.9e-03')]); made [2]
+    session 11 room 6: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 106 (bells [(3, 2, '6.2e-02'), (1, 4, '3.9e-03')]); made [0, 2]
+    session 12 room 14: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 112 (bells [(3, 2, '6.2e-02'), (1, 4, '3.9e-03')]); made [0, 2]
+    session 12 room 24: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 120 (bells [(3, 3, '1.6e-02'), (1, 4, '3.9e-03')]); made [0, 2]
+    session 13 room 16: best p 3.91e-03 tied 1 bell share of top 1.00; undecided 127 (bells [(3, 3, '1.6e-02'), (1, 4, '3.9e-03')]); made [0, 2]
+    session 13 room 28: best p 9.77e-04 tied 1 bell share of top 1.00; undecided 134 (bells [(3, 3, '1.6e-02'), (1, 5, '9.8e-04')]); made [0, 2]
+    session 14 room 12: best p 9.77e-04 tied 1 bell share of top 1.00; undecided 142 (bells [(3, 3, '1.6e-02'), (1, 5, '9.8e-04')]); made [0, 2]
+    session 14 room 20: best p 2.44e-04 tied 1 bell share of top 1.00; undecided 149 (bells [(3, 3, '1.6e-02'), (1, 6, '2.4e-04')]); made [0, 2]
+(3) residuals 168, up residuals (bell pairs) 44, candidates 298, alpha 3.36e-05: pass count at p0 0.262 = 8; acts all up (p0 0.421) = 12; acts all another direction (p0 0.206) = 7
+    bell0: acts left after its first hearing 46, rings needed by END at the all-up share 0 -> reachable
+    bell1: acts left after its first hearing 36, rings needed by END at the all-up share 6 -> reachable
+    bell2: acts left after its first hearing 46, rings needed by END at the all-up share 0 -> reachable
+    bell3: acts left after its first hearing 46, rings needed by END at the all-up share 9 -> reachable
+(4) HEAR, bell0 (density 2): expected extra bell moments 2.50 (over 46 extra pairs)
+(4) HEAR, bell1 (density 4): expected extra bell moments 1.17 (over 46 extra pairs)
+(4) HEAR, bell2 (density 1): expected extra bell moments 7.25 (over 46 extra pairs)
+(4) HEAR, bell3 (density 8): expected extra bell moments 0.58 (over 46 extra pairs)
+exit 0

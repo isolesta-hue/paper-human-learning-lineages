@@ -1,0 +1,15 @@
+D11 resume: session 16/16 on
+=== Q26 confirmation: the gate brain with the branch maker in @d72next, seeds 0-2 ===
+END pooled: GA [0.091, 0.116, 0.083] | GB [0.547, 0.547, 0.543] | NB [0.543, 0.554, 0.533]
+C1 GB - GA pooled END [0.457, 0.431, 0.46] (3:0) -> as expected
+C2 seed 0: use branch says in 2/2, net 35, changed 35, said rows 122127; branch bell made 2; first right session per bell GB [12, None, 8, None] vs NB [12, None, 8, None]
+C2 seed 1: use branch says in 2/2, net 35, changed 35, said rows 129559; branch bell made 2; first right session per bell GB [None, None, 7, 13] vs NB [None, None, 7, 13]
+C2 seed 2: use branch says in 2/2, net 35, changed 35, said rows 122022; branch bell made 2; first right session per bell GB [8, 12, None, None] vs NB [8, 12, None, None]
+C2 -> as expected
+C3 GB - GA over 56 END keys: 3:0 down by >= 0.05: 0 []
+C4 parts speaking in GB seed 0 (says in / forms): bind 0/0, branch 2/2, contain 0/0, count 0/0, goal 0/0, grav 0/0, props 0/0, scale 0/0, self 0/0, succ 0/0, track 0/0, views 0/0, vturn 0/0, wmctx 2/2, wmframe 0/0, wmrev 2/2
+SIGN GA (chance 0.25 each): bell0 right 0.09 stay 0.08 others 0.03/0.09 abstain 0.71 | bell1 right 0.12 stay 0.08 others 0.07/0.10 abstain 0.63 | bell2 right 0.09 stay 0.08 others 0.05/0.09 abstain 0.69 | bell3 right 0.09 stay 0.08 others 0.08/0.09 abstain 0.66
+SIGN GB (chance 0.25 each): bell0 right 0.70 stay 0.03 others 0.01/0.03 abstain 0.22 | bell1 right 0.40 stay 0.08 others 0.05/0.07 abstain 0.40 | bell2 right 0.70 stay 0.05 others 0.01/0.02 abstain 0.21 | bell3 right 0.38 stay 0.06 others 0.04/0.07 abstain 0.44
+COST CPU per life GA 16.6 min, GB 17.8 min
+DECISION: adoption complete -- the base brain becomes the gate brain + +branch
+exit 0

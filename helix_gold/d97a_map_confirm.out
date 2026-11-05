@@ -1,0 +1,12 @@
+=== BELL (confirm, seeds 0-9): FULL main 0.543, EMPTY main 0.079
+  wmctx     speaks True  said   68859 | R main +0.306 | effect True  | R marked ['주 점수']
+  branch    speaks True  said  126152 | R main +0.461 | effect True  | R marked ['주 점수']
+  speaks vs effect: 2 of 2 agree (share 1.0); disagree []
+=== SP (confirm, seeds 0-9): FULL main 0.748, EMPTY main 0.219
+  wmrev     speaks True  said  225600 | R main +0.118 | effect True  | R marked ['주 점수', 'describe', 'describe flipped', 'describe wm fired', 'describe wm right']
+  bind      speaks True  said  225600 | R main +0.100 | effect True  | R marked ['주 점수', 'story', 'story wm fired', 'story wm right']
+  track     speaks True  said  225600 | R main +0.179 | effect True  | R marked ['주 점수', 'contain by', 'contain in', 'multi', 'multi three', 'multi trust', 'multi two', 'multi wm fired', 'multi wm right']
+  contain   speaks True  said  222731 | R main +0.064 | effect True  | R marked ['주 점수', 'contain by', 'contain in', 'multi trust']
+  gate      speaks None  said    None | R main +0.124 | effect True  | R marked ['주 점수', 'contain in', 'multi', 'multi same', 'multi three', 'multi trust', 'multi two', 'multi wm right']
+  speaks vs effect: 4 of 4 agree (share 1.0); disagree []
+rows: cells 177, parts 7, worlds 2

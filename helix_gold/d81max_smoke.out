@@ -1,0 +1,13 @@
+session 0: rows 546, cpu 55s, unchanged True
+session 1: rows 1092, cpu 112s, unchanged True
+smoke S0: rows 1092/1092 keys_match True unchanged True cpu 111.6s
+session 0: rows 546, cpu 57s, unchanged True
+session 1: rows 1092, cpu 137s, unchanged True
+smoke S1: rows 1092/1092 keys_match True unchanged True cpu 137.2s
+session 0: rows 546, cpu 47s, unchanged True
+session 1: rows 1092, cpu 133s, unchanged True
+smoke S2: rows 1092/1092 keys_match True unchanged True cpu 132.9s
+session 0: rows 546, cpu 47s, unchanged True
+session 1: rows 1092, cpu 107s, unchanged True
+smoke S3: rows 1092/1092 keys_match True unchanged True cpu 106.5s
+SMOKE PASS

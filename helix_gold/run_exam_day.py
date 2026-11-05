@@ -16,7 +16,9 @@ removed, nothing learnable -- the development cases are never training material)
 the life's folder name (OUT/smoke_input/life_XXX): conv-v1 seeds its position code with the folder's name (convert_life's
 tag), so a copy under another name answers differently (10-17 dry run: "smoke_input" vs "life_000" -- top answer differed
 in 158 of 1,092 rows; the same name gives the same rows).
-    python3 run_exam_day.py EDITION_DIR OUT_DIR [WORKERS=4] --expect FP [--smoke] [--sessions N] [--shared DIR]"""
+--max NAME (D81 (나), 2026-10-29): answer with the max brain's body settings exam_max.SETTINGS[NAME] added (a second
+answer set in its own OUT_DIR); the run prints both fingerprints -- the code's (--expect) and the settings'.
+    python3 run_exam_day.py EDITION_DIR OUT_DIR [WORKERS=4] --expect FP [--smoke] [--sessions N] [--shared DIR] [--max NAME]"""
 import hashlib
 import json
 import os
@@ -69,7 +71,11 @@ def peak(task):
 
 
 def one_life(task):
-    life, life_dir, out, smoke, n = task
+    life, life_dir, out, smoke, n = task[:5]
+    extra = None
+    if len(task) > 5 and task[5]:
+        import exam_max as EM
+        extra = EM.SETTINGS[task[5]]
     ans = os.path.join(out, "answers", f"{life}.jsonl")
     if os.path.exists(ans):
         return "kept"
@@ -79,8 +85,9 @@ def one_life(task):
         return None
     t_wall = time.time()
     src = RE.scrambled_copy(life_dir, os.path.join(out, "smoke_input", life)) if smoke else life_dir
-    res = RE.exam_life(src, ans + ".part", seed=RE.life_seed(life_dir), n_sessions=n)
+    res = RE.exam_life(src, ans + ".part", seed=RE.life_seed(life_dir), n_sessions=n, extra=extra)
     res.update(life=life, seed=RE.life_seed(life_dir), smoke=smoke, wall_s=round(time.time() - t_wall, 1),
+               max_settings=(task[5] if len(task) > 5 else None),
                host=os.uname().nodename, peak_rss_gb=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2 ** 20)
     os.makedirs(os.path.join(out, "runs"), exist_ok=True)
     with open(os.path.join(out, "runs", f"{life}.json"), "w") as f:
@@ -93,9 +100,9 @@ if __name__ == "__main__":
     args = [a for a in sys.argv[1:]]
     opt = lambda k, d=None: args[args.index(k) + 1] if k in args else d
     smoke, n = "--smoke" in args, (int(opt("--sessions")) if "--sessions" in args else None)
-    expect, shared = opt("--expect"), opt("--shared", "/home/user/shared-curriculum")
+    expect, shared, mx = opt("--expect"), opt("--shared", "/home/user/shared-curriculum"), opt("--max")
     pos = [a for i, a in enumerate(args) if not a.startswith("--") and (i == 0 or args[i - 1] not in
-                                                                        ("--expect", "--sessions", "--shared"))]
+                                                                        ("--expect", "--sessions", "--shared", "--max"))]
     ed, out = os.path.abspath(pos[0]), os.path.abspath(pos[1])
     workers = int(pos[2]) if len(pos) > 2 else 4
     m, lives = check_edition(ed)
@@ -105,10 +112,15 @@ if __name__ == "__main__":
           flush=True)
     if expect is None or fp != expect:
         sys.exit(f"FINGERPRINT CHECK FAILED: {fp} != expected {expect} -- rewrite the STAGE1 readiness line first")
+    if mx:
+        import exam_max as EM
+        if mx not in EM.SETTINGS:
+            sys.exit(f"--max {mx}: not in exam_max.SETTINGS {sorted(EM.SETTINGS)}")
+        print(f"MAX BRAIN (body settings) {mx} = {EM.SETTINGS[mx]}; settings fingerprint {EM.settings_fp(mx)}", flush=True)
     if m["label"] == "edition" and smoke:
         sys.exit("--smoke is for development cases only")
     os.makedirs(os.path.join(out, "answers"), exist_ok=True)
-    tasks = [(d, os.path.join(ed, "lives", d), out, smoke, n) for d in lives]
+    tasks = [(d, os.path.join(ed, "lives", d), out, smoke, n, mx) for d in lives]
     got = RL.map_lives(tasks, workers, fn=one_life, peak=peak)
     print(f"lives: kept {got.count('kept')}, new {got.count('new')}, not started {got.count(None)}", flush=True)
     if None in got:

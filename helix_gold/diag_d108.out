@@ -1,0 +1,25 @@
+== A (base brain): 19 lives, 89 speaking (life, part) pairs
+   bind       speaking in  16 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   branch     speaking in   3 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   contain    speaking in   6 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   count      speaking in   3 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   grav       speaking in  10 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   props      speaking in   1 lives; changes median 2.0 max 2; reversals median 1.0 max 1; share with >= 4 reversals 0.00; share with > 2 0.00
+   timeline   speaking in  12 lives; changes median 2.0 max 3; reversals median 1.0 max 1; share with >= 4 reversals 0.00; share with > 2 0.00
+   track      speaking in  16 lives; changes median 2.0 max 3; reversals median 1.0 max 2; share with >= 4 reversals 0.00; share with > 2 0.00
+   wmctx      speaking in   3 lives; changes median 2.0 max 2; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   wmrev      speaking in  19 lives; changes median 1.0 max 3; reversals median 0.0 max 2; share with >= 4 reversals 0.00; share with > 2 0.00
+D108 step 1 (population A): median reversals 0.0; a part with >= 4 reversals in a quarter of its lives: False; every part with > 2 reversals in at most a tenth: True -> RARE
+== B (every cached life with +useful, described): 407 lives, 1126 speaking (life, part) pairs
+   bind       speaking in 126 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   branch     speaking in  70 lives; changes median 1.0 max 2; reversals median 0.0 max 1; share with >= 4 reversals 0.00; share with > 2 0.00
+   contain    speaking in  74 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   count      speaking in  48 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   grav       speaking in  23 lives; changes median 1.0 max 1; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   props      speaking in   6 lives; changes median 1.5 max 3; reversals median 0.5 max 2; share with >= 4 reversals 0.00; share with > 2 0.00
+   timeline   speaking in 124 lives; changes median 1.0 max 6; reversals median 0.0 max 4; share with >= 4 reversals 0.01; share with > 2 0.02
+   track      speaking in 209 lives; changes median 1.0 max 4; reversals median 0.0 max 3; share with >= 4 reversals 0.00; share with > 2 0.01
+   wmctx      speaking in  58 lives; changes median 2.0 max 2; reversals median 0.0 max 0; share with >= 4 reversals 0.00; share with > 2 0.00
+   wmrev      speaking in 388 lives; changes median 1.0 max 4; reversals median 0.0 max 3; share with >= 4 reversals 0.00; share with > 2 0.01
+not counted (no per-session speaking record in these lives): the method-layer knobs, the old gate D69
+exit 0

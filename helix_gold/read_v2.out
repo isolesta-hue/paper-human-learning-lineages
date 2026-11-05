@@ -1,0 +1,150 @@
+== R1 / R2: v2 - v1 per group (bootstrap over lives, unpaired); late = sessions 13-16 ('every' items)
+R1        C0 name (box)                                           v1 0.008 v2 0.000 d -0.008 [-0.025, +0.000] same            late v1 0.016 v2 0.003 units 120/120 chance 0.038
+R1        C0 name (person)                                        v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 120/120 chance 0.038
+R1        C0 name (thing)                                         v1 0.056 v2 0.065 d +0.008 [-0.005, +0.023] same            late v1 0.058 v2 0.062 units 480/480 chance 0.038
+R1        C0 particle (direction)                                 v1 1.000 v2 0.992 d -0.008 [-0.021, +0.000] same            late v1 0.998 v2 0.991 units 59/60 chance 0.125
+R1        C0 particle (object)                                    v1 0.987 v2 0.992 d +0.004 [-0.017, +0.025] same            late v1 0.989 v2 0.992 units 58/60 chance 0.125
+R1        C0 particle (subject)                                   v1 0.836 v2 0.762 d -0.079 [-0.183, +0.025] not told apart  late v1 0.850 v2 0.773 units 58/60 chance 0.125
+R1        C1 new combination what                                 v1 0.390 v2 0.374 d -0.017 [-0.071, +0.036] not told apart  late v1 0.391 v2 0.377 units 720/720 chance 0.359
+R2        C1 new combination where                                v1 0.114 v2 0.089 d -0.042 [-0.095, +0.015] not told apart  late v1 0.108 v2 0.080 units 230/234 chance 0.040
+R2        C1 new combination where (order)                        v1 0.057 v2 0.010 d -0.029 [-0.074, +0.007] not told apart  late v1 0.038 v2 0.006 units 69/80 chance 0.040
+R1        C1 new combination who                                  v1 0.468 v2 0.532 d +0.064 [-0.014, +0.143] not told apart  late v1 0.465 v2 0.532 units 96/102 chance 0.492
+R1-report C2 new word name [end x1]                               v1 0.092 v2 0.050 d -0.042 [-0.125, +0.033] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [end x2]                               v1 0.025 v2 0.033 d +0.008 [-0.042, +0.058] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [end x4]                               v1 0.025 v2 0.050 d +0.025 [-0.033, +0.083] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [end x8]                               v1 0.017 v2 0.000 d -0.017 [-0.050, +0.000] same            late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x1]                       v1 0.225 v2 0.242 d +0.017 [-0.125, +0.158] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x2]                       v1 0.108 v2 0.217 d +0.108 [-0.008, +0.225] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x4]                       v1 0.175 v2 0.192 d +0.017 [-0.100, +0.133] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word name [right after x8]                       v1 0.125 v2 0.167 d +0.042 [-0.083, +0.167] not told apart  late v1 nan v2 nan units 60/60 chance 0.038
+R1-report C2 new word which [end x1]                              v1 0.206 v2 0.206 d +0.000 [-0.100, +0.100] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [end x2]                              v1 0.322 v2 0.311 d -0.011 [-0.128, +0.106] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [end x4]                              v1 0.394 v2 0.367 d -0.028 [-0.156, +0.094] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [end x8]                              v1 0.278 v2 0.317 d +0.039 [-0.061, +0.139] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1        C2 new word which [right after x1]                      v1 0.217 v2 0.272 d +0.056 [-0.039, +0.150] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [right after x2]                      v1 0.389 v2 0.300 d -0.089 [-0.211, +0.028] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [right after x4]                      v1 0.389 v2 0.389 d +0.000 [-0.100, +0.106] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C2 new word which [right after x8]                      v1 0.278 v2 0.322 d +0.044 [-0.089, +0.172] not told apart  late v1 nan v2 nan units 180/180 chance 0.333
+R1-report C3 next number (report only)                            v1 0.111 v2 0.096 d -0.015 [-0.041, +0.013] same            late v1 0.105 v2 0.089 units 540/540 chance 0.100
+R1        C3 number -> scene                                      v1 0.263 v2 0.243 d -0.020 [-0.052, +0.012] not told apart  late v1 0.263 v2 0.243 units 120/120 chance 0.250
+R1        C3 scene -> number                                      v1 0.100 v2 0.104 d +0.004 [-0.015, +0.023] same            late v1 0.105 v2 0.097 units 600/600 chance 0.100
+R1        C4 box emptied (possible vs impossible)                 v1 0.593 v2 0.613 d +0.020 [-0.025, +0.065] not told apart  late v1 0.593 v2 0.613 units 60/60 chance 0.500
+R1-report C4 how many inside [taught]                             v1 0.113 v2 0.146 d +0.033 [-0.029, +0.096] not told apart  late v1 0.110 v2 0.134 units 178/172 chance 0.100
+R1        C4 how many inside [untaught]                           v1 0.100 v2 0.108 d +0.008 [-0.024, +0.040] same            late v1 0.105 v2 0.104 units 395/386 chance 0.100
+R1        C5 cross-language what                                  v1 0.358 v2 0.410 d +0.052 [-0.010, +0.115] not told apart  late v1 0.358 v2 0.407 units 480/480 chance 0.364
+R2        C5 cross-language where                                 v1 0.104 v2 0.086 d -0.018 [-0.068, +0.033] not told apart  late v1 0.091 v2 0.070 units 167/175 chance 0.040
+R2        C5 cross-language where (order)                         v1 0.033 v2 0.000 d -0.033 [-0.083, +0.000] not told apart  late v1 0.040 v2 0.004 units 78/76 chance 0.040
+R1        C5 cross-language who                                   v1 0.498 v2 0.504 d +0.006 [-0.056, +0.071] not told apart  late v1 0.501 v2 0.499 units 119/120 chance 0.485
+R1        C6 contact pair                                         v1 0.306 v2 0.328 d +0.022 [-0.072, +0.122] not told apart  late v1 0.289 v2 0.332 units 59/57 chance 0.500
+R1-report C6 contact pair [novel]                                 v1 0.439 v2 0.506 d +0.067 [-0.033, +0.167] not told apart  late v1 0.449 v2 0.560 units 59/60 chance 0.500
+R1        C6 contact prediction                                   v1 0.039 v2 0.028 d -0.011 [-0.072, +0.044] not told apart  late v1 0.042 v2 0.026 units 80/84 chance 0.333
+R1-report C6 contact prediction [novel]                           v1 0.078 v2 0.061 d -0.017 [-0.078, +0.056] not told apart  late v1 0.081 v2 0.100 units 80/85 chance 0.333
+R1        C6 permanence pair                                      v1 0.456 v2 0.572 d +0.117 [+0.022, +0.211] MOVED           late v1 0.471 v2 0.568 units 59/59 chance 0.500
+R1-report C6 permanence pair [novel]                              v1 0.517 v2 0.494 d -0.022 [-0.133, +0.083] not told apart  late v1 0.517 v2 0.496 units 60/60 chance 0.500
+R1        C6 permanence prediction                                v1 0.106 v2 0.117 d +0.011 [-0.056, +0.078] not told apart  late v1 0.108 v2 0.117 units 84/78 chance 0.333
+R1-report C6 permanence prediction [novel]                        v1 0.517 v2 0.494 d -0.022 [-0.133, +0.089] not told apart  late v1 0.517 v2 0.496 units 82/84 chance 0.333
+R1-report C6 solidity pair                                        v1 0.817 v2 0.778 d -0.039 [-0.139, +0.061] not told apart  late v1 0.757 v2 0.744 units 59/60 chance 0.500
+R1-report C6 solidity pair [novel]                                v1 0.217 v2 0.261 d +0.044 [-0.078, +0.167] not told apart  late v1 0.265 v2 0.257 units 60/58 chance 0.500
+R1-report C6 solidity prediction                                  v1 0.706 v2 0.722 d +0.017 [-0.094, +0.133] not told apart  late v1 0.647 v2 0.689 units 82/82 chance 0.333
+R1-report C6 solidity prediction [novel]                          v1 0.217 v2 0.250 d +0.033 [-0.089, +0.156] not told apart  late v1 0.261 v2 0.249 units 87/85 chance 0.333
+R1        C6 support pair                                         v1 1.000 v2 1.000 d +0.000 [+0.000, +0.000] same            late v1 1.000 v2 1.000 units 60/60 chance 0.500
+R1-report C6 support pair [novel]                                 v1 0.272 v2 0.217 d -0.056 [-0.189, +0.067] not told apart  late v1 0.258 v2 0.237 units 58/59 chance 0.500
+R1        C6 support prediction                                   v1 0.600 v2 0.556 d -0.044 [-0.156, +0.061] not told apart  late v1 0.617 v2 0.579 units 83/82 chance 0.333
+R1-report C6 support prediction [novel]                           v1 0.006 v2 0.000 d -0.006 [-0.017, +0.000] same            late v1 0.014 v2 0.006 units 83/84 chance 0.333
+R1        C7 story what                                           v1 0.348 v2 0.339 d -0.010 [-0.086, +0.063] not told apart  late v1 0.356 v2 0.343 units 276/280 chance 0.333
+R1-report C7 story when                                           v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 103/101 chance 0.359
+R1-report C7 story when (order)                                   v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.000 v2 0.000 units 17/31 chance 0.287
+R2        C7 story where                                          v1 0.065 v2 0.048 d -0.022 [-0.132, +0.093] not told apart  late v1 0.086 v2 0.073 units 71/73 chance 0.040
+R2        C7 story where (order)                                  v1 0.057 v2 0.031 d -0.027 [-0.067, +0.013] not told apart  late v1 0.058 v2 0.028 units 148/157 chance 0.040
+R1        C7 story who                                            v1 0.491 v2 0.475 d -0.018 [-0.110, +0.072] not told apart  late v1 0.501 v2 0.475 units 115/108 chance 0.500
+R1-report C7 story who (order)                                    v1 0.310 v2 0.400 d +0.114 [-0.169, +0.397] not told apart  late v1 0.342 v2 0.422 units 28/19 chance 0.500
+R2        C8 where before [long]                                  v1 0.031 v2 0.029 d +0.002 [-0.031, +0.037] same            late v1 0.014 v2 0.021 units 58/63 chance 0.040
+R2        C8 where before [long] (order)                          v1 0.017 v2 0.064 d +0.046 [+0.004, +0.092] not told apart  late v1 0.014 v2 0.057 units 138/127 chance 0.040
+R2        C8 where before [normal]                                v1 0.046 v2 0.000 d -0.065 [-0.155, +0.000] not told apart  late v1 0.062 v2 0.007 units 55/53 chance 0.040
+R2        C8 where before [normal] (order)                        v1 0.040 v2 0.017 d -0.022 [-0.054, +0.009] not told apart  late v1 0.042 v2 0.015 units 129/123 chance 0.040
+R2        C8 where now [long]                                     v1 0.078 v2 0.044 d +0.000 [-0.093, +0.111] not told apart  late v1 0.070 v2 0.068 units 59/65 chance 0.040
+R2        C8 where now [long] (order)                             v1 0.051 v2 0.052 d +0.010 [-0.034, +0.054] not told apart  late v1 0.045 v2 0.066 units 135/137 chance 0.040
+R2        C8 where now [normal]                                   v1 0.000 v2 0.000 d +0.000 [+0.000, +0.000] same            late v1 0.003 v2 0.000 units 60/56 chance 0.040
+R2        C8 where now [normal] (order)                           v1 0.091 v2 0.044 d -0.037 [-0.090, +0.017] not told apart  late v1 0.075 v2 0.048 units 142/143 chance 0.040
+R1        C9 event -> word                                        v1 0.483 v2 0.487 d +0.004 [-0.046, +0.050] not told apart  late v1 0.486 v2 0.492 units 120/120 chance 0.250
+R1        C9 scene -> word                                        v1 0.456 v2 0.446 d -0.021 [-0.105, +0.068] not told apart  late v1 0.464 v2 0.481 units 109/109 chance 0.250
+R1-report C9 scene -> word (order)                                v1 0.278 v2 0.262 d -0.015 [-0.088, +0.059] not told apart  late v1 0.275 v2 0.265 units 111/115 chance 0.250
+R1        C9 word -> scene                                        v1 0.276 v2 0.352 d +0.065 [-0.051, +0.179] not told apart  late v1 0.266 v2 0.362 units 81/78 chance 0.333
+R1-report C9 word -> scene (order)                                v1 0.402 v2 0.472 d +0.077 [-0.021, +0.178] not told apart  late v1 0.366 v2 0.440 units 78/85 chance 0.333
+prediction 1 (no untargeted judgement group moves): WRONG: C6 permanence pair
+prediction 3 (every C8 group below 0.15): holds
+== R3: main - shuffle, lives 000-009 paired
+      C0 name (box)                                           main 0.000 best M/C/N 1.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C0 name (person)                                        main 0.000 best M/C/N 0.988 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C0 name (thing)                                         main 0.056 best M/C/N 1.000 d -0.009 [-0.019, +0.000] 0:3 p=0.2500
+WATCH C0 particle (direction)                                 main 0.988 best M/C/N 0.475 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+WATCH C0 particle (object)                                    main 1.000 best M/C/N 0.750 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C0 particle (subject)                                   main 0.738 best M/C/N 0.762 d -0.062 [-0.150, +0.000] 0:2 p=0.5000
+WATCH C1 new combination what                                 main 0.421 best M/C/N 0.213 d +0.000 [-0.017, +0.017] 2:2 p=1.0000
+      C1 new combination where                                main 0.070 best M/C/N 0.000 d +0.013 [-0.020, +0.039] 4:1 p=0.3750
+      C1 new combination where (order)                        main 0.020 best M/C/N 0.000 d +0.020 [+0.000, +0.060] 1:0 p=1.0000
+      C1 new combination who                                  main 0.517 best M/C/N 0.600 d +0.004 [-0.029, +0.037] 5:3 p=0.7266
+      C2 new word name [end x1]                               main 0.075 best M/C/N 0.000 d -0.025 [-0.150, +0.100] 2:2 p=1.0000
+      C2 new word name [end x2]                               main 0.075 best M/C/N 0.000 d +0.000 [-0.075, +0.075] 1:1 p=1.0000
+      C2 new word name [end x4]                               main 0.025 best M/C/N 0.050 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C2 new word name [end x8]                               main 0.000 best M/C/N 0.650 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+WATCH C2 new word name [right after x1]                       main 0.250 best M/C/N 0.050 d +0.000 [-0.075, +0.075] 1:1 p=1.0000
+      C2 new word name [right after x2]                       main 0.225 best M/C/N 0.300 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C2 new word name [right after x4]                       main 0.250 best M/C/N 0.500 d +0.050 [+0.000, +0.150] 1:0 p=1.0000
+      C2 new word name [right after x8]                       main 0.050 best M/C/N 0.850 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C2 new word which [end x1]                              main 0.183 best M/C/N 0.533 d +0.000 [-0.050, +0.050] 1:1 p=1.0000
+      C2 new word which [end x2]                              main 0.300 best M/C/N 0.700 d +0.017 [-0.033, +0.067] 2:1 p=1.0000
+      C2 new word which [end x4]                              main 0.350 best M/C/N 0.700 d +0.017 [-0.083, +0.084] 3:1 p=0.6250
+      C2 new word which [end x8]                              main 0.317 best M/C/N 1.000 d -0.050 [-0.100, +0.000] 0:3 p=0.2500
+      C2 new word which [right after x1]                      main 0.283 best M/C/N 0.583 d +0.033 [-0.033, +0.100] 3:1 p=0.6250
+      C2 new word which [right after x2]                      main 0.217 best M/C/N 0.717 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C2 new word which [right after x4]                      main 0.467 best M/C/N 0.850 d +0.050 [+0.000, +0.117] 2:0 p=0.5000
+      C2 new word which [right after x8]                      main 0.300 best M/C/N 1.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C3 next number (report only)                            main 0.083 best M/C/N 0.033 d -0.017 [-0.039, +0.011] 2:5 p=0.4531
+WATCH C3 number -> scene                                      main 0.220 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C3 scene -> number                                      main 0.128 best M/C/N 0.115 d +0.020 [-0.002, +0.045] 5:2 p=0.4531
+WATCH C4 box emptied (possible vs impossible)                 main 0.613 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C4 how many inside [taught]                             main 0.138 best M/C/N 0.388 d +0.000 [-0.050, +0.050] 2:2 p=1.0000
+      C4 how many inside [untaught]                           main 0.087 best M/C/N 0.087 d -0.021 [-0.042, -0.000] 1:5 p=0.2188
+WATCH C5 cross-language what                                  main 0.450 best M/C/N 0.338 d +0.000 [-0.037, +0.037] 4:3 p=1.0000
+      C5 cross-language where                                 main 0.063 best M/C/N 0.000 d -0.022 [-0.055, +0.000] 0:2 p=0.5000
+      C5 cross-language where (order)                         main 0.000 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C5 cross-language who                                   main 0.512 best M/C/N 0.606 d +0.000 [-0.062, +0.062] 3:5 p=0.7266
+WATCH C6 contact pair                                         main 0.383 best M/C/N 0.000 d +0.017 [-0.083, +0.100] 3:1 p=0.6250
+WATCH C6 contact pair [novel]                                 main 0.483 best M/C/N 0.000 d -0.017 [-0.067, +0.033] 1:2 p=1.0000
+      C6 contact prediction                                   main 0.050 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+WATCH C6 contact prediction [novel]                           main 0.117 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C6 permanence pair                                      main 0.550 best M/C/N 0.867 d +0.000 [-0.067, +0.083] 1:2 p=1.0000
+      C6 permanence pair [novel]                              main 0.583 best M/C/N 0.867 d +0.017 [+0.000, +0.050] 1:0 p=1.0000
+      C6 permanence prediction                                main 0.083 best M/C/N 0.467 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C6 permanence prediction [novel]                        main 0.583 best M/C/N 0.867 d +0.017 [+0.000, +0.050] 1:0 p=1.0000
+WATCH C6 solidity pair                                        main 0.700 best M/C/N 0.000 d +0.000 [-0.133, +0.117] 3:2 p=1.0000
+WATCH C6 solidity pair [novel]                                main 0.300 best M/C/N 0.000 d +0.083 [+0.000, +0.167] 5:1 p=0.2188
+WATCH C6 solidity prediction                                  main 0.667 best M/C/N 0.000 d +0.000 [-0.133, +0.117] 3:2 p=1.0000
+WATCH C6 solidity prediction [novel]                          main 0.283 best M/C/N 0.000 d +0.083 [+0.000, +0.167] 5:1 p=0.2188
+WATCH C6 support pair                                         main 1.000 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+WATCH C6 support pair [novel]                                 main 0.183 best M/C/N 0.000 d -0.033 [-0.117, +0.033] 1:2 p=1.0000
+WATCH C6 support prediction                                   main 0.533 best M/C/N 0.000 d -0.033 [-0.100, +0.050] 2:4 p=0.6875
+      C6 support prediction [novel]                           main 0.000 best M/C/N 0.000 d -0.017 [-0.050, +0.000] 0:1 p=1.0000
+      C7 story what                                           main 0.287 best M/C/N 0.332 d +0.022 [-0.020, +0.077] 2:1 p=1.0000
+      C7 story when                                           main 0.000 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C7 story when (order)                                   main 0.000 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C7 story where                                          main 0.067 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C7 story where (order)                                  main 0.020 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C7 story who                                            main 0.539 best M/C/N 0.813 d -0.032 [-0.083, +0.010] 1:3 p=0.6250
+      C7 story who (order)                                    main 0.139 best M/C/N 0.722 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C8 where before [long]                                  main 0.000 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C8 where before [long] (order)                          main 0.090 best M/C/N 0.000 d +0.031 [+0.000, +0.076] 2:0 p=0.5000
+      C8 where before [normal]                                main 0.000 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C8 where before [normal] (order)                        main 0.020 best M/C/N 0.000 d +0.020 [+0.000, +0.060] 1:0 p=1.0000
+      C8 where now [long]                                     main 0.100 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C8 where now [long] (order)                             main 0.039 best M/C/N 0.000 d -0.017 [-0.064, +0.029] 1:2 p=1.0000
+      C8 where now [normal]                                   main 0.000 best M/C/N 0.000 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C8 where now [normal] (order)                           main 0.014 best M/C/N 0.000 d -0.013 [-0.037, +0.000] 0:1 p=1.0000
+      C9 event -> word                                        main 0.475 best M/C/N 0.500 d +0.000 [+0.000, +0.000] 0:0 p=1.0000
+      C9 scene -> word                                        main 0.407 best M/C/N 0.457 d -0.014 [-0.111, +0.060] 3:2 p=1.0000
+WATCH C9 scene -> word (order)                                main 0.299 best M/C/N 0.010 d -0.007 [-0.099, +0.086] 3:4 p=1.0000
+WATCH C9 word -> scene                                        main 0.320 best M/C/N 0.000 d +0.013 [-0.060, +0.100] 1:1 p=1.0000
+WATCH C9 word -> scene (order)                                main 0.460 best M/C/N 0.000 d +0.107 [+0.033, +0.193] 5:0 p=0.0625
+prediction 4 (every group to watch: main > shuffle in >= 8 of 10): WRONG: C0 particle (direction); C0 particle (object); C1 new combination what; C2 new word name [right after x1]; C3 number -> scene; C4 box emptied (possible vs impossible); C5 cross-language what; C6 contact pair; C6 contact pair [novel]; C6 contact prediction [novel]; C6 solidity pair; C6 solidity pair [novel]; C6 solidity prediction; C6 solidity prediction [novel]; C6 support pair; C6 support pair [novel]; C6 support prediction; C9 scene -> word (order); C9 word -> scene; C9 word -> scene (order)
+prediction 5 (no group with shuffle > main by > 0.05): holds

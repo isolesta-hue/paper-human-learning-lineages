@@ -1,0 +1,8 @@
+(1) NB seed 0, sessions compared 4 (cut exit 17): 0 keys differ
+(2) bell rooms met 5, acts 10, skipped 0, extra moments in the rooms' lists 20, record 427 vs NB 407; bell acts [1.0, 0.0, 4.0, 0.0], up answers 5
+    (2) ok (cut exit 17)
+(3) P resumed after session 2 (1 resume line(s), cut exit 17): 0 keys differ from the unbroken life; saved ['w', 'sents', 'epi']; skipped []
+(4) bell rooms met 5, acts 10, skipped 0, extra moments in the rooms' lists 20, record 427 vs NB 407; bell acts [2.0, 0.0, 4.0, 1.0], up answers 7
+    (4) ok (cut exit 17); bell moments among the more moments 7 of 20
+REGRESSION PASS
+exit 0

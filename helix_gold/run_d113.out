@@ -1,0 +1,292 @@
+=== run_d113 piece 1 2026-11-04T05:09:23Z
+TEN P: both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN N: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN X: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+LIFE LOST (D57): task (0, 'both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback') -- its process ended with exit code -9 (killed by a signal -- e.g. the kernel's out-of-memory kill)
+LIFE LOST (D57): task (0, 'both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback') -- its process ended with exit code -9 (killed by a signal -- e.g. the kernel's out-of-memory kill)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 0, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 0, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 1, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 1, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+Traceback (most recent call last):
+  File "/home/user/recursive-improvement-experiment/run_d113.py", line 172, in <module>
+    main()
+  File "/home/user/recursive-improvement-experiment/run_d113.py", line 126, in main
+    out = T3.lives(list(dict.fromkeys(tasks)), workers)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/recursive-improvement-experiment/run_t3.py", line 153, in lives
+    res = RL.map_lives(tasks, workers)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/recursive-improvement-experiment/run_long.py", line 2569, in map_lives
+    raise RuntimeError(f"D57: {len(lost)} task(s) lost by dead workers: {lost}; the finished lives are cached -- "
+RuntimeError: D57: 2 task(s) lost by dead workers: [(0, 'both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback'), (0, 'both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback')]; the finished lives are cached -- rerun the step (it skips them)
+=== end 2026-11-04T06:54:39Z exit 0
+=== run_d113 piece 2 2026-11-04T06:57:11Z (gate RIE_LIFE_GB 4.6 and a 40-min start deadline: piece 1's TEN lives peaked 5.4-5.5 GB against the 4.4 gate; seed 0's two go on from their D11 states -- scheduling only)
+TEN P: both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN N: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN X: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+D11 resume: session 16/16 on
+D11 resume: session 14/16 on
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 0, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 0, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 1, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 1, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: 10 of 18 lives ready -- no table
+=== end 2026-11-04T07:39:13Z exit 0
+=== run_d113 piece 3 2026-11-04T07:39:48Z (the gate now takes the nearest recorded condition's peak -- e010e9b4; start deadline +40 min: the two TEN seed-2 lives)
+TEN P: both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN N: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN X: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+PIECE DEADLINE: no new life after the piece's deadline (seed 0, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 0, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 1, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 1, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: 12 of 18 lives ready -- no table
+=== end 2026-11-04T08:41:40Z exit 0
+=== run_d113 piece 4 2026-11-04T08:42:08Z (only the six SP lives remain: gate 4.6 GB each, start deadline +60 min)
+TEN P: both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN N: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN X: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 2, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: 16 of 18 lives ready -- no table
+=== end 2026-11-04T10:02:00Z exit 0
+=== run_d113 piece 5 2026-11-04T10:02:43Z (the two SP seed-2 lives, then the table, baselines and DECISION; start deadline +60 min)
+TEN P: both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN N: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+TEN X: both@ascii@ten@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+=== D113 T1: pointing (P) / no pointing (N) / no pointing + the bridge (X), seeds 0-2 ===
+TEN: 49 ability keys; judged J (loss >= 0.05): 32
+   contain table right                          P 1.000  N 0.000  X 1.000  (L +1.000, R +1.000)
+   multi wm fired                               P 1.000  N 0.000  X 0.687  (L +1.000, R +0.687)
+   multi wm right                               P 1.000  N 0.000  X 0.649  (L +1.000, R +0.649)
+   story wm fired                               P 1.000  N 0.000  X 0.792  (L +1.000, R +0.792)
+   story wm right                               P 1.000  N 0.000  X 0.780  (L +1.000, R +0.780)
+   story                                        P 1.000  N 0.007  X 0.782  (L +0.993, R +0.775)
+   multi trust                                  P 0.987  N 0.000  X 0.754  (L +0.987, R +0.754)
+   multi three                                  P 1.000  N 0.083  X 0.612  (L +0.917, R +0.529)
+   contain in                                   P 1.000  N 0.095  X 1.000  (L +0.905, R +0.905)
+   multi                                        P 1.000  N 0.104  X 0.677  (L +0.896, R +0.573)
+   multi same                                   P 1.000  N 0.105  X 0.777  (L +0.895, R +0.672)
+   multi two                                    P 1.000  N 0.124  X 0.643  (L +0.876, R +0.518)
+   ten count 5                                  P 0.967  N 0.099  X 0.957  (L +0.868, R +0.857)
+   ten count 6                                  P 0.902  N 0.059  X 0.880  (L +0.843, R +0.821)
+   ten box new                                  P 0.895  N 0.053  X 0.881  (L +0.842, R +0.827)
+   ten count 4                                  P 0.866  N 0.043  X 0.866  (L +0.824, R +0.824)
+   ten count 3                                  P 0.933  N 0.120  X 0.911  (L +0.813, R +0.791)
+   ten count 2                                  P 0.886  N 0.112  X 0.869  (L +0.773, R +0.757)
+   ten count 7                                  P 0.814  N 0.048  X 0.792  (L +0.766, R +0.744)
+   ten count all                                P 0.867  N 0.140  X 0.855  (L +0.727, R +0.715)
+   ten count                                    P 0.869  N 0.142  X 0.856  (L +0.726, R +0.714)
+   contain by                                   P 1.000  N 0.286  X 1.000  (L +0.714, R +0.714)
+   ten count 8                                  P 0.933  N 0.247  X 0.922  (L +0.686, R +0.675)
+   ten count 1                                  P 0.955  N 0.311  X 0.938  (L +0.643, R +0.627)
+   ten count 9                                  P 0.881  N 0.271  X 0.881  (L +0.610, R +0.610)
+   voe ten far                                  P 0.926  N 0.465  X 0.910  (L +0.460, R +0.444)
+   ten count 10                                 P 0.548  N 0.111  X 0.548  (L +0.436, R +0.436)
+   voe ten taught                               P 0.942  N 0.509  X 0.930  (L +0.433, R +0.421)
+   voe ten                                      P 0.921  N 0.502  X 0.912  (L +0.419, R +0.411)
+   voe ten new                                  P 0.914  N 0.499  X 0.906  (L +0.415, R +0.407)
+   voe ten held                                 P 0.902  N 0.533  X 0.903  (L +0.369, R +0.370)
+   never-heard                                  P 0.768  N 0.445  X 0.447  (L +0.323, R +0.002)
+/home/user/recursive-improvement-experiment/run_d113.py:141: RuntimeWarning: Mean of empty slice
+  other = [k for k in keys if k not in J and max(abs(np.nanmean([S["P"][sd][k] - S["N"][sd][k] for sd in S1])),
+/home/user/recursive-improvement-experiment/run_d113.py:142: RuntimeWarning: Mean of empty slice
+  abs(np.nanmean([S["X"][sd][k] - S["N"][sd][k] for sd in S1]))) >= DELTA]
+   other keys moving >= 0.05 (report): ['awake setter', 'branches', 'changed', 'dash fresh before', 'dash old', 'dash old heard', 'fmt blank', 'fmt candidate', 'fmt options', 'newest', 'older', 'on cue_kinds', 'on cue_members_vote', 'on cue_pure', 'on cue_specific', 'on self_side', 'on setter', 'recomb awake', 'review', 'ten box', 'ten box all', 'ten box far', 'ten box held', 'ten box taught', 'trial epochs', 'unseen all', 'voe beside', 'voe beside gap', 'voe identity', 'voe identity gap', 'voe inside', 'voe inside gap', 'voe permanence', 'voe permanence gap', 'voe ten held body']
+TEN: L per seed [0.7551, 0.7391, 0.7709]; R per seed [0.6541, 0.6596, 0.6366]; G = 0.861 -> RECOVERED
+   BASELINE contain by: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE contain in: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE contain table right: not produced by run_baselines3
+   BASELINE multi: not produced by run_baselines3
+   BASELINE multi same: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE multi three: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE multi trust: not produced by run_baselines3
+   BASELINE multi two: {'M': 0.0, 'C': 0.0, 'N': 0.007407407407407407, 'N/shuf': 0.0}
+   BASELINE multi wm fired: not produced by run_baselines3
+   BASELINE multi wm right: not produced by run_baselines3
+   BASELINE never-heard: not produced by run_baselines3
+   BASELINE story: not produced by run_baselines3
+   BASELINE story wm fired: not produced by run_baselines3
+   BASELINE story wm right: not produced by run_baselines3
+   BASELINE ten box new: not produced by run_baselines3
+   BASELINE ten count: not produced by run_baselines3
+   BASELINE ten count 1: not produced by run_baselines3
+   BASELINE ten count 10: not produced by run_baselines3
+   BASELINE ten count 2: not produced by run_baselines3
+   BASELINE ten count 3: not produced by run_baselines3
+   BASELINE ten count 4: not produced by run_baselines3
+   BASELINE ten count 5: not produced by run_baselines3
+   BASELINE ten count 6: not produced by run_baselines3
+   BASELINE ten count 7: not produced by run_baselines3
+   BASELINE ten count 8: not produced by run_baselines3
+   BASELINE ten count 9: not produced by run_baselines3
+   BASELINE ten count all: not produced by run_baselines3
+   BASELINE voe ten: not produced by run_baselines3
+   BASELINE voe ten far: not produced by run_baselines3
+   BASELINE voe ten held: not produced by run_baselines3
+   BASELINE voe ten new: not produced by run_baselines3
+   BASELINE voe ten taught: not produced by run_baselines3
+COST TEN: CPU per life P 72.2 min, N 56.6 min, X 71.5 min
+SP: 30 ability keys; judged J (loss >= 0.05): 14
+   contain table right                          P 1.000  N 0.000  X 1.000  (L +1.000, R +1.000)
+   multi wm fired                               P 1.000  N 0.000  X 0.687  (L +1.000, R +0.687)
+   multi wm right                               P 1.000  N 0.000  X 0.649  (L +1.000, R +0.649)
+   story wm fired                               P 1.000  N 0.000  X 0.792  (L +1.000, R +0.792)
+   story wm right                               P 1.000  N 0.000  X 0.780  (L +1.000, R +0.780)
+   story                                        P 1.000  N 0.013  X 0.784  (L +0.987, R +0.770)
+   multi trust                                  P 0.987  N 0.000  X 0.754  (L +0.987, R +0.754)
+   multi three                                  P 1.000  N 0.071  X 0.610  (L +0.929, R +0.539)
+   multi same                                   P 1.000  N 0.079  X 0.779  (L +0.921, R +0.700)
+   multi                                        P 1.000  N 0.090  X 0.677  (L +0.910, R +0.586)
+   contain in                                   P 1.000  N 0.110  X 1.000  (L +0.890, R +0.890)
+   multi two                                    P 1.000  N 0.120  X 0.640  (L +0.880, R +0.520)
+   contain by                                   P 1.000  N 0.262  X 1.000  (L +0.738, R +0.738)
+   never-heard                                  P 0.765  N 0.449  X 0.451  (L +0.316, R +0.002)
+   other keys moving >= 0.05 (report): ['awake setter', 'branches', 'dash old', 'dash old heard', 'fmt blank', 'fmt candidate', 'fmt options', 'newest', 'older', 'on cue_members_vote', 'on cue_pure', 'on cue_specific', 'on self_side', 'on setter', 'recomb awake', 'sp scene', 'sp scene body', 'sp scene4 ARAE', 'sp scene4 ARAE body', 'sp scene4 YEOPE', 'sp scene4 YEOPE body', 'sp word4 WI', 'sp word4 WI body', 'sp word4 YEOPE', 'sp word4 YEOPE body', 'trial epochs', 'unseen all', 'voe beside', 'voe beside gap', 'voe identity', 'voe identity gap', 'voe inside', 'voe inside gap', 'voe permanence', 'voe permanence gap']
+SP: L per seed [0.9003, 0.8988, 0.8918]; R per seed [0.6711, 0.7073, 0.6379]; G = 0.749 -> RECOVERED
+   BASELINE contain by: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE contain in: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE contain table right: not produced by run_baselines3
+   BASELINE multi: not produced by run_baselines3
+   BASELINE multi same: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE multi three: {'M': 0.0, 'C': 0.0, 'N': 0.0, 'N/shuf': 0.0}
+   BASELINE multi trust: not produced by run_baselines3
+   BASELINE multi two: {'M': 0.0, 'C': 0.0, 'N': 0.007407407407407407, 'N/shuf': 0.0}
+   BASELINE multi wm fired: not produced by run_baselines3
+   BASELINE multi wm right: not produced by run_baselines3
+   BASELINE never-heard: not produced by run_baselines3
+   BASELINE story: not produced by run_baselines3
+   BASELINE story wm fired: not produced by run_baselines3
+   BASELINE story wm right: not produced by run_baselines3
+COST SP: CPU per life P 49.8 min, N 31.6 min, X 43.4 min
+DECISION (a) RECOVERED in both worlds -> stage 2 (SP seeds 3-9) {'TEN': 'RECOVERED', 'SP': 'RECOVERED'}
+exit 0
+=== end 2026-11-04T10:43:42Z exit 0
+=== run_d113 stage 2 piece 1 2026-11-04T10:47:05Z (SP seeds 3-9: P, X, N -- 21 new lives, 3 workers; start deadline +55 min)
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+PIECE DEADLINE: no new life after the piece's deadline (seed 4, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 5, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 5, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 6, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 6, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 4, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 5, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 6, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: 13 of 30 lives ready -- no table
+=== end 2026-11-04T12:17:21Z exit 0
+=== run_d113 stage 2 piece 2 2026-11-04T12:18:41Z (SP seeds 3-9: P, X, N -- 17 lives left, 3 workers; start deadline +55 min)
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+PIECE DEADLINE: no new life after the piece's deadline (seed 5, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 5, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 6, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 6, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 6, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: 16 of 30 lives ready -- no table
+=== end 2026-11-04T13:29:18Z exit 0
+=== run_d113 stage 2 piece 3 2026-11-04T13:29:45Z (SP seeds 3-9: P, X, N -- 14 lives left, 3 workers; start deadline +55 min)
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 7, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: 21 of 30 lives ready -- no table
+=== end 2026-11-04T15:03:08Z exit 0
+=== run_d113 stage 2 piece 4 2026-11-04T15:03:42Z (SP seeds 3-9: P, X, N -- 9 lives left, 3 workers; start deadline +55 min)
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 8, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback)
+PIECE DEADLINE: no new life after the piece's deadline (seed 9, both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback)
+PIECE DEADLINE: 25 of 30 lives ready -- no table
+=== end 2026-11-04T16:46:41Z exit 0
+=== run_d113 stage 2 piece 5 2026-11-04T16:47:16Z (SP seeds 3-9: P, X, N -- 5 lives left, 3 workers; start deadline +55 min)
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+=== end (piece 5) -- killed by the container restart ~17:42Z: seed 8 N (17:26Z) and X (17:38Z) were done; seed 9 P and X wrote D11 states at 17:42Z
+=== run_d113 stage 2 piece 6 2026-11-04T17:43:28Z (SP seeds 3-9: P, X, N -- 3 lives left: seed 9 P and X go on from their D11 states, seed 9 N new; 3 workers; start deadline +55 min)
+SP P: both@ascii@sp+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP N: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull@askback
+SP X: both@ascii@sp@nopoint+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+contain+props+grav+wmframe+count+succ+scale+views+vturn+goal+self+epi+useful+usepair+branch+timeline+tlpred+tlquiet+tlgen+evfull+xsit@askback
+D11 resume: session 11/16 on
+D11 resume: session 6/16 on
+=== D113 T1 stage 2: SP, seeds 0-9 -- pointing (P) / no pointing (N) / no pointing + the bridge (X) ===
+J (the stage-1 rule on seeds 0-2): 14 keys
+   contain table right                          P 1.000  N 0.000  X 1.000  (L +1.000, R +1.000; seeds 0-9)
+   multi wm fired                               P 1.000  N 0.000  X 0.734  (L +1.000, R +0.734; seeds 0-9)
+   multi wm right                               P 1.000  N 0.000  X 0.678  (L +1.000, R +0.678; seeds 0-9)
+   story wm fired                               P 1.000  N 0.000  X 0.805  (L +1.000, R +0.805; seeds 0-9)
+   story wm right                               P 1.000  N 0.000  X 0.791  (L +1.000, R +0.791; seeds 0-9)
+   story                                        P 1.000  N 0.016  X 0.797  (L +0.984, R +0.781; seeds 0-9)
+   multi trust                                  P 0.987  N 0.000  X 0.766  (L +0.987, R +0.766; seeds 0-9)
+   multi three                                  P 1.000  N 0.076  X 0.605  (L +0.924, R +0.529; seeds 0-9)
+   multi same                                   P 1.000  N 0.107  X 0.804  (L +0.893, R +0.697; seeds 0-9)
+   multi                                        P 1.000  N 0.091  X 0.703  (L +0.909, R +0.611; seeds 0-9)
+   contain in                                   P 1.000  N 0.106  X 0.952  (L +0.894, R +0.846; seeds 0-9)
+   multi two                                    P 1.000  N 0.091  X 0.699  (L +0.909, R +0.608; seeds 0-9)
+   contain by                                   P 1.000  N 0.232  X 0.976  (L +0.768, R +0.744; seeds 0-9)
+   never-heard                                  P 0.764  N 0.454  X 0.452  (L +0.310, R -0.002; seeds 0-9)
+SP stage 2: L per seed [0.9003, 0.8988, 0.8918, 0.9189, 0.9154, 0.9078, 0.886, 0.8861, 0.8921, 0.8866]
+SP stage 2: d per seed [0.6711, 0.7073, 0.6379, 0.7276, 0.7749, 0.6855, 0.6447, 0.6736, 0.6515, 0.6748]
+STAGE 2 VERDICT RECOVERED: d mean +0.6849 (95% +0.6549 .. +0.7148), 10:0, p = 0.0020; G = 0.762
+COST SP stage 2: CPU per life P 49.1 min, N 33.8 min, X 46.3 min
+exit 0
+=== end 2026-11-04T19:09:55Z exit 0

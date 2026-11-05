@@ -1,0 +1,1060 @@
+# Ara exam v2 timing log: each line = UTC time the runner printed it (life_XXX: session N ... <seconds since that life's (re)start>). 4 CPUs, no GPU; this edition 3 lives at once, the shuffle edition exam/v2_shuffle 1 life at once beside it (4 processes).
+# edition exam/v2: shared commit 37c2e53, opened 2026-11-02 14:41 UTC; manifest file sha256 d4ee4cb15bc8 (sorted JSON b5c4f12053ca = the runner's checkpoint tag); 60 model files checked against the manifest's files_sha256 (60 equal); no keys/ in the repository
+2026-11-02T14:56:11Z life_002: session 1: 181 units heard, practice CPU 437s, 544 answers, 451s
+2026-11-02T14:57:27Z life_000: session 1: 192 units heard, practice CPU 513s, 547 answers, 527s
+2026-11-02T14:57:44Z life_001: session 1: 259 units heard, practice CPU 527s, 549 answers, 544s
+2026-11-02T15:07:07Z life_002: session 2: 210 units heard, practice CPU 640s, 544 answers, 1107s
+2026-11-02T15:08:05Z life_000: session 2: 215 units heard, practice CPU 622s, 552 answers, 1165s
+2026-11-02T15:09:52Z life_001: session 2: 221 units heard, practice CPU 711s, 554 answers, 1272s
+2026-11-02T15:22:01Z life_002: session 3: 230 units heard, practice CPU 874s, 549 answers, 2001s
+2026-11-02T15:23:08Z life_000: session 3: 227 units heard, practice CPU 882s, 552 answers, 2068s
+2026-11-02T15:23:21Z life_001: session 3: 217 units heard, practice CPU 790s, 549 answers, 2081s
+2026-11-02T15:39:48Z life_002: session 4: 210 units heard, practice CPU 1043s, 544 answers, 3068s
+2026-11-02T15:40:53Z life_000: session 4: 185 units heard, practice CPU 1038s, 547 answers, 3134s
+2026-11-02T15:42:34Z life_001: session 4: 211 units heard, practice CPU 1129s, 549 answers, 3234s
+2026-11-02T16:00:45Z life_002: session 5: 207 units heard, practice CPU 1233s, 549 answers, 4325s
+2026-11-02T16:02:01Z life_000: session 5: 202 units heard, practice CPU 1244s, 547 answers, 4401s
+2026-11-02T16:04:52Z life_001: session 5: 216 units heard, practice CPU 1310s, 559 answers, 4572s
+2026-11-02T16:24:45Z life_002: session 6: 207 units heard, practice CPU 1409s, 544 answers, 5765s
+2026-11-02T16:26:10Z life_000: session 6: 213 units heard, practice CPU 1421s, 552 answers, 5850s
+2026-11-02T16:28:27Z life_001: session 6: 213 units heard, practice CPU 1387s, 549 answers, 5987s
+2026-11-02T16:48:51Z life_001: resumed at session 7
+2026-11-02T16:48:51Z life_002: resumed at session 7
+2026-11-02T16:48:51Z life_000: resumed at session 7
+2026-11-02T17:14:10Z life_000: session 7: 196 units heard, practice CPU 1486s, 547 answers, 1519s
+2026-11-02T17:15:23Z life_001: session 7: 206 units heard, practice CPU 1558s, 554 answers, 1592s
+2026-11-02T17:15:29Z life_002: session 7: 234 units heard, practice CPU 1562s, 549 answers, 1598s
+2026-11-02T17:41:42Z life_000: session 8: 215 units heard, practice CPU 1623s, 552 answers, 3171s
+2026-11-02T17:44:00Z life_002: session 8: 206 units heard, practice CPU 1681s, 549 answers, 3309s
+2026-11-02T17:44:10Z life_001: session 8: 201 units heard, practice CPU 1693s, 549 answers, 3319s
+2026-11-02T17:57:47Z life_000: resumed at session 9
+2026-11-02T17:57:47Z life_002: resumed at session 9
+2026-11-02T17:57:47Z life_001: resumed at session 9
+2026-11-02T18:28:37Z life_002: session 9: 227 units heard, practice CPU 1823s, 554 answers, 1850s
+2026-11-02T18:28:55Z life_000: session 9: 220 units heard, practice CPU 1838s, 547 answers, 1868s
+2026-11-02T18:29:01Z life_001: session 9: 206 units heard, practice CPU 1848s, 549 answers, 1874s
+2026-11-02T19:00:36Z life_002: session 10: 198 units heard, practice CPU 1888s, 544 answers, 3770s
+2026-11-02T19:01:16Z life_000: session 10: 205 units heard, practice CPU 1905s, 547 answers, 3810s
+2026-11-02T19:01:22Z life_001: session 10: 172 units heard, practice CPU 1908s, 554 answers, 3816s
+2026-11-02T19:36:35Z life_002: session 11: 198 units heard, practice CPU 2124s, 544 answers, 5929s
+2026-11-02T19:37:20Z life_000: session 11: 229 units heard, practice CPU 2125s, 547 answers, 5974s
+2026-11-02T19:37:25Z life_001: session 11: 221 units heard, practice CPU 2129s, 554 answers, 5979s
+2026-11-02T19:57:59Z life_002: resumed at session 12
+2026-11-02T19:57:59Z life_000: resumed at session 12
+2026-11-02T19:57:59Z life_001: resumed at session 12
+2026-11-02T20:36:15Z life_002: session 12: 193 units heard, practice CPU 2253s, 544 answers, 2296s
+2026-11-02T20:36:22Z life_001: session 12: 206 units heard, practice CPU 2264s, 559 answers, 2303s
+2026-11-02T20:37:46Z life_000: session 12: 225 units heard, practice CPU 2346s, 557 answers, 2387s
+2026-11-02T21:17:17Z life_002: session 13: 196 units heard, practice CPU 2417s, 544 answers, 4758s
+2026-11-02T21:18:39Z life_001: session 13: 203 units heard, practice CPU 2496s, 549 answers, 4840s
+2026-11-02T21:21:27Z life_000: session 13: 228 units heard, practice CPU 2578s, 552 answers, 5008s
+2026-11-02T21:58:16Z life_001: resumed at session 14
+2026-11-02T21:58:16Z life_002: resumed at session 14
+2026-11-02T21:58:16Z life_000: resumed at session 14
+2026-11-02T22:38:01Z life_002: session 14: 205 units heard, practice CPU 2344s, 544 answers, 2386s
+2026-11-02T22:40:13Z life_000: session 14: 191 units heard, practice CPU 2470s, 547 answers, 2517s
+2026-11-02T22:40:43Z life_001: session 14: 235 units heard, practice CPU 2503s, 549 answers, 2547s
+2026-11-02T23:21:32Z life_002: session 15: 227 units heard, practice CPU 2571s, 554 answers, 4996s
+2026-11-02T23:24:32Z life_000: session 15: 214 units heard, practice CPU 2619s, 552 answers, 5176s
+2026-11-02T23:26:35Z life_001: session 15: 241 units heard, practice CPU 2711s, 549 answers, 5299s
+2026-11-02T23:58:40Z life_002: resumed at session 16
+2026-11-02T23:58:40Z life_001: resumed at session 16
+2026-11-02T23:58:40Z life_000: resumed at session 16
+2026-11-03T00:41:30Z life_002: session 16: 213 units heard, practice CPU 2535s, 584 answers, 2570s
+2026-11-03T00:41:31Z done life_002
+2026-11-03T00:43:51Z life_001: session 16: 218 units heard, practice CPU 2671s, 589 answers, 2711s
+2026-11-03T00:43:52Z done life_001
+2026-11-03T00:44:20Z life_000: session 16: 237 units heard, practice CPU 2702s, 587 answers, 2740s
+2026-11-03T00:44:20Z done life_000
+2026-11-03T00:48:50Z done life_001
+2026-11-03T00:48:50Z done life_002
+2026-11-03T00:48:50Z done life_000
+2026-11-03T00:54:52Z life_004: session 1: 184 units heard, practice CPU 237s, 548 answers, 344s
+2026-11-03T00:56:00Z life_003: session 1: 200 units heard, practice CPU 300s, 550 answers, 412s
+2026-11-03T00:56:45Z life_005: session 1: 196 units heard, practice CPU 353s, 545 answers, 457s
+2026-11-03T01:01:54Z life_004: session 2: 233 units heard, practice CPU 414s, 553 answers, 766s
+2026-11-03T01:03:07Z life_003: session 2: 230 units heard, practice CPU 419s, 555 answers, 838s
+2026-11-03T01:05:27Z life_005: session 2: 235 units heard, practice CPU 514s, 550 answers, 979s
+2026-11-03T01:09:58Z life_004: session 3: 170 units heard, practice CPU 474s, 548 answers, 1250s
+2026-11-03T01:12:42Z life_003: session 3: 217 units heard, practice CPU 566s, 560 answers, 1414s
+2026-11-03T01:15:33Z life_005: session 3: 194 units heard, practice CPU 597s, 545 answers, 1585s
+2026-11-03T01:20:44Z life_004: session 4: 208 units heard, practice CPU 636s, 558 answers, 1896s
+2026-11-03T01:22:23Z life_003: session 4: 206 units heard, practice CPU 572s, 555 answers, 1995s
+2026-11-03T01:29:14Z life_005: session 4: 245 units heard, practice CPU 810s, 550 answers, 2406s
+2026-11-03T01:35:07Z life_004: session 5: 205 units heard, practice CPU 850s, 553 answers, 2759s
+2026-11-03T01:36:00Z life_003: session 5: 231 units heard, practice CPU 806s, 550 answers, 2812s
+2026-11-03T01:44:04Z life_005: session 5: 215 units heard, practice CPU 880s, 545 answers, 3296s
+2026-11-03T01:51:15Z life_003: session 6: 225 units heard, practice CPU 903s, 550 answers, 3727s
+2026-11-03T01:51:18Z life_004: session 6: 220 units heard, practice CPU 958s, 548 answers, 3730s
+2026-11-03T02:00:39Z life_005: session 6: 206 units heard, practice CPU 983s, 550 answers, 4291s
+2026-11-03T02:07:10Z life_004: session 7: 169 units heard, practice CPU 941s, 548 answers, 4682s
+2026-11-03T02:07:26Z life_003: session 7: 211 units heard, practice CPU 957s, 550 answers, 4698s
+2026-11-03T02:19:55Z life_005: session 7: 222 units heard, practice CPU 1140s, 550 answers, 5447s
+2026-11-03T02:26:52Z life_003: session 8: 220 units heard, practice CPU 1148s, 550 answers, 5864s
+2026-11-03T02:28:04Z life_004: session 8: 213 units heard, practice CPU 1236s, 548 answers, 5936s
+2026-11-03T02:28:43Z done life_001
+2026-11-03T02:28:43Z done life_000
+2026-11-03T02:28:43Z done life_002
+2026-11-03T02:28:43Z life_004: resumed at session 9
+2026-11-03T02:28:43Z life_005: resumed at session 8
+2026-11-03T02:28:43Z life_003: resumed at session 9
+2026-11-03T02:48:38Z life_005: session 8: 166 units heard, practice CPU 1177s, 545 answers, 1195s
+2026-11-03T02:50:36Z life_003: session 9: 208 units heard, practice CPU 1294s, 555 answers, 1313s
+2026-11-03T02:50:49Z life_004: session 9: 197 units heard, practice CPU 1304s, 548 answers, 1326s
+2026-11-03T03:12:36Z life_005: session 9: 230 units heard, practice CPU 1413s, 550 answers, 2633s
+2026-11-03T03:14:08Z life_003: session 10: 197 units heard, practice CPU 1389s, 550 answers, 2725s
+2026-11-03T03:14:36Z life_004: session 10: 176 units heard, practice CPU 1408s, 553 answers, 2753s
+2026-11-03T03:38:19Z life_005: session 10: 193 units heard, practice CPU 1518s, 545 answers, 4176s
+2026-11-03T03:40:35Z life_003: session 11: 226 units heard, practice CPU 1567s, 560 answers, 4312s
+2026-11-03T03:40:41Z life_004: session 11: 184 units heard, practice CPU 1544s, 548 answers, 4318s
+2026-11-03T04:06:04Z life_005: session 11: 197 units heard, practice CPU 1637s, 560 answers, 5841s
+2026-11-03T04:08:34Z life_003: session 12: 192 units heard, practice CPU 1655s, 550 answers, 5991s
+2026-11-03T04:10:31Z life_004: session 12: 235 units heard, practice CPU 1764s, 558 answers, 6108s
+2026-11-03T04:11:10Z done life_001
+2026-11-03T04:11:10Z done life_000
+2026-11-03T04:11:10Z done life_002
+2026-11-03T04:11:11Z life_003: resumed at session 13
+2026-11-03T04:11:11Z life_005: resumed at session 12
+2026-11-03T04:11:11Z life_004: resumed at session 13
+2026-11-03T04:40:48Z life_003: session 13: 210 units heard, practice CPU 1747s, 550 answers, 1778s
+2026-11-03T04:41:43Z life_005: session 12: 215 units heard, practice CPU 1801s, 545 answers, 1832s
+2026-11-03T04:41:47Z life_004: session 13: 192 units heard, practice CPU 1806s, 548 answers, 1837s
+2026-11-03T05:15:26Z life_003: session 14: 219 units heard, practice CPU 2043s, 555 answers, 3855s
+2026-11-03T05:16:14Z life_005: session 13: 210 units heard, practice CPU 2037s, 545 answers, 3903s
+2026-11-03T05:16:24Z life_004: session 14: 177 units heard, practice CPU 2042s, 548 answers, 3913s
+2026-11-03T05:49:55Z life_003: session 15: 169 units heard, practice CPU 2033s, 550 answers, 5924s
+2026-11-03T05:51:43Z life_005: session 14: 218 units heard, practice CPU 2093s, 545 answers, 6033s
+2026-11-03T05:51:54Z life_004: session 15: 188 units heard, practice CPU 2094s, 553 answers, 6043s
+2026-11-03T05:53:04Z done life_001
+2026-11-03T05:53:04Z done life_002
+2026-11-03T05:53:04Z done life_000
+2026-11-03T05:53:05Z life_003: resumed at session 16
+2026-11-03T05:53:05Z life_004: resumed at session 16
+2026-11-03T05:53:05Z life_005: resumed at session 15
+2026-11-03T06:34:08Z life_003: session 16: 211 units heard, practice CPU 2418s, 590 answers, 2463s
+2026-11-03T06:34:09Z done life_003
+2026-11-03T06:35:11Z life_005: session 15: 239 units heard, practice CPU 2481s, 545 answers, 2526s
+2026-11-03T06:35:33Z life_004: session 16: 217 units heard, practice CPU 2503s, 588 answers, 2549s
+2026-11-03T06:35:34Z done life_004
+2026-11-03T06:39:36Z life_006: session 1: 199 units heard, practice CPU 318s, 546 answers, 327s
+2026-11-03T06:41:29Z life_007: session 1: 219 units heard, practice CPU 346s, 550 answers, 355s
+2026-11-03T06:47:23Z life_006: session 2: 236 units heard, practice CPU 455s, 556 answers, 794s
+2026-11-03T06:49:58Z life_007: session 2: 189 units heard, practice CPU 495s, 550 answers, 863s
+2026-11-03T06:59:05Z life_006: session 3: 191 units heard, practice CPU 687s, 551 answers, 1496s
+2026-11-03T07:00:57Z life_007: session 3: 163 units heard, practice CPU 635s, 550 answers, 1522s
+2026-11-03T07:13:36Z life_006: session 4: 232 units heard, practice CPU 843s, 546 answers, 2367s
+2026-11-03T07:14:46Z life_007: session 4: 212 units heard, practice CPU 812s, 555 answers, 2352s
+2026-11-03T07:22:33Z life_005: session 16: 240 units heard, practice CPU 2782s, 585 answers, 5368s
+2026-11-03T07:22:34Z done life_005
+2026-11-03T07:28:36Z life_006: session 5: 209 units heard, practice CPU 882s, 551 answers, 3267s
+2026-11-03T07:31:02Z life_008: session 1: 243 units heard, practice CPU 495s, 545 answers, 508s
+2026-11-03T07:31:06Z life_007: session 5: 205 units heard, practice CPU 959s, 550 answers, 3331s
+2026-11-03T07:31:54Z done life_001
+2026-11-03T07:31:54Z done life_002
+2026-11-03T07:31:54Z done life_000
+2026-11-03T07:31:54Z done life_003
+2026-11-03T07:31:54Z done life_005
+2026-11-03T07:31:54Z done life_004
+2026-11-03T07:31:54Z life_008: resumed at session 2
+2026-11-03T07:31:54Z life_006: resumed at session 6
+2026-11-03T07:31:54Z life_007: resumed at session 6
+2026-11-03T07:41:48Z life_008: session 2: 228 units heard, practice CPU 576s, 550 answers, 594s
+2026-11-03T07:48:07Z life_006: session 6: 164 units heard, practice CPU 949s, 546 answers, 973s
+2026-11-03T07:49:32Z life_007: session 6: 189 units heard, practice CPU 1032s, 555 answers, 1057s
+2026-11-03T07:54:25Z life_008: session 3: 212 units heard, practice CPU 738s, 545 answers, 1351s
+2026-11-03T08:09:39Z life_007: session 7: 172 units heard, practice CPU 1179s, 550 answers, 2264s
+2026-11-03T08:10:09Z life_008: session 4: 189 units heard, practice CPU 921s, 555 answers, 2294s
+2026-11-03T08:11:30Z life_006: session 7: 239 units heard, practice CPU 1371s, 546 answers, 2376s
+2026-11-03T08:29:59Z life_008: session 5: 235 units heard, practice CPU 1165s, 550 answers, 3485s
+2026-11-03T08:37:31Z life_007: session 8: 255 units heard, practice CPU 1643s, 560 answers, 3936s
+2026-11-03T08:37:57Z life_006: session 8: 190 units heard, practice CPU 1557s, 546 answers, 3962s
+2026-11-03T08:48:13Z life_008: session 6: 240 units heard, practice CPU 1071s, 545 answers, 4578s
+2026-11-03T09:05:14Z life_007: session 9: 244 units heard, practice CPU 1630s, 550 answers, 5600s
+2026-11-03T09:05:41Z life_006: session 9: 229 units heard, practice CPU 1632s, 551 answers, 5627s
+2026-11-03T09:11:48Z life_008: session 7: 208 units heard, practice CPU 1385s, 545 answers, 5993s
+2026-11-03T09:12:32Z done life_001
+2026-11-03T09:12:32Z done life_000
+2026-11-03T09:12:32Z done life_002
+2026-11-03T09:12:32Z done life_003
+2026-11-03T09:12:32Z done life_005
+2026-11-03T09:12:32Z done life_004
+2026-11-03T09:12:33Z life_006: resumed at session 10
+2026-11-03T09:12:33Z life_007: resumed at session 10
+2026-11-03T09:12:33Z life_008: resumed at session 8
+2026-11-03T09:39:15Z life_008: session 8: 211 units heard, practice CPU 1569s, 545 answers, 1603s
+2026-11-03T09:42:06Z life_006: session 10: 186 units heard, practice CPU 1739s, 551 answers, 1774s
+2026-11-03T09:43:49Z life_007: session 10: 239 units heard, practice CPU 1839s, 560 answers, 1876s
+2026-11-03T10:08:37Z life_008: session 9: 209 units heard, practice CPU 1727s, 545 answers, 3364s
+2026-11-03T10:14:28Z life_006: session 11: 207 units heard, practice CPU 1905s, 556 answers, 3716s
+2026-11-03T10:17:50Z life_007: session 11: 222 units heard, practice CPU 1999s, 550 answers, 3918s
+2026-11-03T10:38:40Z life_008: session 10: 198 units heard, practice CPU 1766s, 545 answers, 5167s
+2026-11-03T10:46:10Z life_006: session 12: 198 units heard, practice CPU 1865s, 546 answers, 5617s
+2026-11-03T10:52:07Z life_007: session 12: 205 units heard, practice CPU 2013s, 550 answers, 5974s
+2026-11-03T10:52:54Z done life_002
+2026-11-03T10:52:54Z done life_001
+2026-11-03T10:52:54Z done life_000
+2026-11-03T10:52:54Z done life_004
+2026-11-03T10:52:54Z done life_003
+2026-11-03T10:52:54Z done life_005
+2026-11-03T10:52:55Z life_008: resumed at session 11
+2026-11-03T10:52:55Z life_007: resumed at session 13
+2026-11-03T10:52:55Z life_006: resumed at session 13
+2026-11-03T11:27:54Z life_008: session 11: 199 units heard, practice CPU 2062s, 545 answers, 2100s
+2026-11-03T11:30:46Z life_006: session 13: 229 units heard, practice CPU 2231s, 546 answers, 2271s
+2026-11-03T11:31:02Z life_007: session 13: 201 units heard, practice CPU 2244s, 550 answers, 2287s
+2026-11-03T12:03:27Z life_008: session 12: 177 units heard, practice CPU 2091s, 555 answers, 4233s
+2026-11-03T12:10:58Z life_006: session 14: 235 units heard, practice CPU 2363s, 546 answers, 4683s
+2026-11-03T12:11:11Z life_007: session 14: 184 units heard, practice CPU 2361s, 560 answers, 4696s
+2026-11-03T12:12:12Z done life_002
+2026-11-03T12:12:12Z done life_000
+2026-11-03T12:12:12Z done life_001
+2026-11-03T12:12:12Z done life_004
+2026-11-03T12:12:12Z done life_003
+2026-11-03T12:12:12Z done life_005
+2026-11-03T12:12:12Z life_006: resumed at session 15
+2026-11-03T12:12:12Z life_008: resumed at session 13
+2026-11-03T12:12:13Z life_007: resumed at session 15
+2026-11-03T12:50:32Z life_008: session 13: 233 units heard, practice CPU 2258s, 550 answers, 2300s
+2026-11-03T12:54:12Z life_006: session 15: 216 units heard, practice CPU 2475s, 546 answers, 2519s
+2026-11-03T12:54:44Z life_007: session 15: 193 units heard, practice CPU 2504s, 550 answers, 2551s
+2026-11-03T13:33:19Z life_008: session 14: 205 units heard, practice CPU 2525s, 545 answers, 4866s
+2026-11-03T13:40:01Z life_006: session 16: 188 units heard, practice CPU 2704s, 586 answers, 5269s
+2026-11-03T13:40:02Z done life_006
+2026-11-03T13:42:12Z life_007: session 16: 221 units heard, practice CPU 2799s, 590 answers, 5399s
+2026-11-03T13:42:12Z done life_007
+2026-11-03T13:43:19Z done life_002
+2026-11-03T13:43:19Z done life_000
+2026-11-03T13:43:19Z done life_001
+2026-11-03T13:43:19Z done life_004
+2026-11-03T13:43:19Z done life_003
+2026-11-03T13:43:19Z done life_005
+2026-11-03T13:43:19Z done life_006
+2026-11-03T13:43:19Z done life_007
+2026-11-03T13:43:20Z life_008: resumed at session 15
+2026-11-03T13:51:16Z life_009: session 1: 199 units heard, practice CPU 459s, 548 answers, 475s
+2026-11-03T13:52:15Z life_010: session 1: 227 units heard, practice CPU 519s, 539 answers, 534s
+2026-11-03T14:01:53Z life_009: session 2: 193 units heard, practice CPU 622s, 548 answers, 1112s
+2026-11-03T14:02:56Z life_010: session 2: 213 units heard, practice CPU 628s, 539 answers, 1175s
+2026-11-03T14:13:45Z life_010: session 3: 157 units heard, practice CPU 635s, 539 answers, 1824s
+2026-11-03T14:14:26Z life_009: session 3: 245 units heard, practice CPU 738s, 553 answers, 1865s
+2026-11-03T14:28:17Z life_010: session 4: 245 units heard, practice CPU 856s, 549 answers, 2696s
+2026-11-03T14:28:57Z life_008: session 15: 222 units heard, practice CPU 2688s, 550 answers, 2737s
+2026-11-03T14:31:32Z life_009: session 4: 230 units heard, practice CPU 1008s, 548 answers, 2891s
+2026-11-03T14:42:08Z life_010: session 5: 189 units heard, practice CPU 814s, 549 answers, 3527s
+2026-11-03T14:50:48Z life_009: session 5: 213 units heard, practice CPU 1133s, 548 answers, 4046s
+2026-11-03T15:00:29Z life_010: session 6: 171 units heard, practice CPU 1077s, 539 answers, 4628s
+2026-11-03T15:12:28Z life_009: session 6: 227 units heard, practice CPU 1273s, 558 answers, 5347s
+2026-11-03T15:15:12Z life_008: session 16: 225 units heard, practice CPU 2723s, 585 answers, 5512s
+2026-11-03T15:15:13Z done life_008
+2026-11-03T15:21:36Z life_010: session 7: 198 units heard, practice CPU 1241s, 539 answers, 5895s
+2026-11-03T15:24:23Z life_011: session 1: 232 units heard, practice CPU 535s, 546 answers, 550s
+2026-11-03T15:36:14Z life_011: session 2: 223 units heard, practice CPU 698s, 551 answers, 1262s
+2026-11-03T15:38:17Z life_009: session 7: 214 units heard, practice CPU 1519s, 553 answers, 6896s
+2026-11-03T15:39:13Z done life_001
+2026-11-03T15:39:13Z done life_002
+2026-11-03T15:39:13Z done life_000
+2026-11-03T15:39:13Z done life_004
+2026-11-03T15:39:13Z done life_003
+2026-11-03T15:39:13Z done life_006
+2026-11-03T15:39:13Z done life_005
+2026-11-03T15:39:13Z done life_008
+2026-11-03T15:39:13Z done life_007
+2026-11-03T15:39:14Z life_009: resumed at session 8
+2026-11-03T15:39:14Z life_010: resumed at session 8
+2026-11-03T15:39:14Z life_011: resumed at session 3
+2026-11-03T15:51:39Z life_011: session 3: 187 units heard, practice CPU 725s, 546 answers, 745s
+2026-11-03T16:03:48Z life_010: session 8: 178 units heard, practice CPU 1445s, 539 answers, 1474s
+2026-11-03T16:06:26Z life_009: session 8: 219 units heard, practice CPU 1600s, 548 answers, 1632s
+2026-11-03T16:07:52Z life_011: session 4: 209 units heard, practice CPU 955s, 546 answers, 1718s
+2026-11-03T16:26:08Z life_011: session 5: 223 units heard, practice CPU 1073s, 551 answers, 2814s
+2026-11-03T16:28:56Z life_010: session 9: 202 units heard, practice CPU 1479s, 554 answers, 2983s
+2026-11-03T16:35:32Z life_009: session 9: 224 units heard, practice CPU 1713s, 548 answers, 3379s
+2026-11-03T16:44:49Z life_011: session 6: 196 units heard, practice CPU 1097s, 551 answers, 3935s
+2026-11-03T16:56:02Z life_010: session 10: 241 units heard, practice CPU 1594s, 539 answers, 4609s
+2026-11-03T17:05:44Z life_011: session 7: 193 units heard, practice CPU 1231s, 551 answers, 5190s
+2026-11-03T17:06:55Z life_009: session 10: 215 units heard, practice CPU 1847s, 553 answers, 5262s
+2026-11-03T17:07:59Z done life_000
+2026-11-03T17:07:59Z done life_002
+2026-11-03T17:07:59Z done life_001
+2026-11-03T17:07:59Z done life_004
+2026-11-03T17:07:59Z done life_003
+2026-11-03T17:07:59Z done life_005
+2026-11-03T17:07:59Z done life_006
+2026-11-03T17:07:59Z done life_007
+2026-11-03T17:07:59Z done life_008
+2026-11-03T17:07:59Z life_010: resumed at session 11
+2026-11-03T17:07:59Z life_011: resumed at session 8
+2026-11-03T17:08:00Z life_009: resumed at session 11
+2026-11-03T17:32:32Z life_011: session 8: 230 units heard, practice CPU 1442s, 546 answers, 1473s
+2026-11-03T17:37:20Z life_010: session 11: 206 units heard, practice CPU 1725s, 539 answers, 1761s
+2026-11-03T17:41:25Z life_009: session 11: 176 units heard, practice CPU 1967s, 553 answers, 2005s
+2026-11-03T18:00:22Z life_011: session 9: 234 units heard, practice CPU 1641s, 551 answers, 3142s
+2026-11-03T18:07:40Z life_010: session 12: 187 units heard, practice CPU 1787s, 544 answers, 3581s
+2026-11-03T18:14:46Z life_009: session 12: 192 units heard, practice CPU 1965s, 548 answers, 4006s
+2026-11-03T18:28:59Z life_011: session 10: 210 units heard, practice CPU 1685s, 551 answers, 4859s
+2026-11-03T18:40:39Z life_010: session 13: 230 units heard, practice CPU 1943s, 539 answers, 5559s
+2026-11-03T18:52:51Z life_009: session 13: 225 units heard, practice CPU 2247s, 548 answers, 6291s
+2026-11-03T18:59:48Z life_011: session 11: 204 units heard, practice CPU 1818s, 546 answers, 6708s
+2026-11-03T19:00:34Z done life_001
+2026-11-03T19:00:34Z done life_002
+2026-11-03T19:00:34Z done life_000
+2026-11-03T19:00:34Z done life_005
+2026-11-03T19:00:34Z done life_004
+2026-11-03T19:00:34Z done life_003
+2026-11-03T19:00:34Z done life_006
+2026-11-03T19:00:34Z done life_007
+2026-11-03T19:00:34Z done life_008
+2026-11-03T19:00:35Z life_010: resumed at session 14
+2026-11-03T19:00:35Z life_009: resumed at session 14
+2026-11-03T19:00:35Z life_011: resumed at session 12
+2026-11-03T19:32:33Z life_011: session 12: 225 units heard, practice CPU 1884s, 556 answers, 1918s
+2026-11-03T19:35:33Z life_010: session 14: 214 units heard, practice CPU 2061s, 539 answers, 2098s
+2026-11-03T19:39:27Z life_009: session 14: 211 units heard, practice CPU 2290s, 553 answers, 2332s
+2026-11-03T20:07:47Z life_011: session 13: 207 units heard, practice CPU 2076s, 546 answers, 4033s
+2026-11-03T20:13:09Z life_010: session 15: 220 units heard, practice CPU 2218s, 539 answers, 4354s
+2026-11-03T20:20:16Z life_009: session 15: 199 units heard, practice CPU 2407s, 553 answers, 4781s
+2026-11-03T20:21:07Z done life_001
+2026-11-03T20:21:07Z done life_000
+2026-11-03T20:21:07Z done life_002
+2026-11-03T20:21:07Z done life_003
+2026-11-03T20:21:07Z done life_004
+2026-11-03T20:21:08Z done life_005
+2026-11-03T20:21:08Z done life_006
+2026-11-03T20:21:08Z done life_007
+2026-11-03T20:21:08Z done life_008
+2026-11-03T20:21:08Z life_010: resumed at session 16
+2026-11-03T20:21:08Z life_011: resumed at session 14
+2026-11-03T20:21:08Z life_009: resumed at session 16
+2026-11-03T20:56:50Z life_011: session 14: 197 units heard, practice CPU 2106s, 546 answers, 2141s
+2026-11-03T21:00:36Z life_010: session 16: 215 units heard, practice CPU 2328s, 579 answers, 2368s
+2026-11-03T21:00:36Z done life_010
+2026-11-03T21:05:13Z life_009: session 16: 238 units heard, practice CPU 2600s, 588 answers, 2645s
+2026-11-03T21:05:14Z done life_009
+2026-11-03T21:06:08Z life_012: session 1: 191 units heard, practice CPU 323s, 550 answers, 331s
+2026-11-03T21:10:02Z life_013: session 1: 207 units heard, practice CPU 280s, 544 answers, 288s
+2026-11-03T21:13:46Z life_012: session 2: 203 units heard, practice CPU 447s, 555 answers, 789s
+2026-11-03T21:17:26Z life_013: session 2: 199 units heard, practice CPU 434s, 549 answers, 732s
+2026-11-03T21:24:08Z life_012: session 3: 229 units heard, practice CPU 609s, 550 answers, 1411s
+2026-11-03T21:27:06Z life_013: session 3: 207 units heard, practice CPU 568s, 549 answers, 1312s
+2026-11-03T21:36:15Z life_011: session 15: 226 units heard, practice CPU 2327s, 546 answers, 4507s
+2026-11-03T21:37:05Z life_012: session 4: 242 units heard, practice CPU 763s, 560 answers, 2189s
+2026-11-03T21:39:19Z life_013: session 4: 207 units heard, practice CPU 719s, 544 answers, 2045s
+2026-11-03T21:51:09Z life_012: session 5: 200 units heard, practice CPU 829s, 550 answers, 3032s
+2026-11-03T21:53:18Z life_013: session 5: 173 units heard, practice CPU 823s, 544 answers, 2884s
+2026-11-03T22:10:33Z life_012: session 6: 227 units heard, practice CPU 1141s, 550 answers, 4197s
+2026-11-03T22:10:39Z life_013: session 6: 200 units heard, practice CPU 1018s, 544 answers, 3925s
+2026-11-03T22:17:53Z life_011: session 16: 251 units heard, practice CPU 2456s, 586 answers, 7004s
+2026-11-03T22:17:53Z done life_011
+2026-11-03T22:18:22Z done life_001
+2026-11-03T22:18:22Z done life_002
+2026-11-03T22:18:22Z done life_000
+2026-11-03T22:18:22Z done life_003
+2026-11-03T22:18:22Z done life_004
+2026-11-03T22:18:22Z done life_005
+2026-11-03T22:18:22Z done life_006
+2026-11-03T22:18:22Z done life_009
+2026-11-03T22:18:22Z done life_007
+2026-11-03T22:18:22Z done life_008
+2026-11-03T22:18:22Z done life_011
+2026-11-03T22:18:22Z done life_010
+2026-11-03T22:18:22Z life_012: resumed at session 7
+2026-11-03T22:18:22Z life_013: resumed at session 7
+2026-11-03T22:25:53Z life_014: session 1: 211 units heard, practice CPU 438s, 552 answers, 449s
+2026-11-03T22:34:21Z life_014: session 2: 191 units heard, practice CPU 496s, 557 answers, 957s
+2026-11-03T22:38:14Z life_013: session 7: 218 units heard, practice CPU 1168s, 554 answers, 1192s
+2026-11-03T22:38:21Z life_012: session 7: 193 units heard, practice CPU 1175s, 550 answers, 1198s
+2026-11-03T22:44:48Z life_014: session 3: 182 units heard, practice CPU 615s, 557 answers, 1584s
+2026-11-03T22:57:40Z life_014: session 4: 190 units heard, practice CPU 759s, 552 answers, 2356s
+2026-11-03T22:59:28Z life_013: session 8: 209 units heard, practice CPU 1255s, 544 answers, 2466s
+2026-11-03T22:59:55Z life_012: session 8: 180 units heard, practice CPU 1275s, 555 answers, 2493s
+2026-11-03T23:12:33Z life_014: session 5: 214 units heard, practice CPU 878s, 557 answers, 3249s
+2026-11-03T23:22:22Z life_013: session 9: 197 units heard, practice CPU 1353s, 549 answers, 3840s
+2026-11-03T23:23:42Z life_012: session 9: 207 units heard, practice CPU 1406s, 550 answers, 3919s
+2026-11-03T23:28:39Z life_014: session 6: 187 units heard, practice CPU 952s, 552 answers, 4215s
+2026-11-03T23:45:47Z life_013: session 10: 210 units heard, practice CPU 1384s, 549 answers, 5244s
+2026-11-03T23:46:10Z life_012: session 10: 169 units heard, practice CPU 1329s, 550 answers, 5268s
+2026-11-03T23:46:34Z life_014: session 7: 196 units heard, practice CPU 1060s, 557 answers, 5290s
+2026-11-03T23:47:29Z done life_002
+2026-11-03T23:47:29Z done life_001
+2026-11-03T23:47:29Z done life_000
+2026-11-03T23:47:29Z done life_003
+2026-11-03T23:47:29Z done life_004
+2026-11-03T23:47:29Z done life_005
+2026-11-03T23:47:30Z done life_006
+2026-11-03T23:47:30Z done life_007
+2026-11-03T23:47:30Z done life_009
+2026-11-03T23:47:30Z done life_010
+2026-11-03T23:47:30Z done life_008
+2026-11-03T23:47:30Z done life_011
+2026-11-03T23:47:30Z life_012: resumed at session 11
+2026-11-03T23:47:30Z life_013: resumed at session 11
+2026-11-03T23:47:30Z life_014: resumed at session 8
+2026-11-04T00:07:10Z life_014: session 8: 193 units heard, practice CPU 1161s, 552 answers, 1180s
+2026-11-04T00:12:20Z life_012: session 11: 186 units heard, practice CPU 1467s, 550 answers, 1490s
+2026-11-04T00:13:34Z life_013: session 11: 219 units heard, practice CPU 1540s, 554 answers, 1564s
+2026-11-04T00:30:12Z life_014: session 9: 223 units heard, practice CPU 1361s, 552 answers, 2562s
+2026-11-04T00:39:10Z life_012: session 12: 193 units heard, practice CPU 1584s, 565 answers, 3100s
+2026-11-04T00:42:56Z life_013: session 12: 248 units heard, practice CPU 1736s, 544 answers, 3326s
+2026-11-04T00:55:47Z life_014: session 10: 218 units heard, practice CPU 1513s, 557 answers, 4097s
+2026-11-04T01:10:07Z life_012: session 13: 221 units heard, practice CPU 1831s, 550 answers, 4957s
+2026-11-04T01:12:29Z life_013: session 13: 187 units heard, practice CPU 1750s, 544 answers, 5099s
+2026-11-04T01:23:28Z life_014: session 11: 228 units heard, practice CPU 1638s, 557 answers, 5758s
+2026-11-04T01:41:46Z life_012: session 14: 180 units heard, practice CPU 1872s, 550 answers, 6856s
+2026-11-04T01:44:17Z life_013: session 14: 180 units heard, practice CPU 1881s, 544 answers, 7007s
+2026-11-04T01:45:14Z done life_000
+2026-11-04T01:45:14Z done life_001
+2026-11-04T01:45:14Z done life_002
+2026-11-04T01:45:14Z done life_003
+2026-11-04T01:45:14Z done life_004
+2026-11-04T01:45:14Z done life_005
+2026-11-04T01:45:14Z done life_006
+2026-11-04T01:45:14Z done life_007
+2026-11-04T01:45:14Z done life_009
+2026-11-04T01:45:14Z done life_008
+2026-11-04T01:45:14Z done life_010
+2026-11-04T01:45:14Z done life_011
+2026-11-04T01:45:14Z life_012: resumed at session 15
+2026-11-04T01:45:14Z life_014: resumed at session 12
+2026-11-04T01:45:14Z life_013: resumed at session 15
+2026-11-04T01:56:52Z done life_000
+2026-11-04T01:56:52Z done life_002
+2026-11-04T01:56:52Z done life_001
+2026-11-04T01:56:53Z done life_004
+2026-11-04T01:56:53Z done life_003
+2026-11-04T01:56:53Z done life_005
+2026-11-04T01:56:53Z done life_006
+2026-11-04T01:56:53Z done life_008
+2026-11-04T01:56:53Z done life_007
+2026-11-04T01:56:53Z done life_009
+2026-11-04T01:56:53Z done life_010
+2026-11-04T01:56:53Z done life_011
+2026-11-04T01:56:56Z life_014: resumed at session 12
+2026-11-04T01:56:56Z life_012: resumed at session 15
+2026-11-04T01:56:56Z life_013: resumed at session 15
+2026-11-04T02:15:01Z life_014: session 12: 228 units heard, practice CPU 999s, 557 answers, 1085s
+2026-11-04T02:16:27Z life_013: session 15: 203 units heard, practice CPU 1085s, 544 answers, 1171s
+2026-11-04T02:17:58Z life_012: session 15: 229 units heard, practice CPU 1173s, 555 answers, 1262s
+2026-11-04T02:33:30Z life_014: session 13: 199 units heard, practice CPU 1096s, 552 answers, 2194s
+2026-11-04T02:37:45Z life_013: session 16: 243 units heard, practice CPU 1264s, 584 answers, 2450s
+2026-11-04T02:37:46Z done life_013
+2026-11-04T02:38:56Z life_012: session 16: 198 units heard, practice CPU 1241s, 590 answers, 2520s
+2026-11-04T02:38:56Z done life_012
+2026-11-04T02:41:06Z life_015: session 1: 204 units heard, practice CPU 195s, 548 answers, 200s
+2026-11-04T02:42:45Z life_016: session 1: 225 units heard, practice CPU 223s, 549 answers, 229s
+2026-11-04T02:46:07Z life_015: session 2: 219 units heard, practice CPU 295s, 548 answers, 501s
+2026-11-04T02:47:17Z life_016: session 2: 206 units heard, practice CPU 267s, 549 answers, 500s
+2026-11-04T02:52:41Z life_014: session 14: 207 units heard, practice CPU 1135s, 557 answers, 3346s
+2026-11-04T02:52:47Z life_016: session 3: 201 units heard, practice CPU 325s, 549 answers, 831s
+2026-11-04T02:52:56Z life_015: session 3: 256 units heard, practice CPU 404s, 553 answers, 910s
+2026-11-04T03:00:00Z life_016: session 4: 223 units heard, practice CPU 427s, 559 answers, 1264s
+2026-11-04T03:00:49Z life_015: session 4: 214 units heard, practice CPU 467s, 553 answers, 1383s
+2026-11-04T03:09:02Z life_016: session 5: 237 units heard, practice CPU 535s, 554 answers, 1805s
+2026-11-04T03:10:42Z life_015: session 5: 223 units heard, practice CPU 586s, 548 answers, 1976s
+2026-11-04T03:13:13Z life_014: session 15: 217 units heard, practice CPU 1217s, 552 answers, 4578s
+2026-11-04T03:18:20Z life_016: session 6: 227 units heard, practice CPU 551s, 554 answers, 2363s
+2026-11-04T03:21:01Z life_015: session 6: 223 units heard, practice CPU 611s, 548 answers, 2595s
+2026-11-04T03:29:36Z life_016: session 7: 196 units heard, practice CPU 669s, 549 answers, 3040s
+2026-11-04T03:32:32Z life_015: session 7: 200 units heard, practice CPU 683s, 558 answers, 3286s
+2026-11-04T03:33:55Z life_014: session 16: 178 units heard, practice CPU 1229s, 592 answers, 5819s
+2026-11-04T03:33:55Z done life_014
+2026-11-04T03:37:04Z life_017: session 1: 221 units heard, practice CPU 185s, 547 answers, 188s
+2026-11-04T03:41:31Z life_017: session 2: 179 units heard, practice CPU 262s, 552 answers, 455s
+2026-11-04T03:41:43Z life_016: session 8: 174 units heard, practice CPU 718s, 549 answers, 3767s
+2026-11-04T03:45:43Z life_015: session 8: 201 units heard, practice CPU 781s, 548 answers, 4077s
+2026-11-04T03:46:22Z life_017: session 3: 176 units heard, practice CPU 287s, 547 answers, 746s
+2026-11-04T03:47:25Z done life_002
+2026-11-04T03:47:25Z done life_000
+2026-11-04T03:47:25Z done life_001
+2026-11-04T03:47:25Z done life_005
+2026-11-04T03:47:25Z done life_003
+2026-11-04T03:47:25Z done life_004
+2026-11-04T03:47:25Z done life_007
+2026-11-04T03:47:25Z done life_008
+2026-11-04T03:47:25Z done life_006
+2026-11-04T03:47:25Z done life_009
+2026-11-04T03:47:25Z done life_010
+2026-11-04T03:47:25Z done life_011
+2026-11-04T03:47:25Z done life_012
+2026-11-04T03:47:25Z done life_013
+2026-11-04T03:47:25Z done life_014
+2026-11-04T03:47:25Z life_017: resumed at session 4
+2026-11-04T03:47:25Z life_015: resumed at session 9
+2026-11-04T03:47:25Z life_016: resumed at session 9
+2026-11-04T03:54:24Z life_017: session 4: 243 units heard, practice CPU 411s, 547 answers, 419s
+2026-11-04T04:01:20Z life_016: session 9: 226 units heard, practice CPU 823s, 559 answers, 835s
+2026-11-04T04:01:28Z life_017: session 5: 201 units heard, practice CPU 417s, 552 answers, 843s
+2026-11-04T04:01:34Z life_015: session 9: 203 units heard, practice CPU 838s, 548 answers, 849s
+2026-11-04T04:10:12Z life_017: session 6: 205 units heard, practice CPU 516s, 547 answers, 1367s
+2026-11-04T04:16:22Z life_016: session 10: 238 units heard, practice CPU 891s, 549 answers, 1737s
+2026-11-04T04:16:58Z life_015: session 10: 220 units heard, practice CPU 912s, 548 answers, 1773s
+2026-11-04T04:19:19Z life_017: session 7: 176 units heard, practice CPU 540s, 547 answers, 1914s
+2026-11-04T04:30:03Z life_017: session 8: 210 units heard, practice CPU 634s, 557 answers, 2558s
+2026-11-04T04:33:30Z life_016: session 11: 238 units heard, practice CPU 1015s, 549 answers, 2765s
+2026-11-04T04:33:38Z life_015: session 11: 227 units heard, practice CPU 987s, 553 answers, 2773s
+2026-11-04T04:41:44Z life_017: session 9: 201 units heard, practice CPU 691s, 552 answers, 3259s
+2026-11-04T04:51:15Z life_016: session 12: 176 units heard, practice CPU 1049s, 549 answers, 3830s
+2026-11-04T04:51:49Z life_015: session 12: 208 units heard, practice CPU 1076s, 548 answers, 3864s
+2026-11-04T04:55:20Z life_017: session 10: 200 units heard, practice CPU 804s, 552 answers, 4075s
+2026-11-04T05:10:46Z life_017: session 11: 217 units heard, practice CPU 911s, 552 answers, 5001s
+2026-11-04T05:10:51Z life_016: session 13: 221 units heard, practice CPU 1158s, 554 answers, 5006s
+2026-11-04T05:12:02Z life_015: session 13: 270 units heard, practice CPU 1195s, 553 answers, 5077s
+2026-11-04T05:12:51Z done life_002
+2026-11-04T05:12:51Z done life_001
+2026-11-04T05:12:51Z done life_000
+2026-11-04T05:12:51Z done life_004
+2026-11-04T05:12:51Z done life_003
+2026-11-04T05:12:51Z done life_005
+2026-11-04T05:12:51Z done life_006
+2026-11-04T05:12:51Z done life_007
+2026-11-04T05:12:51Z done life_008
+2026-11-04T05:12:51Z done life_009
+2026-11-04T05:12:51Z done life_010
+2026-11-04T05:12:51Z done life_011
+2026-11-04T05:12:51Z done life_012
+2026-11-04T05:12:51Z done life_014
+2026-11-04T05:12:51Z done life_013
+2026-11-04T05:12:52Z life_017: resumed at session 12
+2026-11-04T05:12:52Z life_015: resumed at session 14
+2026-11-04T05:12:52Z life_016: resumed at session 14
+2026-11-04T05:29:42Z life_017: session 12: 240 units heard, practice CPU 995s, 547 answers, 1010s
+2026-11-04T05:33:35Z life_016: session 14: 200 units heard, practice CPU 1226s, 549 answers, 1243s
+2026-11-04T05:33:59Z life_015: session 14: 204 units heard, practice CPU 1249s, 558 answers, 1267s
+2026-11-04T05:47:32Z life_017: session 13: 181 units heard, practice CPU 1053s, 547 answers, 2080s
+2026-11-04T05:55:57Z life_016: session 15: 195 units heard, practice CPU 1321s, 554 answers, 2585s
+2026-11-04T05:56:43Z life_015: session 15: 195 units heard, practice CPU 1343s, 548 answers, 2631s
+2026-11-04T06:06:24Z life_017: session 14: 210 units heard, practice CPU 1116s, 552 answers, 3213s
+2026-11-04T06:18:44Z life_016: session 16: 168 units heard, practice CPU 1346s, 589 answers, 3952s
+2026-11-04T06:18:44Z done life_016
+2026-11-04T06:20:27Z life_015: session 16: 185 units heard, practice CPU 1402s, 588 answers, 4055s
+2026-11-04T06:20:27Z done life_015
+2026-11-04T06:22:07Z life_018: session 1: 214 units heard, practice CPU 197s, 543 answers, 202s
+2026-11-04T06:23:04Z life_019: session 1: 185 units heard, practice CPU 152s, 540 answers, 157s
+2026-11-04T06:26:33Z life_018: session 2: 204 units heard, practice CPU 261s, 548 answers, 469s
+2026-11-04T06:26:49Z life_017: session 15: 205 units heard, practice CPU 1205s, 547 answers, 4437s
+2026-11-04T06:26:59Z life_019: session 2: 201 units heard, practice CPU 229s, 545 answers, 392s
+2026-11-04T06:32:00Z life_018: session 3: 188 units heard, practice CPU 321s, 543 answers, 796s
+2026-11-04T06:33:19Z life_019: session 3: 221 units heard, practice CPU 374s, 545 answers, 772s
+2026-11-04T06:39:01Z life_018: session 4: 230 units heard, practice CPU 413s, 543 answers, 1217s
+2026-11-04T06:40:13Z life_019: session 4: 181 units heard, practice CPU 407s, 540 answers, 1186s
+2026-11-04T06:47:51Z life_018: session 5: 231 units heard, practice CPU 523s, 543 answers, 1747s
+2026-11-04T06:48:34Z life_019: session 5: 209 units heard, practice CPU 494s, 540 answers, 1687s
+2026-11-04T06:48:56Z life_017: session 16: 239 units heard, practice CPU 1310s, 587 answers, 5765s
+2026-11-04T06:48:57Z done life_017
+2026-11-04T06:52:20Z life_020: session 1: 214 units heard, practice CPU 198s, 548 answers, 203s
+2026-11-04T06:56:58Z life_020: session 2: 231 units heard, practice CPU 274s, 558 answers, 481s
+2026-11-04T06:57:05Z life_018: session 6: 189 units heard, practice CPU 545s, 548 answers, 2300s
+2026-11-04T06:57:45Z life_019: session 6: 190 units heard, practice CPU 543s, 540 answers, 2238s
+2026-11-04T06:58:39Z done life_001
+2026-11-04T06:58:39Z done life_002
+2026-11-04T06:58:39Z done life_000
+2026-11-04T06:58:39Z done life_003
+2026-11-04T06:58:39Z done life_004
+2026-11-04T06:58:39Z done life_005
+2026-11-04T06:58:39Z done life_006
+2026-11-04T06:58:39Z done life_007
+2026-11-04T06:58:39Z done life_008
+2026-11-04T06:58:39Z done life_009
+2026-11-04T06:58:39Z done life_010
+2026-11-04T06:58:39Z done life_011
+2026-11-04T06:58:39Z done life_014
+2026-11-04T06:58:39Z done life_013
+2026-11-04T06:58:39Z done life_012
+2026-11-04T06:58:39Z done life_015
+2026-11-04T06:58:39Z done life_016
+2026-11-04T06:58:39Z done life_017
+2026-11-04T06:58:39Z life_020: resumed at session 3
+2026-11-04T06:58:39Z life_018: resumed at session 7
+2026-11-04T06:58:39Z life_019: resumed at session 7
+2026-11-04T07:03:50Z life_020: session 3: 164 units heard, practice CPU 304s, 548 answers, 311s
+2026-11-04T07:09:36Z life_019: session 7: 201 units heard, practice CPU 645s, 545 answers, 656s
+2026-11-04T07:10:06Z life_020: session 4: 163 units heard, practice CPU 369s, 553 answers, 687s
+2026-11-04T07:10:20Z life_018: session 7: 236 units heard, practice CPU 689s, 548 answers, 701s
+2026-11-04T07:18:46Z life_020: session 5: 198 units heard, practice CPU 511s, 548 answers, 1207s
+2026-11-04T07:21:16Z life_019: session 8: 166 units heard, practice CPU 689s, 545 answers, 1357s
+2026-11-04T07:23:01Z life_018: session 8: 229 units heard, practice CPU 748s, 548 answers, 1462s
+2026-11-04T07:27:58Z life_020: session 6: 216 units heard, practice CPU 542s, 553 answers, 1759s
+2026-11-04T07:34:21Z life_019: session 9: 195 units heard, practice CPU 771s, 540 answers, 2142s
+2026-11-04T07:37:33Z life_018: session 9: 215 units heard, practice CPU 856s, 543 answers, 2333s
+2026-11-04T07:38:53Z life_020: session 7: 199 units heard, practice CPU 644s, 548 answers, 2414s
+2026-11-04T07:48:28Z life_019: session 10: 171 units heard, practice CPU 833s, 540 answers, 2989s
+2026-11-04T07:50:34Z life_020: session 8: 206 units heard, practice CPU 689s, 548 answers, 3115s
+2026-11-04T07:53:22Z life_018: session 10: 202 units heard, practice CPU 934s, 543 answers, 3283s
+2026-11-04T08:04:05Z life_020: session 9: 206 units heard, practice CPU 798s, 548 answers, 3926s
+2026-11-04T08:04:29Z life_019: session 11: 223 units heard, practice CPU 946s, 550 answers, 3950s
+2026-11-04T08:10:56Z life_018: session 11: 208 units heard, practice CPU 1038s, 548 answers, 4337s
+2026-11-04T08:19:01Z life_020: session 10: 217 units heard, practice CPU 881s, 553 answers, 4822s
+2026-11-04T08:21:08Z life_019: session 12: 201 units heard, practice CPU 984s, 540 answers, 4949s
+2026-11-04T08:29:30Z life_018: session 12: 199 units heard, practice CPU 1096s, 548 answers, 5451s
+2026-11-04T08:35:29Z life_020: session 11: 212 units heard, practice CPU 971s, 558 answers, 5810s
+2026-11-04T08:39:13Z life_019: session 13: 201 units heard, practice CPU 1067s, 540 answers, 6034s
+2026-11-04T08:40:11Z done life_001
+2026-11-04T08:40:11Z done life_000
+2026-11-04T08:40:11Z done life_002
+2026-11-04T08:40:11Z done life_003
+2026-11-04T08:40:11Z done life_005
+2026-11-04T08:40:11Z done life_004
+2026-11-04T08:40:11Z done life_006
+2026-11-04T08:40:11Z done life_007
+2026-11-04T08:40:11Z done life_009
+2026-11-04T08:40:11Z done life_008
+2026-11-04T08:40:11Z done life_010
+2026-11-04T08:40:11Z done life_012
+2026-11-04T08:40:11Z done life_011
+2026-11-04T08:40:11Z done life_013
+2026-11-04T08:40:11Z done life_014
+2026-11-04T08:40:11Z done life_015
+2026-11-04T08:40:11Z done life_016
+2026-11-04T08:40:11Z done life_017
+2026-11-04T08:40:12Z life_018: resumed at session 13
+2026-11-04T08:40:12Z life_020: resumed at session 12
+2026-11-04T08:40:12Z life_019: resumed at session 14
+2026-11-04T08:57:56Z life_020: session 12: 177 units heard, practice CPU 1046s, 548 answers, 1065s
+2026-11-04T09:00:26Z life_018: session 13: 219 units heard, practice CPU 1192s, 548 answers, 1214s
+2026-11-04T09:00:49Z life_019: session 14: 236 units heard, practice CPU 1215s, 545 answers, 1238s
+2026-11-04T09:15:32Z life_020: session 13: 169 units heard, practice CPU 1038s, 553 answers, 2120s
+2026-11-04T09:21:03Z life_018: session 14: 205 units heard, practice CPU 1216s, 543 answers, 2451s
+2026-11-04T09:21:29Z life_019: session 15: 208 units heard, practice CPU 1219s, 545 answers, 2477s
+2026-11-04T09:34:38Z life_020: session 14: 222 units heard, practice CPU 1126s, 548 answers, 3267s
+2026-11-04T09:43:08Z life_018: session 15: 213 units heard, practice CPU 1300s, 548 answers, 3776s
+2026-11-04T09:43:18Z life_019: session 16: 236 units heard, practice CPU 1285s, 580 answers, 3786s
+2026-11-04T09:43:18Z done life_019
+2026-11-04T09:46:26Z life_021: session 1: 208 units heard, practice CPU 183s, 548 answers, 187s
+2026-11-04T09:50:05Z life_021: session 2: 190 units heard, practice CPU 215s, 558 answers, 406s
+2026-11-04T09:54:54Z life_020: session 15: 220 units heard, practice CPU 1195s, 548 answers, 4482s
+2026-11-04T09:56:18Z life_021: session 3: 230 units heard, practice CPU 366s, 548 answers, 780s
+2026-11-04T10:03:38Z life_021: session 4: 184 units heard, practice CPU 432s, 553 answers, 1220s
+2026-11-04T10:06:17Z life_018: session 16: 198 units heard, practice CPU 1368s, 583 answers, 5165s
+2026-11-04T10:06:17Z done life_018
+2026-11-04T10:08:55Z life_022: session 1: 194 units heard, practice CPU 153s, 547 answers, 158s
+2026-11-04T10:11:35Z life_021: session 5: 190 units heard, practice CPU 468s, 548 answers, 1696s
+2026-11-04T10:13:14Z life_022: session 2: 241 units heard, practice CPU 254s, 547 answers, 417s
+2026-11-04T10:16:15Z life_020: session 16: 183 units heard, practice CPU 1262s, 588 answers, 5763s
+2026-11-04T10:16:15Z done life_020
+2026-11-04T10:19:25Z life_022: session 3: 222 units heard, practice CPU 364s, 547 answers, 788s
+2026-11-04T10:19:36Z life_023: session 1: 240 units heard, practice CPU 196s, 546 answers, 201s
+2026-11-04T10:22:01Z life_021: session 6: 206 units heard, practice CPU 616s, 553 answers, 2322s
+2026-11-04T10:22:45Z done life_002
+2026-11-04T10:22:45Z done life_000
+2026-11-04T10:22:45Z done life_001
+2026-11-04T10:22:46Z done life_003
+2026-11-04T10:22:46Z done life_004
+2026-11-04T10:22:46Z done life_005
+2026-11-04T10:22:46Z done life_006
+2026-11-04T10:22:46Z done life_007
+2026-11-04T10:22:46Z done life_009
+2026-11-04T10:22:46Z done life_010
+2026-11-04T10:22:46Z done life_008
+2026-11-04T10:22:46Z done life_013
+2026-11-04T10:22:46Z done life_011
+2026-11-04T10:22:46Z done life_012
+2026-11-04T10:22:46Z done life_014
+2026-11-04T10:22:46Z done life_015
+2026-11-04T10:22:46Z done life_016
+2026-11-04T10:22:46Z done life_019
+2026-11-04T10:22:46Z done life_018
+2026-11-04T10:22:46Z done life_017
+2026-11-04T10:22:46Z done life_020
+2026-11-04T10:22:46Z life_022: resumed at session 4
+2026-11-04T10:22:46Z life_021: resumed at session 7
+2026-11-04T10:22:46Z life_023: resumed at session 2
+2026-11-04T10:26:40Z life_023: session 2: 192 units heard, practice CPU 228s, 546 answers, 234s
+2026-11-04T10:30:28Z life_022: session 4: 199 units heard, practice CPU 454s, 547 answers, 462s
+2026-11-04T10:32:26Z life_023: session 3: 205 units heard, practice CPU 340s, 546 answers, 580s
+2026-11-04T10:34:26Z life_021: session 7: 202 units heard, practice CPU 687s, 548 answers, 700s
+2026-11-04T10:39:34Z life_022: session 5: 235 units heard, practice CPU 538s, 552 answers, 1008s
+2026-11-04T10:40:06Z life_023: session 4: 240 units heard, practice CPU 452s, 551 answers, 1040s
+2026-11-04T10:47:32Z life_021: session 8: 213 units heard, practice CPU 773s, 548 answers, 1486s
+2026-11-04T10:48:20Z life_023: session 5: 226 units heard, practice CPU 485s, 546 answers, 1534s
+2026-11-04T10:50:03Z life_022: session 6: 199 units heard, practice CPU 617s, 552 answers, 1637s
+2026-11-04T10:59:07Z life_023: session 6: 217 units heard, practice CPU 635s, 556 answers, 2180s
+2026-11-04T11:01:55Z life_022: session 7: 213 units heard, practice CPU 700s, 557 answers, 2349s
+2026-11-04T11:02:35Z life_021: session 9: 235 units heard, practice CPU 888s, 553 answers, 2389s
+2026-11-04T11:09:38Z life_023: session 7: 203 units heard, practice CPU 619s, 551 answers, 2811s
+2026-11-04T11:15:18Z life_022: session 8: 214 units heard, practice CPU 788s, 547 answers, 3152s
+2026-11-04T11:17:31Z life_021: session 10: 196 units heard, practice CPU 881s, 553 answers, 3285s
+2026-11-04T11:22:04Z life_023: session 8: 220 units heard, practice CPU 733s, 546 answers, 3558s
+2026-11-04T11:30:21Z life_022: session 9: 214 units heard, practice CPU 888s, 547 answers, 4055s
+2026-11-04T11:35:37Z life_021: session 11: 213 units heard, practice CPU 1069s, 553 answers, 4371s
+2026-11-04T11:36:02Z life_023: session 9: 212 units heard, practice CPU 825s, 551 answers, 4396s
+2026-11-04T11:36:52Z done life_001
+2026-11-04T11:36:52Z done life_000
+2026-11-04T11:36:52Z done life_002
+2026-11-04T11:36:53Z done life_004
+2026-11-04T11:36:53Z done life_003
+2026-11-04T11:36:53Z done life_005
+2026-11-04T11:36:53Z done life_006
+2026-11-04T11:36:53Z done life_007
+2026-11-04T11:36:53Z done life_008
+2026-11-04T11:36:53Z done life_009
+2026-11-04T11:36:53Z done life_010
+2026-11-04T11:36:53Z done life_011
+2026-11-04T11:36:53Z done life_012
+2026-11-04T11:36:53Z done life_013
+2026-11-04T11:36:53Z done life_014
+2026-11-04T11:36:53Z done life_015
+2026-11-04T11:36:53Z done life_017
+2026-11-04T11:36:53Z done life_018
+2026-11-04T11:36:53Z done life_016
+2026-11-04T11:36:53Z done life_019
+2026-11-04T11:36:53Z done life_020
+2026-11-04T11:36:53Z life_022: resumed at session 10
+2026-11-04T11:36:53Z life_021: resumed at session 12
+2026-11-04T11:36:53Z life_023: resumed at session 10
+2026-11-04T11:51:49Z life_023: session 10: 193 units heard, practice CPU 882s, 556 answers, 896s
+2026-11-04T11:52:02Z life_022: session 10: 185 units heard, practice CPU 895s, 547 answers, 909s
+2026-11-04T11:55:31Z life_021: session 12: 229 units heard, practice CPU 1100s, 548 answers, 1118s
+2026-11-04T12:08:34Z life_022: session 11: 161 units heard, practice CPU 973s, 552 answers, 1901s
+2026-11-04T12:09:14Z life_023: session 11: 216 units heard, practice CPU 1026s, 546 answers, 1941s
+2026-11-04T12:15:36Z life_021: session 13: 194 units heard, practice CPU 1184s, 548 answers, 2323s
+2026-11-04T12:27:47Z life_022: session 12: 222 units heard, practice CPU 1134s, 547 answers, 3054s
+2026-11-04T12:28:15Z life_023: session 12: 209 units heard, practice CPU 1120s, 551 answers, 3081s
+2026-11-04T12:37:11Z life_021: session 14: 188 units heard, practice CPU 1273s, 548 answers, 3617s
+2026-11-04T12:47:48Z life_022: session 13: 190 units heard, practice CPU 1182s, 552 answers, 4255s
+2026-11-04T12:49:10Z life_023: session 13: 228 units heard, practice CPU 1235s, 546 answers, 4337s
+2026-11-04T13:01:24Z life_021: session 15: 231 units heard, practice CPU 1426s, 553 answers, 5071s
+2026-11-04T13:09:36Z life_022: session 14: 210 units heard, practice CPU 1284s, 552 answers, 5563s
+2026-11-04T13:11:39Z life_023: session 14: 194 units heard, practice CPU 1326s, 546 answers, 5686s
+2026-11-04T13:13:37Z done life_002
+2026-11-04T13:13:37Z done life_000
+2026-11-04T13:13:37Z done life_001
+2026-11-04T13:13:37Z done life_003
+2026-11-04T13:13:37Z done life_004
+2026-11-04T13:13:37Z done life_005
+2026-11-04T13:13:37Z done life_006
+2026-11-04T13:13:37Z done life_007
+2026-11-04T13:13:37Z done life_008
+2026-11-04T13:13:37Z done life_009
+2026-11-04T13:13:37Z done life_010
+2026-11-04T13:13:37Z done life_011
+2026-11-04T13:13:37Z done life_013
+2026-11-04T13:13:37Z done life_012
+2026-11-04T13:13:37Z done life_014
+2026-11-04T13:13:37Z done life_015
+2026-11-04T13:13:37Z done life_016
+2026-11-04T13:13:37Z done life_017
+2026-11-04T13:13:37Z done life_018
+2026-11-04T13:13:37Z done life_019
+2026-11-04T13:13:37Z done life_020
+2026-11-04T13:13:37Z life_023: resumed at session 15
+2026-11-04T13:13:37Z life_022: resumed at session 15
+2026-11-04T13:13:37Z life_021: resumed at session 16
+2026-11-04T13:35:58Z life_022: session 15: 218 units heard, practice CPU 1319s, 552 answers, 1341s
+2026-11-04T13:36:16Z life_023: session 15: 219 units heard, practice CPU 1337s, 546 answers, 1359s
+2026-11-04T13:37:55Z life_021: session 16: 218 units heard, practice CPU 1434s, 588 answers, 1458s
+2026-11-04T13:37:55Z done life_021
+2026-11-04T13:41:30Z life_024: session 1: 216 units heard, practice CPU 209s, 546 answers, 214s
+2026-11-04T13:46:10Z life_024: session 2: 202 units heard, practice CPU 274s, 551 answers, 494s
+2026-11-04T13:51:53Z life_024: session 3: 190 units heard, practice CPU 336s, 546 answers, 837s
+2026-11-04T13:58:01Z life_022: session 16: 183 units heard, practice CPU 1300s, 587 answers, 2663s
+2026-11-04T13:58:01Z done life_022
+2026-11-04T13:58:50Z life_024: session 4: 209 units heard, practice CPU 408s, 551 answers, 1253s
+2026-11-04T13:59:22Z life_023: session 16: 197 units heard, practice CPU 1363s, 586 answers, 2745s
+2026-11-04T13:59:23Z done life_023
+2026-11-04T14:01:52Z life_025: session 1: 200 units heard, practice CPU 225s, 545 answers, 230s
+2026-11-04T14:03:48Z life_026: session 1: 237 units heard, practice CPU 259s, 547 answers, 265s
+2026-11-04T14:07:14Z life_025: session 2: 200 units heard, practice CPU 315s, 545 answers, 552s
+2026-11-04T14:08:09Z life_026: session 2: 193 units heard, practice CPU 255s, 557 answers, 526s
+2026-11-04T14:08:41Z life_024: session 5: 242 units heard, practice CPU 580s, 546 answers, 1844s
+2026-11-04T14:14:24Z life_026: session 3: 231 units heard, practice CPU 366s, 557 answers, 901s
+2026-11-04T14:14:25Z life_025: session 3: 236 units heard, practice CPU 421s, 550 answers, 983s
+2026-11-04T14:19:15Z life_024: session 6: 200 units heard, practice CPU 623s, 556 answers, 2479s
+2026-11-04T14:21:33Z life_026: session 4: 190 units heard, practice CPU 419s, 547 answers, 1330s
+2026-11-04T14:22:18Z life_025: session 4: 181 units heard, practice CPU 461s, 545 answers, 1456s
+2026-11-04T14:29:28Z life_026: session 5: 171 units heard, practice CPU 466s, 547 answers, 1805s
+2026-11-04T14:30:51Z life_024: session 7: 198 units heard, practice CPU 680s, 546 answers, 3175s
+2026-11-04T14:31:13Z life_025: session 5: 187 units heard, practice CPU 525s, 550 answers, 1991s
+2026-11-04T14:32:38Z done life_001
+2026-11-04T14:32:38Z done life_002
+2026-11-04T14:32:38Z done life_000
+2026-11-04T14:32:38Z done life_003
+2026-11-04T14:32:38Z done life_004
+2026-11-04T14:32:38Z done life_005
+2026-11-04T14:32:38Z done life_006
+2026-11-04T14:32:38Z done life_007
+2026-11-04T14:32:38Z done life_009
+2026-11-04T14:32:38Z done life_008
+2026-11-04T14:32:38Z done life_010
+2026-11-04T14:32:38Z done life_012
+2026-11-04T14:32:38Z done life_011
+2026-11-04T14:32:38Z done life_013
+2026-11-04T14:32:38Z done life_014
+2026-11-04T14:32:38Z done life_015
+2026-11-04T14:32:38Z done life_018
+2026-11-04T14:32:38Z done life_016
+2026-11-04T14:32:38Z done life_017
+2026-11-04T14:32:38Z done life_020
+2026-11-04T14:32:38Z done life_019
+2026-11-04T14:32:38Z done life_021
+2026-11-04T14:32:38Z done life_023
+2026-11-04T14:32:38Z done life_022
+2026-11-04T14:32:39Z life_025: resumed at session 6
+2026-11-04T14:32:39Z life_026: resumed at session 6
+2026-11-04T14:32:39Z life_024: resumed at session 8
+2026-11-04T14:42:40Z life_025: session 6: 204 units heard, practice CPU 588s, 550 answers, 601s
+2026-11-04T14:42:50Z life_026: session 6: 207 units heard, practice CPU 598s, 547 answers, 611s
+2026-11-04T14:45:47Z life_024: session 8: 216 units heard, practice CPU 773s, 546 answers, 788s
+2026-11-04T14:51:45Z done life_002
+2026-11-04T14:51:45Z done life_000
+2026-11-04T14:51:45Z done life_001
+2026-11-04T14:51:46Z done life_004
+2026-11-04T14:51:46Z done life_005
+2026-11-04T14:51:46Z done life_003
+2026-11-04T14:51:46Z done life_006
+2026-11-04T14:51:46Z done life_007
+2026-11-04T14:51:46Z done life_008
+2026-11-04T14:51:46Z done life_010
+2026-11-04T14:51:46Z done life_009
+2026-11-04T14:51:46Z done life_011
+2026-11-04T14:51:46Z done life_012
+2026-11-04T14:51:46Z done life_013
+2026-11-04T14:51:46Z done life_014
+2026-11-04T14:51:46Z done life_016
+2026-11-04T14:51:46Z done life_017
+2026-11-04T14:51:46Z done life_015
+2026-11-04T14:51:46Z done life_018
+2026-11-04T14:51:46Z done life_020
+2026-11-04T14:51:46Z done life_019
+2026-11-04T14:51:46Z done life_022
+2026-11-04T14:51:46Z done life_021
+2026-11-04T14:51:46Z done life_023
+2026-11-04T14:51:46Z life_025: resumed at session 7
+2026-11-04T14:51:46Z life_024: resumed at session 9
+2026-11-04T14:51:46Z life_026: resumed at session 7
+2026-11-04T15:03:20Z life_026: session 7: 202 units heard, practice CPU 679s, 547 answers, 694s
+2026-11-04T15:04:16Z life_025: session 7: 219 units heard, practice CPU 736s, 550 answers, 750s
+2026-11-04T15:06:06Z life_024: session 9: 211 units heard, practice CPU 843s, 546 answers, 860s
+2026-11-04T15:17:15Z life_026: session 8: 218 units heard, practice CPU 819s, 547 answers, 1529s
+2026-11-04T15:18:29Z life_025: session 8: 203 units heard, practice CPU 834s, 545 answers, 1602s
+2026-11-04T15:22:24Z life_024: session 10: 174 units heard, practice CPU 959s, 546 answers, 1838s
+2026-11-04T15:32:27Z life_026: session 9: 208 units heard, practice CPU 893s, 552 answers, 2440s
+2026-11-04T15:34:21Z life_025: session 9: 210 units heard, practice CPU 933s, 555 answers, 2555s
+2026-11-04T15:40:27Z life_024: session 11: 224 units heard, practice CPU 1063s, 551 answers, 2921s
+2026-11-04T15:48:41Z life_026: session 10: 210 units heard, practice CPU 956s, 552 answers, 3415s
+2026-11-04T15:51:46Z life_025: session 10: 226 units heard, practice CPU 1026s, 545 answers, 3600s
+2026-11-04T16:00:48Z life_024: session 12: 242 units heard, practice CPU 1199s, 546 answers, 4142s
+2026-11-04T16:06:06Z life_026: session 11: 217 units heard, practice CPU 1025s, 552 answers, 4460s
+2026-11-04T16:09:17Z life_025: session 11: 176 units heard, practice CPU 1030s, 550 answers, 4650s
+2026-11-04T16:22:18Z life_024: session 13: 215 units heard, practice CPU 1268s, 556 answers, 5432s
+2026-11-04T16:25:38Z life_026: session 12: 218 units heard, practice CPU 1150s, 547 answers, 5632s
+2026-11-04T16:28:33Z life_025: session 12: 195 units heard, practice CPU 1134s, 545 answers, 5807s
+2026-11-04T16:29:32Z done life_001
+2026-11-04T16:29:32Z done life_002
+2026-11-04T16:29:32Z done life_000
+2026-11-04T16:29:32Z done life_003
+2026-11-04T16:29:32Z done life_004
+2026-11-04T16:29:32Z done life_005
+2026-11-04T16:29:32Z done life_006
+2026-11-04T16:29:32Z done life_007
+2026-11-04T16:29:32Z done life_009
+2026-11-04T16:29:32Z done life_008
+2026-11-04T16:29:32Z done life_010
+2026-11-04T16:29:32Z done life_012
+2026-11-04T16:29:32Z done life_011
+2026-11-04T16:29:32Z done life_013
+2026-11-04T16:29:32Z done life_014
+2026-11-04T16:29:32Z done life_016
+2026-11-04T16:29:32Z done life_015
+2026-11-04T16:29:32Z done life_018
+2026-11-04T16:29:33Z done life_019
+2026-11-04T16:29:33Z done life_017
+2026-11-04T16:29:33Z done life_022
+2026-11-04T16:29:33Z done life_020
+2026-11-04T16:29:33Z done life_021
+2026-11-04T16:29:33Z done life_023
+2026-11-04T16:29:33Z life_025: resumed at session 13
+2026-11-04T16:29:33Z life_024: resumed at session 14
+2026-11-04T16:29:33Z life_026: resumed at session 13
+2026-11-04T16:47:59Z life_025: session 13: 203 units heard, practice CPU 1082s, 550 answers, 1106s
+2026-11-04T16:48:30Z life_026: session 13: 175 units heard, practice CPU 1113s, 547 answers, 1137s
+2026-11-04T16:50:40Z life_024: session 14: 242 units heard, practice CPU 1240s, 551 answers, 1267s
+2026-11-04T17:07:47Z life_025: session 14: 228 units heard, practice CPU 1168s, 545 answers, 2294s
+2026-11-04T17:08:07Z life_026: session 14: 186 units heard, practice CPU 1156s, 552 answers, 2315s
+2026-11-04T17:11:51Z life_024: session 15: 164 units heard, practice CPU 1248s, 546 answers, 2538s
+2026-11-04T17:28:39Z life_026: session 15: 201 units heard, practice CPU 1210s, 547 answers, 3546s
+2026-11-04T17:29:13Z life_025: session 15: 243 units heard, practice CPU 1264s, 545 answers, 3580s
+2026-11-04T17:34:30Z life_024: session 16: 223 units heard, practice CPU 1335s, 586 answers, 3897s
+2026-11-04T17:34:30Z done life_024
+2026-11-04T17:37:00Z life_027: session 1: 188 units heard, practice CPU 146s, 545 answers, 150s
+2026-11-04T17:42:14Z life_027: session 2: 231 units heard, practice CPU 307s, 550 answers, 463s
+2026-11-04T17:47:47Z life_027: session 3: 198 units heard, practice CPU 326s, 545 answers, 796s
+2026-11-04T17:51:27Z life_026: session 16: 156 units heard, practice CPU 1345s, 587 answers, 4915s
+2026-11-04T17:51:28Z done life_026
+2026-11-04T17:52:29Z life_025: session 16: 215 units heard, practice CPU 1374s, 585 answers, 4976s
+2026-11-04T17:52:30Z done life_025
+2026-11-04T17:54:04Z life_027: session 4: 171 units heard, practice CPU 369s, 545 answers, 1173s
+2026-11-04T17:54:11Z life_028: session 1: 194 units heard, practice CPU 158s, 544 answers, 163s
+2026-11-04T17:56:29Z life_029: session 1: 196 units heard, practice CPU 233s, 544 answers, 239s
+2026-11-04T17:59:02Z life_028: session 2: 228 units heard, practice CPU 285s, 549 answers, 454s
+2026-11-04T18:01:56Z life_029: session 2: 219 units heard, practice CPU 319s, 544 answers, 566s
+2026-11-04T18:02:08Z life_027: session 5: 178 units heard, practice CPU 475s, 550 answers, 1657s
+2026-11-04T18:06:24Z life_028: session 3: 230 units heard, practice CPU 433s, 544 answers, 896s
+2026-11-04T18:09:17Z life_029: session 3: 244 units heard, practice CPU 434s, 549 answers, 1007s
+2026-11-04T18:11:09Z life_027: session 6: 192 units heard, practice CPU 531s, 545 answers, 2198s
+2026-11-04T18:13:57Z life_028: session 4: 211 units heard, practice CPU 446s, 549 answers, 1349s
+2026-11-04T18:17:08Z life_029: session 4: 218 units heard, practice CPU 463s, 549 answers, 1478s
+2026-11-04T18:21:00Z life_027: session 7: 223 units heard, practice CPU 582s, 555 answers, 2789s
+2026-11-04T18:22:29Z life_028: session 5: 208 units heard, practice CPU 503s, 544 answers, 1861s
+2026-11-04T18:23:33Z done life_002
+2026-11-04T18:23:33Z done life_001
+2026-11-04T18:23:33Z done life_000
+2026-11-04T18:23:33Z done life_003
+2026-11-04T18:23:33Z done life_004
+2026-11-04T18:23:33Z done life_005
+2026-11-04T18:23:33Z done life_007
+2026-11-04T18:23:33Z done life_006
+2026-11-04T18:23:33Z done life_010
+2026-11-04T18:23:33Z done life_009
+2026-11-04T18:23:33Z done life_008
+2026-11-04T18:23:33Z done life_013
+2026-11-04T18:23:33Z done life_011
+2026-11-04T18:23:33Z done life_012
+2026-11-04T18:23:33Z done life_014
+2026-11-04T18:23:33Z done life_016
+2026-11-04T18:23:33Z done life_015
+2026-11-04T18:23:33Z done life_019
+2026-11-04T18:23:33Z done life_018
+2026-11-04T18:23:33Z done life_017
+2026-11-04T18:23:33Z done life_022
+2026-11-04T18:23:33Z done life_020
+2026-11-04T18:23:33Z done life_021
+2026-11-04T18:23:33Z done life_024
+2026-11-04T18:23:33Z done life_025
+2026-11-04T18:23:33Z done life_023
+2026-11-04T18:23:33Z done life_026
+2026-11-04T18:23:34Z life_028: resumed at session 6
+2026-11-04T18:23:34Z life_029: resumed at session 5
+2026-11-04T18:23:34Z life_027: resumed at session 8
+2026-11-04T18:32:37Z life_029: session 5: 224 units heard, practice CPU 532s, 544 answers, 544s
+2026-11-04T18:33:36Z life_028: session 6: 208 units heard, practice CPU 591s, 544 answers, 603s
+2026-11-04T18:34:30Z life_027: session 8: 214 units heard, practice CPU 644s, 545 answers, 656s
+2026-11-04T18:43:09Z life_029: session 6: 218 units heard, practice CPU 622s, 544 answers, 1175s
+2026-11-04T18:45:05Z life_028: session 7: 217 units heard, practice CPU 678s, 549 answers, 1291s
+2026-11-04T18:47:47Z life_027: session 9: 205 units heard, practice CPU 784s, 545 answers, 1454s
+2026-11-04T18:55:47Z life_029: session 7: 263 units heard, practice CPU 746s, 554 answers, 1934s
+2026-11-04T18:57:42Z life_028: session 8: 209 units heard, practice CPU 746s, 549 answers, 2048s
+2026-11-04T19:02:31Z life_027: session 10: 208 units heard, practice CPU 869s, 545 answers, 2337s
+2026-11-04T19:09:38Z life_029: session 8: 228 units heard, practice CPU 816s, 544 answers, 2764s
+2026-11-04T19:11:39Z life_028: session 9: 205 units heard, practice CPU 823s, 544 answers, 2886s
+2026-11-04T19:18:43Z life_027: session 11: 253 units heard, practice CPU 958s, 550 answers, 3309s
+2026-11-04T19:23:54Z life_029: session 9: 180 units heard, practice CPU 843s, 544 answers, 3621s
+2026-11-04T19:25:30Z life_028: session 10: 193 units heard, practice CPU 818s, 544 answers, 3716s
+2026-11-04T19:34:39Z life_027: session 12: 199 units heard, practice CPU 941s, 545 answers, 4265s
+2026-11-04T19:39:29Z life_029: session 10: 222 units heard, practice CPU 921s, 544 answers, 4555s
+2026-11-04T19:41:16Z life_028: session 11: 195 units heard, practice CPU 933s, 544 answers, 4663s
+2026-11-04T19:52:13Z life_027: session 13: 177 units heard, practice CPU 1038s, 550 answers, 5320s
+2026-11-04T19:56:35Z life_029: session 11: 238 units heard, practice CPU 1010s, 554 answers, 5582s
+2026-11-04T19:58:41Z life_028: session 12: 234 units heard, practice CPU 1029s, 554 answers, 5707s
+2026-11-04T20:10:56Z life_027: session 14: 191 units heard, practice CPU 1106s, 550 answers, 6442s
+2026-11-04T20:14:34Z life_029: session 12: 196 units heard, practice CPU 1064s, 544 answers, 6661s
+2026-11-04T20:17:23Z life_028: session 13: 207 units heard, practice CPU 1106s, 549 answers, 6830s
+2026-11-04T20:18:26Z done life_002
+2026-11-04T20:18:26Z done life_001
+2026-11-04T20:18:26Z done life_000
+2026-11-04T20:18:26Z done life_005
+2026-11-04T20:18:26Z done life_004
+2026-11-04T20:18:26Z done life_003
+2026-11-04T20:18:26Z done life_007
+2026-11-04T20:18:26Z done life_006
+2026-11-04T20:18:26Z done life_008
+2026-11-04T20:18:26Z done life_009
+2026-11-04T20:18:26Z done life_010
+2026-11-04T20:18:26Z done life_011
+2026-11-04T20:18:26Z done life_012
+2026-11-04T20:18:26Z done life_013
+2026-11-04T20:18:26Z done life_014
+2026-11-04T20:18:26Z done life_015
+2026-11-04T20:18:26Z done life_016
+2026-11-04T20:18:26Z done life_017
+2026-11-04T20:18:26Z done life_018
+2026-11-04T20:18:26Z done life_019
+2026-11-04T20:18:26Z done life_020
+2026-11-04T20:18:26Z done life_021
+2026-11-04T20:18:26Z done life_022
+2026-11-04T20:18:26Z done life_023
+2026-11-04T20:18:26Z done life_024
+2026-11-04T20:18:26Z done life_025
+2026-11-04T20:18:26Z done life_026
+2026-11-04T20:18:26Z life_027: resumed at session 15
+2026-11-04T20:18:26Z life_029: resumed at session 13
+2026-11-04T20:18:26Z life_028: resumed at session 14
+2026-11-04T20:36:49Z life_029: session 13: 167 units heard, practice CPU 1087s, 549 answers, 1102s
+2026-11-04T20:38:17Z life_028: session 14: 215 units heard, practice CPU 1175s, 549 answers, 1190s
+2026-11-04T20:38:33Z life_027: session 15: 214 units heard, practice CPU 1192s, 550 answers, 1207s
+2026-11-04T20:56:47Z life_029: session 14: 202 units heard, practice CPU 1182s, 544 answers, 2301s
+2026-11-04T20:59:47Z life_028: session 15: 207 units heard, practice CPU 1273s, 544 answers, 2480s
+2026-11-04T21:00:07Z life_027: session 16: 213 units heard, practice CPU 1275s, 585 answers, 2500s
+2026-11-04T21:00:07Z done life_027
+2026-11-04T21:17:45Z life_029: session 15: 176 units heard, practice CPU 1242s, 549 answers, 3559s
+2026-11-04T21:22:34Z life_028: session 16: 217 units heard, practice CPU 1350s, 584 answers, 3847s
+2026-11-04T21:22:34Z done life_028
+2026-11-04T21:40:27Z life_029: session 16: 210 units heard, practice CPU 1346s, 584 answers, 4921s
+2026-11-04T21:40:28Z done life_029
+# segments, reconstructed at closing (not printed by the runner): start = the runner's own 'started' in each committed manifest.json; stop = the TaskStop time (hand stop) or the background task's '[killed]' mark (2-hour limit, restarts), from the session transcript
+2026-11-02T16:48:34Z [segment 1 stopped: 2-hour background limit]
+2026-11-02T16:48:50Z [segment 2 started]
+2026-11-02T17:57:14Z [segment 2 stopped: container restart (the session's agent restarted; VM up since 10-31)]
+2026-11-02T17:57:46Z [segment 3 started]
+2026-11-02T19:57:43Z [segment 3 stopped: 2-hour background limit]
+2026-11-02T19:57:58Z [segment 4 started]
+2026-11-02T21:57:56Z [segment 4 stopped: 2-hour background limit]
+2026-11-02T21:58:15Z [segment 5 started]
+2026-11-02T23:58:13Z [segment 5 stopped: 2-hour background limit]
+2026-11-02T23:58:39Z [segment 6 started]
+2026-11-03T00:45:33Z [segment 6 stopped: VM reboot (kernel changed)]
+2026-11-03T00:48:50Z [segment 7 started]
+2026-11-03T02:28:29Z [segment 7 stopped: by hand after a session end (TaskStop)]
+2026-11-03T02:28:43Z [segment 8 started]
+2026-11-03T04:10:57Z [segment 8 stopped: by hand after a session end (TaskStop)]
+2026-11-03T04:11:10Z [segment 9 started]
+2026-11-03T05:52:51Z [segment 9 stopped: by hand after a session end (TaskStop)]
+2026-11-03T05:53:04Z [segment 10 started]
+2026-11-03T07:31:43Z [segment 10 stopped: by hand after a session end (TaskStop)]
+2026-11-03T07:31:54Z [segment 11 started]
+2026-11-03T09:12:19Z [segment 11 stopped: by hand after a session end (TaskStop)]
+2026-11-03T09:12:32Z [segment 12 started]
+2026-11-03T10:52:42Z [segment 12 stopped: by hand after a session end (TaskStop)]
+2026-11-03T10:52:54Z [segment 13 started]
+2026-11-03T12:12:00Z [segment 13 stopped: by hand after a session end (TaskStop)]
+2026-11-03T12:12:12Z [segment 14 started]
+2026-11-03T13:42:41Z [segment 14 stopped: by hand after a session end (TaskStop)]
+2026-11-03T13:43:19Z [segment 15 started]
+2026-11-03T15:39:01Z [segment 15 stopped: by hand after a session end (TaskStop)]
+2026-11-03T15:39:13Z [segment 16 started]
+2026-11-03T17:07:48Z [segment 16 stopped: by hand after a session end (TaskStop)]
+2026-11-03T17:07:59Z [segment 17 started]
+2026-11-03T19:00:24Z [segment 17 stopped: by hand after a session end (TaskStop)]
+2026-11-03T19:00:34Z [segment 18 started]
+2026-11-03T20:20:56Z [segment 18 stopped: by hand after a session end (TaskStop)]
+2026-11-03T20:21:07Z [segment 19 started]
+2026-11-03T22:18:11Z [segment 19 stopped: by hand after a session end (TaskStop)]
+2026-11-03T22:18:21Z [segment 20 started]
+2026-11-03T23:47:19Z [segment 20 stopped: by hand after a session end (TaskStop)]
+2026-11-03T23:47:29Z [segment 21 started]
+2026-11-04T01:45:02Z [segment 21 stopped: by hand after a session end (TaskStop)]
+2026-11-04T01:45:14Z [segment 22 started]
+2026-11-04T01:54:36Z [segment 22 stopped: VM reboot (new host; btime 01:54:40)]
+2026-11-04T01:56:52Z [segment 23 started]
+2026-11-04T03:47:09Z [segment 23 stopped: by hand after a session end (TaskStop)]
+2026-11-04T03:47:25Z [segment 24 started]
+2026-11-04T05:12:41Z [segment 24 stopped: by hand after a session end (TaskStop)]
+2026-11-04T05:12:51Z [segment 25 started]
+2026-11-04T06:58:29Z [segment 25 stopped: by hand after a session end (TaskStop)]
+2026-11-04T06:58:38Z [segment 26 started]
+2026-11-04T08:40:00Z [segment 26 stopped: by hand after a session end (TaskStop)]
+2026-11-04T08:40:11Z [segment 27 started]
+2026-11-04T10:22:35Z [segment 27 stopped: by hand after a session end (TaskStop)]
+2026-11-04T10:22:45Z [segment 28 started]
+2026-11-04T11:36:40Z [segment 28 stopped: by hand after a session end (TaskStop)]
+2026-11-04T11:36:52Z [segment 29 started]
+2026-11-04T13:13:26Z [segment 29 stopped: by hand after a session end (TaskStop)]
+2026-11-04T13:13:37Z [segment 30 started]
+2026-11-04T14:32:21Z [segment 30 stopped: by hand after a session end (TaskStop)]
+2026-11-04T14:32:38Z [segment 31 started]
+2026-11-04T14:51:04Z [segment 31 stopped: session worker restart (SIGTERM)]
+2026-11-04T14:51:45Z [segment 32 started]
+2026-11-04T16:29:21Z [segment 32 stopped: by hand after a session end (TaskStop)]
+2026-11-04T16:29:32Z [segment 33 started]
+2026-11-04T18:23:23Z [segment 33 stopped: by hand after a session end (TaskStop)]
+2026-11-04T18:23:33Z [segment 34 started]
+2026-11-04T20:18:12Z [segment 34 stopped: by hand after a session end (TaskStop)]
+2026-11-04T20:18:26Z [segment 35 started]

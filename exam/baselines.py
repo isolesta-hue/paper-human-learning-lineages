@@ -18,6 +18,9 @@ visible person ("Pc1").
      before a sentence -> the scene after it). An option's score = the log-probability of the change from the last shown
      scene; choice = the best option, pair = the worse one is impossible. "where": the most likely change of every
      person and thing, applied sentence by sentence from the scene shown.
+  S  least-changed option (GENERATOR.md 10, 2026-10-25): choice / pair items only -- score = minus the number of persons and
+     things whose cell differs between the last shown scene and the option's scene (or that are in one of the two only);
+     choice = the highest score, pair = the more changed option is impossible. Reads the item only, never the exposure.
 Runner (the "baseline runner" of EXAM_DESIGN.md 5): for every life of an edition and every session s, each baseline is
 built from the exposure up to s and answers the items due after s ("every" items after each session, "after_session_k"
 after k, "end" after 15), written as answer files the grader reads like a body's:
@@ -255,6 +258,8 @@ class Baselines:
             opts = item["options"]
             if b == "T":
                 sc = self.option_scores_t(item)
+            elif b == "S":
+                sc = least_changed(item)
             elif b in "CN":
                 ctx = self.context_words(item)
                 sc = [np.mean([self.score_cn(t, ctx, b) for t in scene_tokens(o["scene"])] or [0]) for o in opts]
@@ -332,7 +337,24 @@ class Baselines:
         return list(p) if p is not None else None
 
 
-BASELINES = ("M", "C", "N", "B", "L", "T")
+def least_changed(item):
+    """baseline S (GENERATOR.md 10): minus the number of persons / things that differ between the last shown scene and each
+    option's scene; None when the item shows no scene before its options."""
+    ctx = item["context"]
+    if ctx.get("moments"):
+        before = cells_of(ctx["moments"][-1]["scene"])
+    elif ctx.get("scene") is not None:
+        before = cells_of(ctx["scene"])
+    else:
+        return None
+    out = []
+    for o in item["options"]:
+        after = cells_of(o["scene"])
+        out.append(-float(sum(1 for i in set(before) | set(after) if before.get(i) != after.get(i))))
+    return out
+
+
+BASELINES = ("M", "C", "N", "B", "L", "T", "S")
 
 
 def correct(item, key, ans):

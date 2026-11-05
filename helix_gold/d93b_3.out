@@ -1,0 +1,33 @@
+=== D93 (b): all on, then one off / one alone -- screen, seeds 0-2, Δ = 0.05 ===
+SP speaking parts in FULL (seeds 0-2): ['wmrev', 'bind', 'track', 'contain']; SP main keys: ['chain', 'chain flipped', 'contain by', 'contain in', 'contain table right', 'describe', 'describe flipped', 'describe wm fired', 'describe wm right', 'multi', 'multi same', 'multi three', 'multi trust', 'multi two', 'multi wm fired', 'multi wm right', 'never-heard', 'sp scene4', 'sp scene4 ANE', 'sp scene4 ARAE', 'sp scene4 WI', 'sp scene4 YEOPE', 'sp word4', 'sp word4 ANE', 'sp word4 ARAE', 'sp word4 WI', 'sp word4 YEOPE', 'story', 'story wm fired', 'story wm right']
+--- BELL: FULL 0.546, EMPTY 0.095, PRE FULL - EMPTY +0.450 -> something to lose
+  BELL wmctx    spoke   69214 | R +0.297 [0.297, 0.293, 0.301] | A +0.000 | I +0.297 | FLAG
+  BELL wmrev    spoke  147561 | R +0.002 [0.004, -0.007, 0.011] | A -0.007 | I +0.010
+  BELL bind     spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL track    spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL props    spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL grav     spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL wmframe  spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL contain  spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL count    spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL succ     spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL scale    spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL views    spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL vturn    spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL goal     spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL self     spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL branch   spoke  124569 | R +0.449 [0.457, 0.431, 0.46] | A +0.156 | I +0.293 | FLAG
+  BELL timeline spoke       0 | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL epi      spoke       - | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  BELL gate     spoke       - | R +0.000 [0.0, -0.011, 0.011] | A +nan | I +nan
+  SILENT (the inference): 14 parts silent in BELL FULL, max |mean R| 0.000 -> holds
+  BELL flagged: ['wmctx', 'branch']
+--- SP: FULL 0.748, EMPTY 0.213, PRE FULL - EMPTY +0.535 -> something to lose
+  SP wmrev    spoke  224549 | R +0.115 [0.12, 0.108, 0.118] | A +0.117 | I -0.002 | keys 3:0 ['describe', 'describe flipped', 'describe wm fired', 'describe wm right'] | FLAG
+  SP bind     spoke  224549 | R +0.104 [0.101, 0.127, 0.085] | A +0.219 | I -0.114 | keys 3:0 ['story', 'story wm fired', 'story wm right'] | FLAG
+  SP track    spoke  224549 | R +0.177 [0.158, 0.201, 0.172] | A +0.277 | I -0.100 | keys 3:0 ['contain by', 'contain in', 'multi', 'multi three', 'multi trust', 'multi two', 'multi wm fired', 'multi wm right'] | FLAG
+  SP contain  spoke  220890 | R +0.060 [0.066, 0.055, 0.061] | A +0.000 | I +0.060 | keys 3:0 ['contain by', 'contain in', 'multi trust'] | FLAG
+  SP epi      spoke       - | R +0.000 [0.0, 0.0, 0.0] | A +0.000 | I +0.000
+  SP gate     spoke       - | R +0.123 [0.154, 0.111, 0.106] | A +nan | I +nan | keys 3:0 ['contain in', 'multi', 'multi same', 'multi three', 'multi trust', 'multi two', 'multi wm right'] | FLAG
+  SP flagged: ['wmrev', 'bind', 'track', 'contain', 'gate']
+exit 0

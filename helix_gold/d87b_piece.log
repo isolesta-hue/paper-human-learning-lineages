@@ -1,0 +1,23 @@
+=== D87 section 6: branches made from the record (+branch) on @d72next, 10 seeds ===
+flag check: no collision ("+branch" inside "+branchshuf" intended)
+B1/R1 NB: k 0: 0.114 (65) | k 1: 0.091 (103) | k 2: 0.084 (109) | k 3-4: 0.091 (117) | k 5-8: 0.320 (102) | k 9-16: 1.000 (76) | k 17+: 1.000 (40) | reaches 0.80 at k >= 9
+B1/R1 NEXT: k 0: 0.114 (65) | k 1: 0.091 (103) | k 2: 0.081 (109) | k 3-4: 0.091 (117) | k 5-8: 0.073 (102) | k 9-16: 0.075 (76) | k 17+: 0.067 (40) | does not reach 0.80
+B1/R2 NB END 0.541: (a) - chance +0.291 (10:0, p = 0.0020); (b) - own k = 0 +0.415 (10:0, p = 0.0020)
+B2 NB - NEXT pooled END +0.461 (10:0, p = 0.0020)
+    bell0: NB 0.446 NEXT 0.081 diff +0.365 (5:1, p = 0.2188); END k 10.0
+    bell1: NB 0.542 NEXT 0.071 diff +0.471 (7:3, p = 0.3438); END k 10.9
+    bell2: NB 0.548 NEXT 0.080 diff +0.468 (7:2, p = 0.1797); END k 13.3
+    bell3: NB 0.626 NEXT 0.086 diff +0.541 (7:2, p = 0.1797); END k 9.8
+B3 NB - NEXT over 56 END keys: decided down 0 [], up 0 []
+B4 CHAIN - NB over 1 <= k <= 8: +0.856 (10:0, p = 0.0020) -> 설계에 기댐
+REF NBS (seeds [0, 1, 2]): pooled END - NEXT [0.0, 0.0, 0.0]; branches made at END [0.0, 0.0, 0.0] -> as expected (no cause -> effect without the true pairing)
+REF BB (seeds [0, 1, 2]): values differing from BASE 0; branches made (max over sessions) 0
+MECH NB at END (per seed): s0 res 176 cand 325 made 2 bell 2 false 0; s1 res 176 cand 334 made 2 bell 2 false 0; s2 res 176 cand 343 made 2 bell 2 false 0; s3 res 176 cand 341 made 2 bell 2 false 0; s4 res 176 cand 341 made 2 bell 2 false 0; s5 res 176 cand 347 made 2 bell 2 false 0; s6 res 176 cand 336 made 2 bell 2 false 0; s7 res 176 cand 342 made 2 bell 2 false 0; s8 res 176 cand 340 made 2 bell 2 false 0; s9 res 176 cand 336 made 2 bell 2 false 0
+    bell0 first made (session, k): [(12, 8.0), None, (8, 7.0), None, None, None, None, (7, 7.0), None, (13, 9.0)]
+    bell1 first made (session, k): [None, None, (12, 8.0), (12, 8.0), None, (13, 9.0), (8, 7.0), None, (7, 7.0), None]
+    bell2 first made (session, k): [(8, 7.0), (7, 7.0), None, (7, 7.0), (7, 8.0), (7, 7.0), None, None, None, None]
+    bell3 first made (session, k): [None, (13, 8.0), None, None, (12, 8.0), None, (12, 8.0), (13, 9.0), (12, 8.0), (7, 7.0)]
+BODY END (world model silent): NB 0.079 vs NEXT 0.079
+COST CPU per life NB 13.5 min vs NEXT 10.4; peak NB 2.42 GB vs NEXT 2.47
+DECISION: NB 배움, reliance 설계에 기댐, harm none, references as expected -> propose: the branch maker joins the learning device; next D89
+exit 0

@@ -1,0 +1,12 @@
+=== D91 example check: where finding 173's brain (NEXT) puts its bell answers, seeds 0-2 ===
+S1 seed 0: right 0.080 abstain 0.674 stay 0.072 others 0.072/0.101 (non-abstained 0.326; largest wrong share of it 0.31) -> not gathered
+    per bell: bell0 right 0.06 abstain 0.75 picks [0.04, 0.04, 0.1] | bell1 right 0.10 abstain 0.62 picks [0.12, 0.06, 0.1] | bell2 right 0.09 abstain 0.68 picks [0.04, 0.09, 0.1] | bell3 right 0.07 abstain 0.64 picks [0.09, 0.1, 0.1]
+S2 seed 0: sessions 16 vs cached 16; keys differing 0 []
+S1 seed 1: right 0.120 abstain 0.659 stay 0.069 others 0.083/0.069 (non-abstained 0.341; largest wrong share of it 0.24) -> not gathered
+    per bell: bell0 right 0.16 abstain 0.67 picks [0.07, 0.06, 0.04] | bell1 right 0.13 abstain 0.57 picks [0.12, 0.1, 0.09] | bell2 right 0.06 abstain 0.75 picks [0.04, 0.06, 0.09] | bell3 right 0.13 abstain 0.65 picks [0.04, 0.12, 0.06]
+S2 seed 1: sessions 16 vs cached 16; keys differing 0 []
+S1 seed 2: right 0.087 abstain 0.688 stay 0.083 others 0.058/0.083 (non-abstained 0.312; largest wrong share of it 0.27) -> not gathered
+    per bell: bell0 right 0.12 abstain 0.71 picks [0.07, 0.06, 0.04] | bell1 right 0.07 abstain 0.71 picks [0.04, 0.07, 0.1] | bell2 right 0.12 abstain 0.64 picks [0.13, 0.06, 0.06] | bell3 right 0.04 abstain 0.70 picks [0.09, 0.04, 0.13]
+S2 seed 2: sessions 16 vs cached 16; keys differing 0 []
+DECISION: gathered in 0 of 3 seeds -> finding 173 moves to blocked (abstention), the rest spread
+exit 0

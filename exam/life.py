@@ -12,7 +12,7 @@ N_KINDS, N_BOX_KINDS, N_PEOPLE = 10, 2, 4
 NEW_COUNTS = (1, 1, 2, 2, 4, 4, 8, 8)            # criterion 2: new nouns heard this many times (half early, half late)
 N_RARE = 4                                       # criterion 2: rare kinds, seen seldom and named whenever told about
 P_BACKGROUND = 0.5                               # criterion 2: a story scene gets one unnamed new thing in the background
-VERBS = ("go", "push", "put", "take")
+VERBS = ("go", "push", "put", "take", "empty")     # gen-v2: "empty" drawn last, so the other words stay the same
 
 
 class Life:
@@ -51,6 +51,7 @@ class Life:
             self.held_triples.add((self.people[int(r.integers(N_PEOPLE))], str(r.choice(["push", "put", "take"])),
                                    int(r.choice(self.plain_kinds))))
         self.held_box = {(3, 1), (4, 2), (2, 2), (5, 3)}
+        self.r_empty = rng(seed, "empty", idx)    # gen-v2: its own stream, so the rest of the exposure stays the same
         self.inst = 0
         self.log = []                  # internal: one entry per story (kind, lang, moments [(event, World)])
         self.records = []              # model-facing exposure records
@@ -231,6 +232,8 @@ class Life:
         n_in = len(w.inside[box])
         if n_in:
             out.append(({"type": "count", "kind": k, "n": n_in, "rel": "in", "b": box}, w.copy()))
+            if self.r_empty.random() < 0.5 and w.empty_out(c, box):     # gen-v2: the box emptied, everything comes out
+                out.append(({"type": "empty", "c": c, "b": box}, w.copy()))
         return out
 
     def s_rare(self, r):

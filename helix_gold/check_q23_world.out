@@ -1,0 +1,4 @@
+condition names checked: 412; with '+world' (old read): 21
+names whose read changes: 1
+   both@ascii+fix-routeknobs+attend+worldeye
+only +worldeye names change: True

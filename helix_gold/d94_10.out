@@ -1,0 +1,21 @@
+D11 resume: session 16/16 on
+=== D94 (a): does a story-time stamp make "when" answerable? seeds 1-10 (seed 0 = the look) ===
+END pooled brain: 0.360  per life [0.348, 0.377, 0.275, 0.324, 0.329, 0.391, 0.372, 0.44, 0.348, 0.401]
+END pooled tstamp: 0.926  per life [0.918, 0.932, 0.918, 0.913, 0.928, 0.918, 0.937, 0.932, 0.923, 0.937]
+END pooled tshuf: 0.353  per life [0.275, 0.43, 0.338, 0.348, 0.411, 0.377, 0.343, 0.324, 0.329, 0.357]
+simple readings END (mean over lives): chance 0.361 | M 0.371 | C 0.368 | N 0.364 | L 0.491 | best per life [0.449, 0.551, 0.507, 0.488, 0.517, 0.502, 0.464, 0.459, 0.473, 0.502]
+M1 tstamp - best simple: +0.434 [+0.412, +0.457] (10:0, p = 0.0020) -> t가 이김
+M1s tshuf - best simple: -0.138 per life [-0.174, -0.121, -0.169, -0.14, -0.106, -0.126, -0.121, -0.135, -0.145, -0.145] -> holds
+M2 brain - best simple (report): -0.131 (0:10, p = 0.0020)
+DIAG END: t found 0.889 | t right 0.889 | table right 1.000 | when to tstamp speaks 0.889
+BY N two: brain 0.496 | tstamp 0.946 | tshuf 0.477
+BY N three: brain 0.338 | tstamp 0.928 | tshuf 0.343
+BY N four: brain 0.248 | tstamp 0.903 | tshuf 0.239
+SIGN brain (all lives, item-weighted): right 0.36 c1 0.36 c2 0.22 c3 0.06 (chance 1/n)
+SIGN tstamp (all lives, item-weighted): right 0.93 c1 0.04 c2 0.03 c3 0.01 (chance 1/n)
+SIGN tshuf (all lives, item-weighted): right 0.35 c1 0.48 c2 0.14 c3 0.03 (chance 1/n)
+CURVE brain: [0.26, 0.39, 0.37, 0.35, 0.33, 0.34, 0.35, 0.35, 0.37, 0.37, 0.35, 0.37, 0.37, 0.37, 0.36, 0.36]
+CURVE tstamp: [0.26, 0.87, 0.87, 0.96, 0.96, 0.98, 0.98, 0.98, 0.97, 0.98, 0.98, 0.98, 0.94, 0.91, 0.92, 0.93]
+COST CPU per life 60.2 min
+DECISION (a) the story-time stamp is the missing piece of "when" -- one time axis with D93 if it came forward, else ask
+exit 0

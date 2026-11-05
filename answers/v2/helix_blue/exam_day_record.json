@@ -1,0 +1,228 @@
+{
+ "version": "sia-conv-v21",
+ "fingerprint": "4b839fd14888",
+ "expected": "4b839fd14888",
+ "runner_sha": "4e859d3ec703",
+ "body_seed": "1000 x 1000 + life number",
+ "edition": "/home/user/shared_v2open_export/exam/v2",
+ "manifest_sha256": "d4ee4cb15bc8031aee201fb1141843a8e9e87566d1a66cacd716a3caafc92e89",
+ "lives": [
+  "life_000",
+  "life_001",
+  "life_002",
+  "life_003",
+  "life_004",
+  "life_005",
+  "life_006",
+  "life_007",
+  "life_008",
+  "life_009",
+  "life_010",
+  "life_011",
+  "life_012",
+  "life_013",
+  "life_014",
+  "life_015",
+  "life_016",
+  "life_017",
+  "life_018",
+  "life_019",
+  "life_020",
+  "life_021",
+  "life_022",
+  "life_023",
+  "life_024",
+  "life_025",
+  "life_026",
+  "life_027",
+  "life_028",
+  "life_029"
+ ],
+ "started": "2026-11-02 14:44:02 UTC",
+ "lives_run": {
+  "life_000": {
+   "kept": false,
+   "rc": 0,
+   "secs": 794.4,
+   "tail": "life_000 노출 322.0초 · 답 469.4초 · 답 줄 8832\n"
+  },
+  "life_001": {
+   "kept": false,
+   "rc": 0,
+   "secs": 828.7,
+   "tail": "life_001 노출 315.5초 · 답 510.3초 · 답 줄 8864\n"
+  },
+  "life_002": {
+   "kept": false,
+   "rc": 0,
+   "secs": 795.0,
+   "tail": "life_002 노출 297.7초 · 답 494.3초 · 답 줄 8784\n"
+  },
+  "life_003": {
+   "kept": false,
+   "rc": 0,
+   "secs": 810.8,
+   "tail": "life_003 노출 297.5초 · 답 510.1초 · 답 줄 8880\n"
+  },
+  "life_004": {
+   "kept": false,
+   "rc": 0,
+   "secs": 743.9,
+   "tail": "life_004 노출 265.7초 · 답 476.0초 · 답 줄 8848\n"
+  },
+  "life_005": {
+   "kept": false,
+   "rc": 0,
+   "secs": 755.0,
+   "tail": "life_005 노출 297.6초 · 답 455.7초 · 답 줄 8800\n"
+  },
+  "life_006": {
+   "kept": false,
+   "rc": 0,
+   "secs": 765.0,
+   "tail": "life_006 노출 285.8초 · 답 477.4초 · 답 줄 8816\n"
+  },
+  "life_007": {
+   "kept": false,
+   "rc": 0,
+   "secs": 772.7,
+   "tail": "life_007 노출 283.6초 · 답 487.2초 · 답 줄 8880\n"
+  },
+  "life_008": {
+   "kept": false,
+   "rc": 0,
+   "secs": 790.3,
+   "tail": "life_008 노출 304.4초 · 답 484.0초 · 답 줄 8800\n"
+  },
+  "life_009": {
+   "kept": false,
+   "rc": 0,
+   "secs": 801.6,
+   "tail": "life_009 노출 314.4초 · 답 485.8초 · 답 줄 8848\n"
+  },
+  "life_010": {
+   "kept": false,
+   "rc": 0,
+   "secs": 781.4,
+   "tail": "life_010 노출 289.0초 · 답 490.6초 · 답 줄 8704\n"
+  },
+  "life_011": {
+   "kept": false,
+   "rc": 0,
+   "secs": 789.2,
+   "tail": "life_011 노출 299.6초 · 답 488.0초 · 답 줄 8816\n"
+  },
+  "life_012": {
+   "kept": false,
+   "rc": 0,
+   "secs": 757.0,
+   "tail": "life_012 노출 282.9초 · 답 472.4초 · 답 줄 8880\n"
+  },
+  "life_013": {
+   "kept": false,
+   "rc": 0,
+   "secs": 754.3,
+   "tail": "life_013 노출 294.4초 · 답 458.0초 · 답 줄 8784\n"
+  },
+  "life_014": {
+   "kept": false,
+   "rc": 0,
+   "secs": 773.6,
+   "tail": "life_014 노출 288.2초 · 답 483.8초 · 답 줄 8912\n"
+  },
+  "life_015": {
+   "kept": false,
+   "rc": 0,
+   "secs": 799.3,
+   "tail": "life_015 노출 311.4초 · 답 485.9초 · 답 줄 8848\n"
+  },
+  "life_016": {
+   "kept": false,
+   "rc": 0,
+   "secs": 821.9,
+   "tail": "life_016 노출 312.3초 · 답 508.2초 · 답 줄 8864\n"
+  },
+  "life_017": {
+   "kept": false,
+   "rc": 0,
+   "secs": 796.4,
+   "tail": "life_017 노출 290.2초 · 답 504.6초 · 답 줄 8832\n"
+  },
+  "life_018": {
+   "kept": false,
+   "rc": 0,
+   "secs": 805.0,
+   "tail": "life_018 노출 315.8초 · 답 487.4초 · 답 줄 8768\n"
+  },
+  "life_019": {
+   "kept": false,
+   "rc": 0,
+   "secs": 777.6,
+   "tail": "life_019 노출 292.1초 · 답 483.7초 · 답 줄 8720\n"
+  },
+  "life_020": {
+   "kept": false,
+   "rc": 0,
+   "secs": 822.6,
+   "tail": "life_020 노출 293.2초 · 답 527.5초 · 답 줄 8848\n"
+  },
+  "life_021": {
+   "kept": false,
+   "rc": 0,
+   "secs": 860.1,
+   "tail": "life_021 노출 327.8초 · 답 530.1초 · 답 줄 8848\n"
+  },
+  "life_022": {
+   "kept": false,
+   "rc": 0,
+   "secs": 840.9,
+   "tail": "life_022 노출 317.1초 · 답 521.8초 · 답 줄 8832\n"
+  },
+  "life_023": {
+   "kept": false,
+   "rc": 0,
+   "secs": 842.6,
+   "tail": "life_023 노출 333.0초 · 답 507.8초 · 답 줄 8816\n"
+  },
+  "life_024": {
+   "kept": false,
+   "rc": 0,
+   "secs": 825.8,
+   "tail": "life_024 노출 319.0초 · 답 505.2초 · 답 줄 8816\n"
+  },
+  "life_025": {
+   "kept": false,
+   "rc": 0,
+   "secs": 830.1,
+   "tail": "life_025 노출 308.8초 · 답 519.7초 · 답 줄 8800\n"
+  },
+  "life_026": {
+   "kept": false,
+   "rc": 0,
+   "secs": 788.1,
+   "tail": "life_026 노출 290.3초 · 답 495.9초 · 답 줄 8832\n"
+  },
+  "life_027": {
+   "kept": false,
+   "rc": 0,
+   "secs": 785.7,
+   "tail": "life_027 노출 297.3초 · 답 486.3초 · 답 줄 8800\n"
+  },
+  "life_028": {
+   "kept": false,
+   "rc": 0,
+   "secs": 859.3,
+   "tail": "life_028 노출 343.2초 · 답 514.4초 · 답 줄 8784\n"
+  },
+  "life_029": {
+   "kept": false,
+   "rc": 0,
+   "secs": 804.5,
+   "tail": "life_029 노출 321.5초 · 답 480.8초 · 답 줄 8784\n"
+  }
+ },
+ "errors": [],
+ "grade_rc": 1,
+ "grade_missing": [],
+ "finished": "2026-11-02 16:30:52 UTC"
+}

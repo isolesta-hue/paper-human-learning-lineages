@@ -1,0 +1,12 @@
+=== Q33: the time-axis part kept out of the learner's own choices (+tlquiet), seeds 5, 8, 6 ===
+Q1 seed 5: 16 / 16 sessions; keys differing from W94 (of 88 at END): none; first session differing None
+Q1 seed 8: 16 / 16 sessions; keys differing from W94 (of 88 at END): none; first session differing None
+Q1 seed 6: 16 / 16 sessions; keys differing from W94 (of 88 at END): none; first session differing None
+Q1 -> 통로가 닫힘
+Q2 when to END [1.0, 1.0, 1.0] (WT [1.0, 1.0, 1.0]); says in [2.0, 2.0, 2.0] -> 부품은 답할 때 그대로
+Q3 use timeline hushed rows END [179262.0, 168106.0, 179402.0]
+Q3 fmt candidate seed 5: WQ 0.927 | W94 0.927 | WT 0.844
+Q3 fmt candidate seed 8: WQ 0.923 | W94 0.923 | WT 0.850
+Q3 fmt candidate seed 6: WQ 0.890 | W94 0.890 | WT 0.848
+DECISION (a) the edition is WT + +tlquiet; HARM path closed
+exit 0

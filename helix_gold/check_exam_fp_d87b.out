@@ -1,0 +1,6 @@
+session 0: rows 546, cpu 72s, unchanged True
+session 1: rows 1097, cpu 145s, unchanged True
+session 0: rows 546, cpu 68s, unchanged True
+session 1: rows 1097, cpu 143s, unchanged True
+fingerprints old e47ec429e243 new b4decd12b071
+rows 1097 1097 new code (b4decd12b071) == fingerprinted code (e47ec429e243): True

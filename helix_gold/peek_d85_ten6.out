@@ -1,0 +1,29 @@
+peek both@ascii@ten+rediscover+chain+wm+wmctx+wmrev+bind+wmlast+track+count+contain+props+grav+wmframe+succ+scale+views+vturn+goal+self+useful seed 0 after session 6 (cut exit 17, 395 s)
+(A) PAIR -- heard contain stories
+  beside (YEOPE): 10 sentences, form at/verb/name/particle, speaking now: ['count', 'reverse']
+      now                          acting ['count', 'reverse']: net   +0  right   0  wrong   0  of 10
+      + track                      acting ['count', 'reverse', 'track']: net  +10  right  10  wrong   0  of 10
+      + contain                    acting ['contain', 'count', 'reverse']: net   +0  right   0  wrong   0  of 10
+      + track + contain            acting ['contain', 'count', 'reverse', 'track']: net  +10  right  10  wrong   0  of 10
+      - track - contain            acting ['count', 'reverse']: net   +0  right   0  wrong   0  of 10
+  inside (ANE): 10 sentences, form at/verb/name/particle, speaking now: ['count', 'reverse']
+      now                          acting ['count', 'reverse']: net   +0  right   0  wrong   0  of 10
+      + track                      acting ['count', 'reverse', 'track']: net  -10  right   0  wrong  10  of 10
+      + contain                    acting ['contain', 'count', 'reverse']: net   +0  right   0  wrong   0  of 10
+      + track + contain            acting ['contain', 'count', 'reverse', 'track']: net  +10  right  10  wrong   0  of 10
+      - track - contain            acting ['count', 'reverse']: net   +0  right   0  wrong   0  of 10
+(B) FORM -- heard Korean stories
+  heard form (scene given): 38 sentences, form from/verb/name/particle, speaking now: ['count', 'reverse', 'track']
+      now                          acting ['count', 'reverse', 'track']: net   +0  right   0  wrong   0  of 38
+      + bind                       acting ['bind', 'count', 'reverse', 'track']: net   +0  right   0  wrong   0  of 38
+      - bind                       acting ['count', 'reverse', 'track']: net   +0  right   0  wrong   0  of 38
+      + bind + track               acting ['bind', 'count', 'reverse', 'track']: net   +0  right   0  wrong   0  of 38
+      - bind - track               acting ['count', 'reverse']: net   +0  right   0  wrong   0  of 38
+  partner question (scene taken away): 38 sentences, form verb/name/particle, speaking now: ['count', 'reverse', 'track']
+      now                          acting ['count', 'reverse', 'track']: net   +0  right   0  wrong   0  of 38
+      + bind                       acting ['bind', 'count', 'reverse', 'track']: net  +38  right  38  wrong   0  of 38
+      - bind                       acting ['count', 'reverse', 'track']: net   +0  right   0  wrong   0  of 38
+      + bind + track               acting ['bind', 'count', 'reverse', 'track']: net  +38  right  38  wrong   0  of 38
+      - bind - track               acting ['count', 'reverse']: net   +0  right   0  wrong   0  of 38
+exit 0
+exit 0

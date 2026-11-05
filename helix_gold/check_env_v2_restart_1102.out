@@ -1,0 +1,7 @@
+=== environment check before v2 === python 3.11.17, numpy 2.4.6, torch 2.14.0+cu130; shared HEAD 37c2e5395328, clean before: True
+E1 fingerprint e94db3823e0b (registered e94db3823e0b) -> True
+session 0: rows 546, cpu 66s, unchanged True
+session 1: rows 1092, cpu 123s, unchanged True
+E2 re-answered smoke S0: rows 1092/1092, cpu 123.3s; sha256 79c891739ff5dfcd vs committed 79c891739ff5dfcd -> True
+E3 shared HEAD 37c2e5395328 (before 37c2e5395328), clean after: True -> True
+PASS: True (E1 True, E2 True, E3 True)

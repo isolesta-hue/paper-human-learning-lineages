@@ -1,0 +1,9 @@
+WORLD stick seed 0: equal
+WORLD next seed 0: equal
+WORLD @when seed 0: equal
+OFF Q33 WQ (part, @when) seed 5: every common key equal
+OFF T2 GT2 (part, relation world) seed 1: every common key equal
+OFF @when W94 seed 1: every common key equal
+OFF bell GB seed 0: every common key equal
+OFF @sp FULL seed 0: every common key equal
+REGRESSION PASS

@@ -1,0 +1,26 @@
+=== T3 (gen = +timeline+tlpred+tlquiet+tlgen): no harm in the base brain's other homes, seeds 0-2 ===
+H1 TEN: 49 ability keys; flagged (3:0 down, mean <= -0.05): none -> 해 없음 (3시드 거르기)
+PATH TEN (other keys 3:0, |mean| >= 0.05): none
+SAME TEN: not equal; GAIN (3:0 up, mean >= 0.05): none
+SPEAK TEN seed 0: use timeline said rows 10253.0, says in 0.0/1.0; tl gen bind ['eodi:place/first/copy 94/230']
+SPEAK TEN seed 1: use timeline said rows 10427.0, says in 0.0/1.0; tl gen bind ['eodi:place/first/copy 125/230']
+SPEAK TEN seed 2: use timeline said rows 0.0, says in 0.0/1.0; tl gen bind ['eodi:place/first/copy 129/230']
+COST TEN: CPU per life B 51.2 min, T 60.7 min
+H1 SP: 30 ability keys; flagged (3:0 down, mean <= -0.05): none -> 해 없음 (3시드 거르기)
+PATH SP (other keys 3:0, |mean| >= 0.05): none
+SAME SP: not equal; GAIN (3:0 up, mean >= 0.05): none
+SPEAK SP seed 0: use timeline said rows 10131.0, says in 0.0/1.0; tl gen bind ['eodi:place/first/copy 94/230']
+SPEAK SP seed 1: use timeline said rows 10305.0, says in 0.0/1.0; tl gen bind ['eodi:place/first/copy 125/230']
+SPEAK SP seed 2: use timeline said rows 0.0, says in 0.0/1.0; tl gen bind ['eodi:place/first/copy 129/230']
+COST SP: CPU per life B 42.3 min, T 42.5 min
+H1 BELL: 16 ability keys; flagged (3:0 down, mean <= -0.05): none -> 해 없음 (3시드 거르기)
+PATH BELL (other keys 3:0, |mean| >= 0.05): none
+SAME BELL: 조용함 — 정확히 같음; GAIN (3:0 up, mean >= 0.05): none
+SPEAK BELL seed 0: use timeline said rows 0.0, says in 0.0/0.0; tl gen bind []
+SPEAK BELL seed 1: use timeline said rows 0.0, says in 0.0/0.0; tl gen bind []
+SPEAK BELL seed 2: use timeline said rows 0.0, says in 0.0/0.0; tl gen bind []
+COST BELL: CPU per life B 17.8 min, T 13.3 min
+SIGN BELL B: bell0 right 0.70 stay 0.03 others 0.01/0.03 abstain 0.22 | bell1 right 0.40 stay 0.08 others 0.05/0.07 abstain 0.40 | bell2 right 0.70 stay 0.05 others 0.01/0.02 abstain 0.21 | bell3 right 0.38 stay 0.06 others 0.04/0.07 abstain 0.44
+SIGN BELL T: bell0 right 0.70 stay 0.03 others 0.01/0.03 abstain 0.22 | bell1 right 0.40 stay 0.08 others 0.05/0.07 abstain 0.40 | bell2 right 0.70 stay 0.05 others 0.01/0.02 abstain 0.21 | bell3 right 0.38 stay 0.06 others 0.04/0.07 abstain 0.44
+DECISION (a) every world 해 없음 -- the adoption is asked
+exit 0

@@ -1,0 +1,20 @@
+=== conv-v1 format checks on /home/user/shared-curriculum/exam_dev/dev1000 (2 lives; development cases only, never training) ===
+life_000: 1824 exposure lines -> 8044 moments (1824 sentences + 6220 scene lines; line moments not [picture, at]: 0); 626 items; elements 4058 (25 at + boundary + 112 words + 3920 things; first met in the items: 1656)
+  (1) twice the same: True (digest 728051129b6270fa, fresh process 728051129b6270fa)
+  (2) records rebuilt from the moments == the originals: True
+life_001: 1825 exposure lines -> 7868 moments (1825 sentences + 6043 scene lines; line moments not [picture, at]: 0); 619 items; elements 3971 (25 at + boundary + 112 words + 3833 things; first met in the items: 1644)
+  (1) twice the same: True (digest 805ccc16bd58a83c, fresh process 805ccc16bd58a83c)
+  (2) records rebuilt from the moments == the originals: True
+  (3) oracle body (grader's rule, judged answers; missing 0):
+      blank   1.000 (472/472); chance 0.094 [99%: 0.059, 0.129]
+      slot    1.000 (453/453); chance 0.285 [99%: 0.230, 0.340]
+      choice  1.000 (160/160); chance 0.312 [99%: 0.218, 0.407]
+      pair    1.000 (160/160); chance 0.500 [99%: 0.398, 0.602]
+  (5) answering left the body and the converted world unchanged (oracle): True
+  (4) random body (grader's rule, judged answers; missing 0):
+      blank   0.091 (43/472); chance 0.094 [99%: 0.059, 0.129]
+      slot    0.313 (142/453); chance 0.285 [99%: 0.230, 0.340]
+      choice  0.294 (47/160); chance 0.312 [99%: 0.218, 0.407]
+      pair    0.581 (93/160); chance 0.500 [99%: 0.398, 0.602]
+  (5) answering left the body and the converted world unchanged (random): True
+ALL CHECKS PASS: True

@@ -55,7 +55,57 @@ class _FrameMap:
 # here: it orders the world model against the body, it does not change what the world model predicts.
 GATED = (("wmctx", "context"), ("wmrev", "reverse"), ("bind", "bind"), ("track", "track"), ("props", "props"),
          ("grav", "grav"), ("wmframe", "frame"), ("contain", "contain"), ("count", "count"), ("succ", "succ"),
-         ("scale", "scale"), ("views", "views"), ("vturn", "vturn"), ("goal", "goal"), ("self", "self_part"))
+         ("scale", "scale"), ("views", "views"), ("vturn", "vturn"), ("goal", "goal"), ("self", "self_part"),
+         ("branch", "branch"), ("timeline", "timeline"))
+# Q26 (2026-10-26, the user: "1.너가 말한 추천을 전부 그렇게 진행해줘." -- finding 179's branch maker joins the learning
+# device's base brain, the gate brain): "branch" is graded and quieted like every part. A brain without "+branch" never
+# has it on, so nothing changes there (check_q26_reg.py).
+
+
+def _binom_tail(m, n, p0):
+    """P(X >= m) for X ~ Binomial(n, p0) -- D87 section 6's branch rule."""
+    p0 = min(max(float(p0), 1e-9), 1 - 1e-9)
+    return sum(math.comb(n, i) * p0 ** i * (1 - p0) ** (n - i) for i in range(m, n + 1))
+
+
+def xsit_places(log, kind_of, k_name, k_at, k_particle, pic_kinds):
+    """D113 "+xsit" (cross-situational; 2026-11-04, D113_DESIGN.md 2): name -> place for names heard WITHOUT a place.
+    (1) the moments with a name, no at and no particle (the "no pointing" naming form): a name's thing is the picture present
+        in the most of its moments -- in more than half of them, a single best (a tie: no thing);
+    (2) the moments of exactly [one picture, one at] (a thing seen at its place): the picture's place = its most frequent at;
+    -> {name: place} for the names whose thing has a seen place. The caller keeps the names it already placed from naming
+    moments in learn_particles' form (this never overrides them). Counting only: the device is the learning-device kind of
+    the connection record (cross-situational statistics -- Smith & Yu 2008); which name is which thing is learned content."""
+    seen, co, pic_at = {}, {}, {}
+    pk = set(int(k) for k in pic_kinds)
+    for sent in log:
+        ks = [int(k) for k in kind_of[list(sent)]]
+        if k_particle is not None and k_particle in ks:
+            continue
+        ats = [int(x) for x, k in zip(sent, ks) if k == k_at]
+        names = [int(x) for x, k in zip(sent, ks) if k == k_name]
+        pics = [int(x) for x, k in zip(sent, ks) if k in pk]
+        if names and not ats:
+            for n in set(names):
+                seen[n] = seen.get(n, 0) + 1
+                d = co.setdefault(n, {})
+                for q in set(pics):
+                    d[q] = d.get(q, 0) + 1
+        elif not names and len(sent) == 2 and len(ats) == 1 and len(pics) == 1:
+            d = pic_at.setdefault(pics[0], {})
+            d[ats[0]] = d.get(ats[0], 0) + 1
+    out = {}
+    for n, d in co.items():
+        if not d:
+            continue
+        best = max(d.values())
+        top = [q for q, c in d.items() if c == best]
+        if len(top) != 1 or best * 2 <= seen[n]:
+            continue
+        places = pic_at.get(top[0])
+        if places:
+            out[n] = max(places, key=places.get)
+    return out
 
 
 class WorldBooks:
@@ -124,6 +174,73 @@ class WorldBooks:
         self.track, self.track_one = False, False
         self.go_tok, self.eodi_tok = getattr(w, "go", None), getattr(w, "eodi", None)
         self.track_key, self.track_trust = None, (0, 0)
+        # D87 section 6 (2026-10-26, "+branch"; user decision Q25 "너가 추천하는대로 진행해줘"; ledger D87; premise peek
+        # peek_d87b.out): NEW rule branches made from the ordered record (the board's game record), where every branch so far
+        # was one of two a human made (once / until, carried / not, light / heavy). A RESIDUAL is a heard moment with one
+        # "from", one "to" and no motion word -- a move no book explains. Its candidate CAUSES: every non-position token of the
+        # moment right before it (lag 1, when that moment holds exactly one "at" on the move's from cell: the same thing) and
+        # of the moment itself (lag 0). Each residual gives its move (to - from - shift, the books' measure) times the room's
+        # sign (the context book, when on). The moves are clustered as the books cluster them (half a gap); a candidate
+        # becomes a BRANCH -- "this token moves the thing by d, at this lag" -- when its most common cluster is far above that
+        # cluster's share among all residuals: binomial tail p < 0.01 / (number of candidates), Bonferroni (CLAUDE.md 실-4).
+        # Nothing names a token or a move: any token, any move, either lag. A branch answers a question with no motion word
+        # and no "to": [cause + at(p)] (lag 1, from p's cell) or [cause + from(p)] (lag 0), landing on the "to" cell.
+        # "+branchshuf" (reference): the residuals' moves are permuted among them (a fixed permutation) -- a token keeps its
+        # count and loses its effect.
+        self.branch, self.branch_shuf = False, False
+        self.branch_key, self.branch_books, self.branch_stats = None, {}, {}
+        # D89 (2026-10-26): every candidate's (p, m, n) at the last learn_branches -- a record only, read by the play chooser
+        # (play.py: the most promising undecided cause is the one Dami tries); nothing in the answer reads it
+        self.branch_cand = {}
+        # edition 2 (2026-10-26, after edition 1's seed-0 smoke -- smoke_d87b_ed1.out): a made branch carries its own answer
+        # kind (the "to" cell one moment on), which the learner's kind gate (finding 90's table, learned within one moment)
+        # cannot know -- edition 1's branches were right on every item the gate let through and blocked on the 62-81% it
+        # masked. The rows a branch answered are marked here (branch_rows) and pass the kind gate where the decided world
+        # model speaks last ("+wmlast", run_schema3 complete); None when no branch answered.
+        self.branch_rows = None
+        # D93 / finding 182 (2026-10-27; the user's conditional decision 10-27 "결과에 따라선 앞당기는게 맞는 것일꺼야" -- the time
+        # axis comes before stage 1; D93_DESIGN.md 14): "+timeline", the TIME AXIS. The relation probe of finding 182 made a part
+        # (graded and quieted by the gate like every part). From the ordered record: the MOVE MOMENTS (one "from", one "to", no
+        # motion word, with words), in runs (consecutive move moments -- a room's heard ticks); the THINGS (a word whose every
+        # next move in the run starts where its last one ended -- continuity, the majority of its re-appearances) and the CLOCK
+        # words (the moments' other words); the clock's readings (each clock word's most frequent next distinct clock word in
+        # hearing order, walked); the time of a moment = its reading (unwrapped in the run), else its place in the run. Rules
+        # (x -> y, lag, kind): y moves exactly lag after x, the same way / the opposite way / at all, against y's base rate
+        # (per time unit; a way: over the record's distinct move directions), promoted when the binomial tail < 0.01 / the
+        # number of candidates (the branch maker's rule); the kind with the smallest tail (the probe tried "same" first). A
+        # STORY question (moments joined by GO, the last one asking a thing's arrival from a cell) is answered by the fired
+        # directional rule of smallest tail: the cell its way (same / opposite) from the asked cell -- off the space, the other
+        # way (a move never leaves the space in the record). The gate grades it on the record's own story questions
+        # (timeline_items). Nothing in a world without such moments changes.
+        self.timeline, self.tl_key, self.tl = False, None, None
+        # T2 (2026-10-28; the user after finding 184: "추천대로 진행해줘. 다만 큰 변화인 만큼 고르지 않은쪽도 짧게 테스트 해서
+        # 기록해줘."; D93_DESIGN.md 14-3): two modifiers of "+timeline". "+tlpred": a rule's kind is the directional kind whose
+        # predicted landing (the cause's move from the effect's start, the other way where it would leave the space -- the
+        # wall rule tl_answer applies) is the effect's actual arrival most often, when its binomial tail passes the threshold;
+        # else "timing" (not chosen = v1: the kind of smallest tail -- finding 184's illusion: the hidden driver's pair, each
+        # turned at its own wall, is heard "same" ~5/9 and "opposite" ~4/9). "+tlwhen": the part answers "when" on the story's
+        # own temporary axis (D47; finding 183's probe made a part): the asked event's t = the clause after which the tracker's
+        # state puts the asked thing on the asked cell ("to" form) or the one clause the question repeats ("echo" form); its
+        # label = the majority last word of the record's heard "when" sentences at that t. One part, one axis: the room's clock
+        # and the story's clauses are the same part's time, quieted together by the gate (not chosen: no story time in the
+        # part). Both off: nothing changes (old save states lack the attributes -- read with getattr).
+        self.eonje_tok = getattr(w, "when_q", None)
+        self.tl_pred, self.tl_when, self.tlw_key, self.tlw = False, False, None, None
+        # Q33 (2026-10-28; the user after finding 185: "둘다 너의 추천대로 진행해줘."): "+tlquiet" -- the time-axis part keeps
+        # out of the learner's own choices (설-10 (1)): while tl_hush is on (run_long: through each session, off when the
+        # session is measured) a call through term() -- the method layer's judging, the setter, the forgetting check, format
+        # practice -- has the part quiet; the gate's grading reads its views directly and still sees the part. Finding 185:
+        # the part's right "when" answers entered the method layer's judging (finding 179's known gap) and moved the body.
+        # Off: nothing changes (old save states lack the attributes -- read with getattr).
+        self.tl_quiet, self.tl_hush = False, False
+        # D95 (2026-10-28; the user: "그렇구나. 좋아 그럼 너가 분석하고 제안한 방식대로 진행해 보자."; D95_DESIGN.md): "+tlgen" --
+        # the time-axis part's third edition: ONE general reader for a GO story's question in place of T2's two hand-made
+        # "when" readings -- the story's graph (each mover's cell after each clause, the clause's clock word), the question
+        # as one clause with one variable empty (the known words explained, the tightest fit, first or last), and WHICH
+        # variable a question word asks, first or last, said as it is or through a value -> word table, all learned from the
+        # record's heard questions (tlg_bind). Innate structure: the graph, the empty variable, the binding device; learned
+        # content: the bindings and tables (설-4, 10-28 Q34). Off: nothing changes (old save states: read with getattr).
+        self.tl_gen, self.tlg_key, self.tlg = False, None, None
         # stage-1 path step 3a (2026-10-08, "+wmrev"): the books read BACKWARDS -- a question with one "from" and one "to"
         # position and no motion word: the seen move (to - from - role shift) is looked up among the motion words' books
         # (the room's own entry if any, else the most counted -- as forwards); the one word whose move lands within half a
@@ -235,6 +352,7 @@ class WorldBooks:
         # use_mode "quiet" (every part quiet) and "shuf" (each part reads another part's record) are the reference gates.
         self.useful, self.use_mode, self.use_rec, self.use_all, self.use_views, self.use_count = False, None, {}, {}, {}, {}
         self.use_perms, self.use_dec, self.use_dec_all, self.use_heard = {}, {}, {}, []
+        self.use_pair, self.use_pairs = False, {}   # D85 "+usepair": a part graded together with a half part
 
     def __deepcopy__(self, memo):
         """a branch (Learner3.clone deep-copies the model) shares the fixed memory and tags; the clone rebinds .learner to
@@ -250,11 +368,13 @@ class WorldBooks:
         c.scale_cache = {}
         c.view_key, c.view_tables = None, None
         c.tale_books = {}
+        c.branch_key, c.branch_books, c.branch_stats, c.branch_rows, c.branch_cand = None, {}, {}, None, {}
         c.part_trust = dict(self.part_trust)            # D69: a branch grades into its own copy of the record
         c.use_rec = {k: list(v) for k, v in self.use_rec.items()}     # D83 (1): the same for the usefulness record
         c.use_all = {k: list(v) for k, v in self.use_all.items()}
         c.use_count, c.use_views, c.use_perms = dict(self.use_count), {}, {}
         c.use_dec, c.use_dec_all, c.use_heard = dict(self.use_dec), dict(self.use_dec_all), list(self.use_heard)
+        c.use_pairs = {k: list(v) for k, v in getattr(self, "use_pairs", {}).items()}
         return c
 
     def refresh(self):
@@ -371,6 +491,10 @@ class WorldBooks:
                         d = at_counts.setdefault(x, {})
                         d[ats[0]] = d.get(ats[0], 0) + 1
         self.noun_at = {n: max(d, key=d.get) for n, d in at_counts.items()}
+        if getattr(self, "xsit", False):         # D113 "+xsit": names heard only without a place (a world that does not point)
+            pk = [i for i, k in enumerate(self.learner.w.kinds) if k in ("drawn", "converted", "picture")]
+            for n, p in xsit_places(log, self.kind_of, self.k_name, self.k_at, self.k_particle, pk).items():
+                self.noun_at.setdefault(n, p)
         hits = {}
         from_mem = self.mem[self.from_ids]
         for sent in log:
@@ -780,6 +904,66 @@ class WorldBooks:
         self.frame_cache[key] = best
         return best
 
+    def learn_branches(self):
+        """D87 section 6: the branches made from the ordered record (the "+branch" note in __init__); cached by the record's
+        length and the books' rows."""
+        log = getattr(self.learner, "order_log", [])
+        self.refresh()
+        key = (len(log), self.n_rows)
+        if key == self.branch_key:
+            return
+        self.branch_key = key
+        pos = {self.k_at, self.k_from, self.k_to}
+        res = []
+        for t in range(1, len(log)):
+            s_ = log[t]
+            ks = self.kind_of[s_]
+            fr = [x for x, k in zip(s_, ks) if k == self.k_from]
+            to = [x for x, k in zip(s_, ks) if k == self.k_to]
+            if len(fr) != 1 or len(to) != 1 or any(k == self.k_verb for k in ks):
+                continue
+            prev = log[t - 1]
+            ats = [x for x in prev if self.kind_of[x] == self.k_at]
+            same = len(ats) == 1 and float((self.mem[ats[0]] + self.shift_at - self.mem[fr[0]]).norm()) < self.half_gap
+            rooms = {int(self.place[x]) for x in s_ if self.place[x] >= 0}
+            d = self.mem[to[0]] - self.mem[fr[0]] - self.shift
+            if self.context:
+                d = d * self.room_sign(rooms)
+            causes = {("lag0", int(x)) for x in s_ if self.kind_of[x] not in pos}
+            if same:
+                causes |= {("lag1", int(x)) for x in prev if self.kind_of[x] not in pos}
+            res.append([d, causes])
+        if self.branch_shuf and len(res) > 1:
+            perm = np.random.RandomState(len(res)).permutation(len(res))
+            moves = [res[int(j)][0] for j in perm]
+            for r_, m_ in zip(res, moves):
+                r_[0] = m_
+        cl, lab = [], []
+        for d, _ in res:
+            for j, c in enumerate(cl):
+                if float((c[0] - d).norm()) < self.half_gap:
+                    c[1] += 1
+                    lab.append(j)
+                    break
+            else:
+                cl.append([d.clone(), 1])
+                lab.append(len(cl) - 1)
+        cand = {}
+        for (_, causes), j in zip(res, lab):
+            for c in causes:
+                cand.setdefault(c, []).append(j)
+        alpha = 0.01 / max(len(cand), 1)
+        books, cand_p = {}, {}
+        for c, js in cand.items():
+            top = max(set(js), key=js.count)
+            m, n = js.count(top), len(js)
+            p_ = _binom_tail(m, n, cl[top][1] / len(res))
+            cand_p[c] = (p_, m, n)
+            if p_ < alpha:
+                books[c] = (cl[top][0], m, n)
+        self.branch_books, self.branch_cand = books, cand_p
+        self.branch_stats = {"residuals": len(res), "candidates": len(cand), "made": len(books)}
+
     def room_sign(self, rooms):
         """stage B: +1 if the room's own books agree with the usual ones (or nothing to compare), -1 if they mostly run
         against them -- the majority over the motion words heard in the room."""
@@ -1012,9 +1196,12 @@ class WorldBooks:
     def term(self, ctx):
         """the world model's part of the answer score; with "+gate" (D69) the parts that have not earned their say are
         quiet for this call (their flags off, then back on)."""
+        self.branch_rows = None                     # D87 section 6 edition 2: set by _term when a branch answers a row
         if self.useful:
             return self._use_term(ctx)
         quiet = self.quiet_parts()
+        if self.tl_hushed() and "timeline" not in quiet:
+            quiet = list(quiet) + ["timeline"]      # Q33 "+tlquiet": out of the learner's own choices
         if not quiet:
             return self._term(ctx)
         for a in quiet:
@@ -1024,6 +1211,10 @@ class WorldBooks:
         finally:
             for a in quiet:
                 setattr(self, a, True)
+
+    def tl_hushed(self):
+        """Q33 "+tlquiet": is the time-axis part out of this call (the learner's own choice, not a measurement)?"""
+        return getattr(self, "tl_quiet", False) and getattr(self, "tl_hush", False) and getattr(self, "timeline", False)
 
     def use_sig(self, ws):
         """D83 (1): a question's form -- which element kinds it holds (presence, not counts)."""
@@ -1077,6 +1268,10 @@ class WorldBooks:
             v.scale_cache = {}
             v.view_key, v.view_tables = None, None
             v.tale_books = {}
+            v.branch_key, v.branch_books, v.branch_stats, v.branch_rows, v.branch_cand = None, {}, {}, None, {}
+            v.tlw_key, v.tlw = None, None           # T2: the story axis's labels follow the view's own tracker
+            v.tlg_key, v.tlg = None, None           # D95: so do the general reader's bindings
+            v.tlg_data_key, v.tlg_data = None, None
             self.use_views[on] = v
         return v
 
@@ -1086,19 +1281,28 @@ class WorldBooks:
         if ctx.is_sparse:
             return out
         on = [(p, a) for p, a in GATED if getattr(self, a, False)]
+        hush = self.tl_hushed()
         groups = {}
         for i, row in enumerate(ctx.tolist()):
             sig = self.use_sig([x for x in row if x >= 0])
             speak = frozenset(a for p, a in on if self.use_say(p, sig, tally=True))
+            if hush and "timeline" in speak:        # Q33 "+tlquiet": out of the learner's own choices (a record: how often)
+                speak = speak - {"timeline"}
+                self.use_count["tl hushed"] = self.use_count.get("tl hushed", 0) + 1
             groups.setdefault(speak, []).append(i)
             self.use_count["rows"] = self.use_count.get("rows", 0) + 1
             self.use_count["decisions"] = self.use_count.get("decisions", 0) + len(on)
             for p, a in on:
                 if a in speak:
                     self.use_count[f"say {p}"] = self.use_count.get(f"say {p}", 0) + 1
+        rows_b = torch.zeros(len(ctx), dtype=torch.bool)
         for speak, rows in groups.items():
             idx = torch.tensor(rows)
-            out[idx] = self._use_view(speak)._term(ctx[idx])
+            v = self._use_view(speak)
+            out[idx] = v._term(ctx[idx])
+            if v.branch_rows is not None:           # Q26: the rows a copy's branch answered pass the kind gate as the
+                rows_b[idx] = v.branch_rows         # original's do (finding 179 edition 2; run_schema3 reads them here)
+        self.branch_rows = rows_b if bool(rows_b.any()) else None
         return out
 
     def _use_allowed(self, cx):
@@ -1109,6 +1313,533 @@ class WorldBooks:
         if m is None or not hasattr(m, "kind_first"):
             return v0 == 0
         return m.kind_first(cx, v0) > -1e8
+
+    def tl_learn(self):
+        """D93 "+timeline": the time axis's tables from the ordered record (cached by its length) -- see __init__."""
+        log = getattr(self.learner, "order_log", [])
+        key = (len(log), self.n_rows)
+        if self.tl is not None and key == self.tl_key:
+            return self.tl
+        runs, cur = [], []
+        for s_ in log:
+            ks = self.kind_of[s_]
+            fr = [x for x, k in zip(s_, ks) if k == self.k_from]
+            to = [x for x, k in zip(s_, ks) if k == self.k_to]
+            words = [int(x) for x, k in zip(s_, ks) if k == self.k_name]
+            if len(fr) == 1 and len(to) == 1 and words and not any(k == self.k_verb for k in ks):
+                cur.append((words, int(fr[0]), int(to[0]), [int(x) for x in s_]))
+            elif cur:
+                runs.append(cur)
+                cur = []
+        if cur:
+            runs.append(cur)
+        # the cells the record's moves start from and arrive at; "the same cell" = the NEAREST of them (the world model's
+        # half gap is half the smallest gap between any two "to" cells of the whole world -- a space of its own, as the
+        # relation subject's 3D cells beside the rooms' 2D cells, can sit far closer to another space's cell than to its own
+        # neighbours; finding 182's smoke: half gap 0.29, a 3D cell's to - shift vs its from 0.45, neighbours 7.2 apart)
+        froms_ = sorted({f for run in runs for _, f, _, _ in run})
+        tos_ = sorted({q for run in runs for _, _, q, _ in run})
+        fr_t = torch.tensor(froms_, dtype=torch.long) if froms_ else None
+        to_t = torch.tensor(tos_, dtype=torch.long) if tos_ else None
+        half = None
+        if to_t is not None and len(tos_) > 1:      # half the smallest gap between two of the record's arrival cells
+            dd = torch.cdist(self.mem[to_t], self.mem[to_t])
+            dd.fill_diagonal_(float("inf"))
+            half = float(dd.min()) / 2
+        cont, seen = {}, {}
+        for run in runs:                            # continuity: a thing starts its next move where its last one ended
+            last = {}
+            for words, f, q, _ in run:
+                for x in words:
+                    if x in last:
+                        c_ = cont.setdefault(x, [0, 0])
+                        c_[1] += 1
+                        near = int(fr_t[int((self.mem[fr_t] - (self.mem[last[x]] - self.shift)).norm(dim=1).argmin())])
+                        c_[0] += int(near == f)
+                    last[x] = q
+                    seen[x] = seen.get(x, 0) + 1
+        things = {x for x in seen if x not in cont or cont[x][0] * 2 > cont[x][1]}
+        clocks = set(seen) - things
+        nxt = {}
+        for run in runs:                            # the clock's order, learned from the hearing order
+            seq = [next((x for x in words if x in clocks), None) for words, _, _, _ in run]
+            seq = [x for x in seq if x is not None]
+            for a, b in zip(seq, seq[1:]):
+                if a != b:
+                    nxt.setdefault(a, {})
+                    nxt[a][b] = nxt[a].get(b, 0) + 1
+        reading = {}
+        if nxt:
+            cur_ = max(nxt, key=lambda a: (sum(nxt[a].values()), -a))
+            while cur_ not in reading and cur_ in nxt:
+                reading[cur_] = len(reading)
+                cur_ = max(nxt[cur_], key=lambda b: (nxt[cur_][b], -b))
+        n_clock = len(reading)
+        tick = n_clock >= 2
+        lags = (0, 1, 2, 3) if tick else (1, 2, 3, 4)
+        pred = getattr(self, "tl_pred", False)
+        events, moves, span, events_fq = [], {}, 0, []
+        for run in runs:
+            ev, fq = [], []
+            for words, f, q, _ in run:
+                th = [x for x in words if x in things]
+                ck = [x for x in words if x in reading]
+                if len(th) != 1 or (tick and len(ck) != 1):
+                    continue
+                t = reading[ck[0]] if tick else len(ev)
+                ev.append([th[0], self.mem[q] - self.mem[f] - self.shift, t])
+                fq.append((f, q))
+            if tick:                                # unwrap the circle within the run (readings only go forward)
+                off, last_t = 0, None
+                for e in ev:
+                    if last_t is not None and e[2] < last_t:
+                        off += n_clock
+                    last_t = e[2]
+                    e[2] += off
+            if ev:
+                span += ev[-1][2] - ev[0][2] + 1
+                events.append(ev)
+                events_fq.append(fq)
+                for th, _, _ in ev:
+                    moves[th] = moves.get(th, 0) + 1
+        dirs = []                                   # the record's distinct move directions (a way's base share)
+        for ev in events:
+            for _, d, _ in ev:
+                if not any(float((d - u).norm()) < (half or self.half_gap) for u in dirs):
+                    dirs.append(d)
+        n_dirs = max(len(dirs), 1)
+
+        def land_(state):                           # (as tl_land, on this record's arrival cells)
+            if to_t is None or half is None:
+                return None
+            dist = (self.mem[to_t] - (state + self.shift)).norm(dim=1)
+            j = int(dist.argmin())
+            return int(to_t[j]) if float(dist[j]) < half else None
+        lands = {}
+
+        def lands_of(fy):                           # T2: where each of the record's directions takes a thing from fy (the
+            if fy not in lands:                     # wall rule: off the space, the other way)
+                row = []
+                for u in dirs:
+                    j_ = land_(self.mem[fy] + u)
+                    row.append(j_ if j_ is not None else land_(self.mem[fy] - u))
+                lands[fy] = row
+            return lands[fy]
+
+        def way_of(v):                              # T2: the record's direction nearest to a move
+            return int(torch.stack(dirs).sub(v).norm(dim=1).argmin()) if dirs else None
+        trials, hits, hits_w = {}, {}, {}
+        for ev, fq in zip(events, events_fq):
+            at, at_fq = {}, {}
+            for (th, d, t), fq_ in zip(ev, fq):
+                at.setdefault((t, th), []).append(d)
+                at_fq.setdefault((t, th), []).append(fq_)
+            t_end = ev[-1][2]
+            for i, (x, dx, tx) in enumerate(ev):
+                for lag in lags:
+                    if tx + lag > t_end:
+                        continue
+                    for y in moves:
+                        if y == x:
+                            continue
+                        trials[(x, y, lag)] = trials.get((x, y, lag), 0) + 1
+                        later = at.get((tx + lag, y), []) if tick else \
+                            ([ev[i + lag][1]] if i + lag < len(ev) and ev[i + lag][0] == y else [])
+                        if later:
+                            cs = [float(torch.nn.functional.cosine_similarity(dx, dy, dim=0)) for dy in later]
+                            for kind, hit in (("timing", True), ("same", max(cs) > 0.5), ("opposite", min(cs) < -0.5)):
+                                if hit:
+                                    hits[(x, y, lag, kind)] = hits.get((x, y, lag, kind), 0) + 1
+                            if pred and dirs:       # T2 "+tlpred": each way's wall-aware landing against the arrival, and
+                                fy, qy = (at_fq.get((tx + lag, y), []) if tick else [fq[i + lag]])[0]    # its chance share
+                                row = lands_of(fy)
+                                h_ = hits_w.setdefault((x, y, lag), [0, 0, 0, 0.0, 0.0])
+                                h_[0] += 1
+                                for kk, v_ in ((1, dx), (2, -dx)):
+                                    p_ = row[way_of(v_)]
+                                    h_[kk] += int(p_ is not None and p_ == qy)
+                                    h_[kk + 2] += sum(1 for z in row if z is not None and z == p_) / len(row)
+        thr = 0.01 / max(len(moves) * max(len(moves) - 1, 1) * len(lags) * 3, 1)
+        rules = {}
+        for (x, y, lag), n in trials.items():
+            p_any = moves[y] / max(span, 1)
+            tails = [(_binom_tail(hits.get((x, y, lag, kind), 0), n, p), kind)
+                     for kind, p in (("same", p_any / n_dirs), ("opposite", p_any / n_dirs), ("timing", p_any))]
+            tl_, kind = min(tails)
+            if tl_ < thr:
+                if pred:                            # T2: the same rules; their KIND = the way whose landing is the arrival
+                    m_, h1, h2, c1, c2 = hits_w.get((x, y, lag), [0, 0, 0, 0.0, 0.0])   # more often than its chance share
+                    tw = {"same": _binom_tail(h1, m_, c1 / m_) if m_ else 1.0,          # (the record's directions from the
+                          "opposite": _binom_tail(h2, m_, c2 / m_) if m_ else 1.0}      # same cell) -- the branch maker's
+                    ways = [k for k in tw if tw[k] < 0.01 / 2]                          # 0.01 over this choice's two ways
+                    # (the rule itself has passed the threshold over every candidate rule above); else "timing"
+                    hw = {"same": h1, "opposite": h2}
+                    if ways:
+                        kind = max(ways, key=lambda k: (hw[k], -tw[k]))
+                        tl_ = tw[kind]
+                    else:
+                        kind = "timing"
+                rules[(x, y, lag)] = (kind, tl_)
+        self.tl_key = key
+        self.tl = {"runs": runs, "things": things, "clocks": clocks, "reading": reading, "tick": tick, "lags": lags,
+                   "rules": rules, "n_dirs": n_dirs, "to_t": to_t, "half": half}
+        return self.tl
+
+    def tl_land(self, state):
+        """the record's arrival cell nearest to a "from"-space state, if within half the record's smallest cell gap"""
+        tl = self.tl
+        if tl is None or tl["to_t"] is None or tl["half"] is None:
+            return None
+        dist = (self.mem[tl["to_t"]] - (state + self.shift)).norm(dim=1)
+        j = int(dist.argmin())
+        return int(tl["to_t"][j]) if float(dist[j]) < tl["half"] else None
+
+    def tl_answer(self, ws):
+        """D93 "+timeline": a story question's answer cell (a "to" token), or None (no fired directional rule)."""
+        tl = self.tl_learn()
+        if not tl["rules"]:
+            return None
+        moments, cur = [], []
+        for x in ws:
+            if x == self.go_tok:
+                moments.append(cur)
+                cur = []
+            else:
+                cur.append(int(x))
+        asked, prefix = cur, moments
+        ks = self.kind_of[asked] if asked else []
+        fr = [x for x, k in zip(asked, ks) if k == self.k_from]
+        th = [x for x, k in zip(asked, ks) if k == self.k_name and x in tl["things"]]
+        if len(fr) != 1 or len(th) != 1 or any(k == self.k_to for k in ks):
+            return None
+        y, r = th[0], fr[0]
+        if tl["tick"]:
+            ck = [x for x in asked if x in tl["reading"]]
+            if len(ck) != 1:
+                return None
+            now, n_clock = tl["reading"][ck[0]], len(tl["reading"])
+        fire = []
+        for i, m in enumerate(prefix):
+            km = self.kind_of[m] if m else []
+            f_ = [x for x, k in zip(m, km) if k == self.k_from]
+            q_ = [x for x, k in zip(m, km) if k == self.k_to]
+            x_ = [x for x, k in zip(m, km) if k == self.k_name and x in tl["things"]]
+            if len(f_) != 1 or len(q_) != 1 or len(x_) != 1:
+                continue
+            if tl["tick"]:
+                c_ = [x for x in m if x in tl["reading"]]
+                if len(c_) != 1:
+                    continue
+                lag = (now - tl["reading"][c_[0]]) % n_clock
+            else:
+                lag = len(prefix) - i
+            rule = tl["rules"].get((x_[0], y, lag))
+            if rule and rule[0] in ("same", "opposite"):
+                d = self.mem[q_[0]] - self.mem[f_[0]] - self.shift
+                fire.append((rule[1], d if rule[0] == "same" else -d))
+        if not fire:
+            return None
+        move = min(fire, key=lambda z: z[0])[1]
+        j = self.tl_land(self.mem[r] + move)
+        return j if j is not None else self.tl_land(self.mem[r] - move)
+
+    def tl_when_t(self, ws):
+        """T2 "+tlwhen": the story time t (1..n) of a "when" question's event, or None. "[X P] to(p) EONJE": the first clause
+        after which the tracker's state puts X on p (the story cut there and asked "[X P] EODI"); "EONJE <clause>": the one
+        story clause equal to the asked one."""
+        eon = getattr(self, "eonje_tok", None)
+        story, cur = [], []
+        for x in ws:
+            if x == self.go_tok:
+                story.append(cur)
+                cur = []
+            else:
+                cur.append(int(x))
+        if not story or eon is None or eon not in cur:
+            return None
+        rest = [x for x in cur if x != eon]
+        kr = self.kind_of[rest] if rest else []
+        cells = [x for x, k in zip(rest, kr) if k == self.k_to]
+        names = [x for x, k in zip(rest, kr) if k == self.k_name]
+        parts = [x for x, k in zip(rest, kr) if k == self.k_particle]
+        if len(cells) == 1:
+            if len(names) != 1 or len(parts) != 1 or self.eodi_tok is None or any(k == self.k_verb for k in kr):
+                return None
+            rooms = {int(self.place[x]) for x in ws if self.place[x] >= 0}
+            for k_ in range(1, len(story) + 1):
+                qs = [x for m in story[:k_] for x in m + [int(self.go_tok)]] + [names[0], parts[0], int(self.eodi_tok)]
+                res = self.track_state(qs, rooms)
+                if res is None or isinstance(res[0], str):
+                    continue
+                if self.land(res[0]) == cells[0]:
+                    return k_
+            return None
+        hits = [j for j, m in enumerate(story) if m == rest]
+        return hits[0] + 1 if len(hits) == 1 else None
+
+    def tl_when_table(self):
+        """T2 "+tlwhen": t -> label, the majority last word of the record's heard "when" sentences at their t (cached by the
+        record's length; a view of other parts has its own -- the tracker's state follows the parts that act)."""
+        log = getattr(self.learner, "order_log", [])
+        key = (len(log), self.n_rows)
+        if getattr(self, "tlw", None) is not None and key == getattr(self, "tlw_key", None):
+            return self.tlw
+        eon, votes = getattr(self, "eonje_tok", None), {}
+        for s_ in log:
+            s_ = [int(x) for x in s_]
+            if eon is None or self.go_tok is None or eon not in s_ or self.go_tok not in s_ or s_[-1] == eon:
+                continue
+            t = self.tl_when_t(s_[:-1])
+            if t is not None:
+                d = votes.setdefault(t, {})
+                d[s_[-1]] = d.get(s_[-1], 0) + 1
+        self.tlw_key, self.tlw = key, {t: max(d, key=lambda w_: (d[w_], -w_)) for t, d in votes.items()}
+        return self.tlw
+
+    def tl_when_answer(self, ws):
+        """T2 "+tlwhen": the label of the asked event's story time, or None"""
+        t = self.tl_when_t(ws)
+        return None if t is None else self.tl_when_table().get(t)
+
+    def tlg_qwords(self):
+        """D95 "+tlgen": the question words (given by the world, as the tracker's EODI and T2's EONJE were)"""
+        return {int(x) for x in (self.eodi_tok, getattr(self, "eonje_tok", None)) if x is not None}
+
+    def tlg_story(self, ws):
+        """D95: (the story's clauses, the last segment, its question word) for a GO story whose last segment holds exactly
+        one question word, else None (T1's story questions hold none: the next moment is the time axis's prediction)"""
+        if self.go_tok is None or self.go_tok not in ws:
+            return None
+        clauses, cur = [], []
+        for x in ws:
+            if x == self.go_tok:
+                clauses.append(cur)
+                cur = []
+            else:
+                cur.append(int(x))
+        hit = [x for x in cur if x in self.tlg_qwords()]
+        return (clauses, cur, hit[0]) if clauses and len(hit) == 1 else None
+
+    def tlg_graph(self, clauses, rooms):
+        """D95: the story's graph -- per clause k (0-based): its literal value words (no particles), its clock word (a word
+        the time axis reads as a clock), its mover (a name bound to a particle other than the start particle, else the one
+        thing the time axis knows by continuity), and the place after it of every mover of the story (a literal "to" word
+        moves its clause's mover there; else the tracker's state after the first k + 1 clauses, landed on a cell)."""
+        tl = self.tl_learn()
+        self.learn_particles()
+        rel_parts = self.relation_particles() if self.start_particle is not None else set()
+        lit, clock, mover, part_of = [], [], [], {}
+        for cl in clauses:
+            ks = list(self.kind_of[cl]) if cl else []
+            lit.append({x for x, k in zip(cl, ks) if k != self.k_particle})
+            ck_ = [x for x in cl if x in tl["reading"]]
+            clock.append(ck_[0] if len(ck_) == 1 else None)
+            mv = [(cl[i], cl[i + 1]) for i in range(len(cl) - 1) if ks[i] == self.k_name and ks[i + 1] == self.k_particle
+                  and cl[i + 1] != self.start_particle and cl[i + 1] not in rel_parts]
+            if len(mv) == 1:
+                mover.append(mv[0][0])
+                part_of.setdefault(mv[0][0], mv[0][1])
+            else:
+                th = [x for x in cl if x in tl["things"]]
+                mover.append(th[0] if not mv and len(th) == 1 else None)
+        things = list(dict.fromkeys(m for m in mover if m is not None))
+        place, cur = [], {}
+        for k, cl in enumerate(clauses):
+            to = [x for x in cl if self.kind_of[x] == self.k_to]
+            if mover[k] is not None and len(to) == 1:
+                cur[mover[k]] = to[0]
+            elif self.eodi_tok is not None:
+                pre = [x for m in clauses[:k + 1] for x in m + [int(self.go_tok)]]
+                for X in things:
+                    if X not in part_of:
+                        continue
+                    res = self.track_state(pre + [X, part_of[X], int(self.eodi_tok)], rooms)
+                    if res is None or isinstance(res[0], str):
+                        continue
+                    j = self.land(res[0])
+                    if j is not None:
+                        cur[X] = j
+            place.append(dict(cur))
+        return lit, clock, mover, things, place
+
+    def tlg_values(self, g, q, Q):
+        """D95: each candidate reader's value for one question -- {(variable, first / last): value}. The asked clause: every
+        known word (the last segment but the question word and particles) is explained there -- a thing by acting in it
+        or by a "to" word it stands on after it, a "to" word by being said in it or by a known thing standing on it after
+        it, any other word by being said in it; of the explained clauses the tightest (fewest of its own words left
+        unexplained), then the first or the last. Variables: t (the clause's place in the story, 1..n), clock (its clock
+        word), place (the one known thing's cell after it), thing (its mover)."""
+        lit, clock, mover, things, place = g
+        known = [x for x in q if x != Q and self.kind_of[x] != self.k_particle]
+        rows = [x for x in known if x in things]
+        rest = [x for x in known if x not in things]
+        kr = [self.kind_of[x] for x in rest]
+        fit = []
+        for k in range(len(lit)):
+            on = {x for x, kk in zip(rest, kr) if kk == self.k_to and rows and all(place[k].get(X) == x for X in rows)}
+            if not all(x in lit[k] or x in on for x in rest):
+                continue
+            if not all(X in lit[k] or on for X in rows):
+                continue
+            fit.append((len(lit[k] - set(known)), k))
+        out = {}
+        if fit:
+            best = min(f for f, _ in fit)
+            hits = [k for f, k in fit if f == best]
+            for sel, k in (("first", hits[0]), ("last", hits[-1])):
+                for var, v in (("t", k + 1), ("clock", clock[k]),
+                               ("place", place[k].get(rows[0]) if len(rows) == 1 else None), ("thing", mover[k])):
+                    if v is not None:
+                        out[(var, sel)] = int(v)
+        return out
+
+    def tlg_bind(self, shuffle=False):
+        """D95: per question word, the reader its heard questions are answered by -- every candidate (variable, first /
+        last) x (the value said as it is: "copy" / a value -> word table: "table") is scored on the record's heard
+        questions (the answer is the sentence's last word; a table predicts each sentence from the other sentences' majority
+        -- leave one out); the best (ties: the copy) is bound when it beats always saying the most common answer (its share
+        p0): binomial tail < 0.01 / the candidates. Cached by the record's length (a view of other parts has its own -- the
+        tracker's state follows the parts that act). shuffle (a record only -- CLAUDE.md 실-2 (다)): the same test with each
+        question word's heard answers permuted among its sentences (a local stream, never the learner's), never cached."""
+        log = getattr(self.learner, "order_log", [])
+        key = (len(log), self.n_rows)
+        if not shuffle and getattr(self, "tlg", None) is not None and key == getattr(self, "tlg_key", None):
+            return self.tlg
+        if getattr(self, "tlg_data", None) is not None and key == getattr(self, "tlg_data_key", None):
+            data = self.tlg_data                    # (the shuffle record reuses the same heard questions' values)
+        else:
+            qw, data = self.tlg_qwords(), {}
+            for s_ in log:
+                s_ = [int(x) for x in s_]
+                if len(s_) < 3 or s_[-1] in qw:
+                    continue
+                p_ = self.tlg_story(s_[:-1])
+                if p_ is None:
+                    continue
+                clauses, q, Q = p_
+                rooms = {int(self.place[x]) for x in s_ if self.place[x] >= 0}
+                data.setdefault(Q, []).append((self.tlg_values(self.tlg_graph(clauses, rooms), q, Q), s_[-1]))
+            self.tlg_data_key, self.tlg_data = key, data
+        bind = {}
+        for Q, rows in data.items():
+            n = len(rows)
+            if shuffle:
+                perm = np.random.RandomState(9_501 + n).permutation(n)
+                rows = [(v, rows[int(j)][1]) for (v, _), j in zip(rows, perm)]
+            cnt = {}
+            for _, a in rows:
+                cnt[a] = cnt.get(a, 0) + 1
+            p0 = max(cnt.values()) / n
+            best, n_cand, tabs = None, 0, {}
+            for r in sorted({r for v, _ in rows for r in v}):
+                tab = {}
+                for v, a in rows:
+                    if r in v:
+                        d = tab.setdefault(v[r], {})
+                        d[a] = d.get(a, 0) + 1
+                tabs[r] = {v: max(d, key=lambda a_: (d[a_], -a_)) for v, d in tab.items()}
+                for mp in ("copy", "table"):
+                    if mp == "copy" and r[0] == "t":
+                        continue
+                    n_cand += 1
+                    hits = 0
+                    for v, a in rows:
+                        if r not in v:
+                            continue
+                        if mp == "copy":
+                            hits += v[r] == a
+                        else:
+                            d = dict(tab[v[r]])
+                            d[a] -= 1
+                            d = {a_: c_ for a_, c_ in d.items() if c_ > 0}
+                            hits += bool(d) and max(d, key=lambda a_: (d[a_], -a_)) == a
+                    if best is None or (hits, mp == "copy") > best[0]:
+                        best = ((hits, mp == "copy"), r, mp)
+            if best is None:
+                continue
+            (hits, _), r, mp = best
+            tail = _binom_tail(hits, n, p0)
+            if tail < 0.01 / max(n_cand, 1):
+                bind[Q] = (r, mp, tabs[r], hits, n, tail)
+        if not shuffle:
+            self.tlg_key, self.tlg = key, bind
+        return bind
+
+    def tlg_answer(self, ws):
+        """D95: the general reader's answer to a question (the bound reader of its question word), or None"""
+        p_ = self.tlg_story(ws)
+        if p_ is None:
+            return None
+        clauses, q, Q = p_
+        b = self.tlg_bind().get(Q)
+        if b is None:
+            return None
+        r, mp, tab = b[0], b[1], b[2]
+        rooms = {int(self.place[x]) for x in ws if self.place[x] >= 0}
+        v = self.tlg_values(self.tlg_graph(clauses, rooms), q, Q).get(r)
+        if v is None:
+            return None
+        return v if mp == "copy" else tab.get(v)
+
+    def timeline_items(self):
+        """D93 "+timeline": the record's own story questions for the gate -- every move moment of a run after its first, asked
+        as a story of the run's moments before it (the last 8, as heard, joined by GO) and the moment without its "to"
+        ([thing, from (+ clock word)]); answer = its "to" cell. None in a world without the connective."""
+        if self.go_tok is None:
+            return []
+        tl = self.tl_learn()
+        out = []
+        for run in tl["runs"]:
+            for i in range(1, len(run)):
+                words, f, q, sent = run[i]
+                story = [x for _, _, _, s_ in run[max(0, i - 8):i] for x in s_ + [int(self.go_tok)]]
+                out.append((story + words + [f], q))
+        return out
+
+    def tl_record(self):
+        """D93 "+timeline": a record of what the time axis has learned (the session's records only)."""
+        tl = self.tl_learn()
+        names = getattr(self.learner.w, "names", None) if self.learner is not None else None
+        nm = (lambda t: names[t]) if names else str
+        rec = {"tl things": float(len(tl["things"])), "tl clock words": float(len(tl["clocks"])),
+               "tl readings": float(len(tl["reading"])), "tl tick": float(tl["tick"]), "tl rules": float(len(tl["rules"])),
+               "tl rules list": sorted(f"{nm(x)}>{nm(y)}@{lag}:{kind}" for (x, y, lag), (kind, _) in tl["rules"].items())}
+        if getattr(self, "tl_when", False):         # T2: the story axis's labels
+            tab = self.tl_when_table()
+            rec["tl when labels"] = float(len(tab))
+            rec["tl when table"] = sorted(f"{t}:{nm(w_)}" for t, w_ in tab.items())
+        if getattr(self, "tl_gen", False):          # D95: the general reader's bindings
+            b = self.tlg_bind()
+            rec["tl gen bound"] = float(len(b))
+            rec["tl gen bind"] = sorted(f"{nm(Q)}:{r[0]}/{r[1]}/{mp} {h}/{n}" for Q, (r, mp, _, h, n, _) in b.items())
+            bs = self.tlg_bind(shuffle=True)    # 실-2 (다): would the answers permuted bind too? (a record only)
+            rec["tl gen shuf bound"] = float(len(bs))
+            rec["tl gen shuf bind"] = sorted(f"{nm(Q)}:{r[0]}/{r[1]}/{mp} {h}/{n}" for Q, (r, mp, _, h, n, _) in bs.items())
+        return rec
+
+    def next_items(self):
+        """Q26 (2026-10-26; check_q26_reg.py): the ordered record's own NEXT-MOMENT questions, graded beside the heard
+        sentences. The gate graded every part on one moment at a time (all but its last element -> the last element), so a
+        rule that acts across moments -- finding 179's branch (the bell moment -> the next moment's arrival) -- could never
+        change a grade and would stay quiet; the kind gate learned within one moment has the same blind spot (findings
+        175-179). A next-moment question = a verbless move (one "from", one "to", no motion word) with the moment right
+        before it holding one "at" on the move's from cell (the same thing -- learn_branches' pairing): context = that moment,
+        answer = the arrival cell. Every part is graded on them as on any question (most answer nothing here). A world
+        without verbless moves has none (every world before D72 subject 4), so its grades are unchanged."""
+        log = getattr(self.learner, "order_log", [])
+        out = []
+        for t in range(1, len(log)):
+            s_ = log[t]
+            ks = self.kind_of[s_]
+            fr = [x for x, k in zip(s_, ks) if k == self.k_from]
+            to = [x for x, k in zip(s_, ks) if k == self.k_to]
+            if len(fr) != 1 or len(to) != 1 or any(k == self.k_verb for k in ks):
+                continue
+            prev = log[t - 1]
+            ats = [x for x in prev if self.kind_of[x] == self.k_at]
+            if len(ats) == 1 and float((self.mem[ats[0]] + self.shift_at - self.mem[fr[0]]).norm()) < self.half_gap:
+                out.append(([int(x) for x in prev], int(to[0])))
+        return out
 
     def grade_use(self, sents):
         """D83 (1): grade every part that is on, right after a session is taken in (D69 edition 3's moment: a story's things
@@ -1133,17 +1864,21 @@ class WorldBooks:
         import lab2 as L_
         self.use_heard.extend(list(x) for x in sents if len(x) >= 2)
         items = [(list(x[:-1]), int(x[-1])) for x in self.use_heard]
-        if not items:
+        nxt = self.next_items() + (self.timeline_items() if getattr(self, "timeline", False) else [])
+        if not items and not nxt:
             return
-        cx, truth = L_.items_tensor(items)
+        cx, truth = L_.items_tensor(items + nxt)
         sigs = [self.use_sig([x for x in row if x >= 0]) for row in cx.tolist()]
         allowed = self._use_allowed(cx)
+        if nxt:                                     # Q26: a next-moment question asks for an arrival cell ("to")
+            allowed[len(items):] = False
+            allowed[len(items):, self.to_ids] = True
         on = [(p, a) for p, a in GATED if getattr(self, a, False)]
         now = {sg: frozenset(a for p, a in on if self.use_say(p, sg)) for sg in set(sigs)}
         by_form = {}
         for i, sg in enumerate(sigs):
             by_form.setdefault(sg, []).append(i)
-        rec = {}
+        rec, pairs = {}, {}
         for sg, rows in by_form.items():
             idx = torch.tensor(rows)
             t, ok = truth[idx], allowed[idx]
@@ -1164,7 +1899,22 @@ class WorldBooks:
                 ch = int((d != 0).sum())
                 if ch:
                     rec[(p, sg)] = [int(d.sum()), ch]
+            if getattr(self, "use_pair", False):
+                # D85 "+usepair" (2026-10-24; peek_d85_ten6.out): a part that changes nothing alone in this form is graded
+                # once more TOGETHER with each part that changed answers here but not enough to speak (net <= 0, quiet now)
+                # -- the container moves a contained thing only through the tracker, so alone each is worthless and together
+                # right (20/20). The pair speaks when its net is > 0 and above the half part's own net.
+                half = [(q, b) for q, b in on if (q, sg) in rec and rec[(q, sg)][0] <= 0 and b not in now[sg]]
+                for p, a in on:
+                    if (p, sg) in rec or a in now[sg]:
+                        continue
+                    for q, b in half:
+                        d = score(now[sg] | {a, b}) - score(now[sg] - {a, b})
+                        ch, net = int((d != 0).sum()), int(d.sum())
+                        if ch and net > 0 and net > rec[(q, sg)][0]:
+                            pairs[(p, q, sg)] = [net, ch]
         self.use_rec = rec
+        self.use_pairs = pairs
         self.use_all = {}
         for (p, sg), (net, ch) in rec.items():
             g = self.use_all.setdefault(p, [0, 0])
@@ -1172,6 +1922,8 @@ class WorldBooks:
             g[1] += ch
         for key, (net, ch) in rec.items():
             self.use_dec[key] = net > 0
+        for (p, q, sg) in pairs:                       # D85: a pair that helps speaks together in that form
+            self.use_dec[(p, sg)] = self.use_dec[(q, sg)] = True
         for p, (net, ch) in self.use_all.items():
             self.use_dec_all[p] = net > 0
 
@@ -1235,6 +1987,7 @@ class WorldBooks:
         if ctx.is_sparse:
             return out
         self.refresh()
+        rows_b = torch.zeros(len(ctx), dtype=torch.bool) if self.branch else None     # D87 section 6 edition 2
         log_n = math.log(max(len(self.learner.known), 2))
         framed = self.tale_mode in ("one", "anchor") and self.tale_mark is not None
         if framed and getattr(self, "grav", False):
@@ -1271,6 +2024,23 @@ class WorldBooks:
                     if len(hits) == 1:
                         out[i, hits[0]] = log_n
                     continue
+            if getattr(self, "timeline", False) and getattr(self, "tl_gen", False) and self.go_tok is not None and \
+                    self.go_tok in ws:                      # D95: the general reader (a question word in the last segment)
+                j = self.tlg_answer(ws)
+                if j is not None:
+                    out[i, j] = log_n
+                    continue
+            if getattr(self, "timeline", False) and getattr(self, "tl_when", False) and self.go_tok is not None and \
+                    self.go_tok in ws and getattr(self, "eonje_tok", None) in ws:       # T2: "when" on the story's axis
+                j = self.tl_when_answer(ws)
+                if j is not None:
+                    out[i, j] = log_n
+                    continue
+            if getattr(self, "timeline", False) and self.go_tok is not None and self.go_tok in ws:   # D93: a story question
+                j = self.tl_answer(ws)
+                if j is not None:
+                    out[i, j] = log_n
+                    continue
             if (self.track or self.track_one) and self.go_tok is not None and self.go_tok in ws:
                 if any(k == self.k_to for k in ks):
                     continue
@@ -1287,6 +2057,25 @@ class WorldBooks:
                 if j is not None:
                     out[i, j] = log_n * res[1]
                 continue
+            if self.branch and not verbs and not any(k == self.k_to for k in ks):   # D87 section 6: a made branch answers
+                self.learn_branches()
+                ats = [x for x, k in zip(ws, ks) if k == self.k_at]
+                hit, start = [], None
+                if len(ats) == 1 and not froms:
+                    hit = [self.branch_books[("lag1", x)] for x in ws if ("lag1", x) in self.branch_books]
+                    start = self.mem[ats[0]] + self.shift_at
+                elif len(froms) == 1 and not ats:
+                    hit = [self.branch_books[("lag0", x)] for x in ws if ("lag0", x) in self.branch_books]
+                    start = self.mem[froms[0]]
+                if hit:
+                    move = max(hit, key=lambda b_: b_[1])[0]
+                    if self.context:
+                        move = move * self.room_sign(rooms)
+                    j = self.land(start + move)
+                    if j is not None:
+                        out[i, j] = log_n
+                        rows_b[i] = True
+                    continue
             if self.bind and self.k_particle is not None and verbs and not froms and \
                     not any(k in (self.k_to, self.k_at) for k in ks) and any(k == self.k_particle for k in ks):
                 state = self.story_state(ws, list(ks))
@@ -1320,4 +2109,6 @@ class WorldBooks:
             if float(dist[j]) < self.gap_at(int(self.to_ids[j])):
                 out[i, int(self.to_ids[j])] = log_n * len(verbs)
         self.books = real_books
+        if rows_b is not None:
+            self.branch_rows = rows_b
         return out

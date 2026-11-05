@@ -1,0 +1,34 @@
+=== TEN ===
+  voe beside             B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe beside gap         B [17.395, 14.752, 15.344] T [17.395, 14.752, 15.344] mean T - B +0.000
+  voe identity           B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe identity gap       B [25.642, 24.376, 24.518] T [14.338, 13.188, 24.518] mean T - B -7.498
+  voe inside             B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe inside gap         B [13.661, 12.566, 13.885] T [13.661, 12.566, 13.885] mean T - B +0.000
+  voe permanence         B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe permanence gap     B [24.365, 24.081, 24.28] T [13.143, 13.032, 24.28] mean T - B -7.424
+  voe ten                B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe ten body           B [0.511, 0.435, 0.527] T [0.511, 0.435, 0.527] mean T - B +0.000
+  voe ten far            B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe ten far body       B [0.507, 0.449, 0.464] T [0.507, 0.449, 0.464] mean T - B +0.000
+  voe ten held           B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe ten held body      B [0.565, 0.232, 0.522] T [0.565, 0.232, 0.522] mean T - B +0.000
+  voe ten new            B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe ten new body       B [0.536, 0.341, 0.493] T [0.536, 0.341, 0.493] mean T - B +0.000
+  voe ten taught         B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe ten taught body    B [0.435, 0.717, 0.63] T [0.435, 0.717, 0.63] mean T - B +0.000
+  ability keys 49: smallest mean T - B [('chain', 0.0), ('chain flipped', 0.0), ('contain by', 0.0), ('contain in', 0.0)]; largest [('voe ten held', 0.0), ('voe ten new', 0.0), ('voe ten taught', 0.0)]
+=== SP ===
+  voe beside             B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe beside gap         B [14.373, 16.768, 14.777] T [14.373, 16.768, 14.777] mean T - B +0.000
+  voe identity           B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe identity gap       B [25.2, 23.93, 24.513] T [14.725, 13.201, 24.513] mean T - B -7.068
+  voe inside             B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe inside gap         B [13.718, 10.033, 13.421] T [13.718, 10.033, 13.421] mean T - B +0.000
+  voe permanence         B [1.0, 1.0, 1.0] T [1.0, 1.0, 1.0] mean T - B +0.000
+  voe permanence gap     B [24.15, 23.499, 23.939] T [13.397, 13.413, 23.939] mean T - B -6.946
+  ability keys 30: smallest mean T - B [('chain', 0.0), ('chain flipped', 0.0), ('contain by', 0.0), ('contain in', 0.0)]; largest [('story', 0.0), ('story wm fired', 0.0), ('story wm right', 0.0)]
+=== BELL ===
+/home/user/recursive-improvement-experiment/look_t3_voe.py:32: RuntimeWarning: Mean of empty slice
+  d = sorted(((np.nanmean([E[t][sd].get(k, np.nan) - E[b][sd].get(k, np.nan) for sd in T.S1]), k) for k in abil))
+  ability keys 16: smallest mean T - B [('chain', 0.0), ('chain flipped', 0.0), ('d72 next 0', 0.0), ('d72 next 0 eq1', 0.0)]; largest [('describe wm right', 0.0), ('never-heard', 0.0), ('story', nan)]

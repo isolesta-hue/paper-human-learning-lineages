@@ -1,0 +1,40 @@
+=== D105 first check: the piles of moves per word (world records only) ===
+--- ascii (seeds 0-2)
+  word falls: 2 distinct moves, shape mirror | turn False: (0, -1)x348; turn True: (0, 1)x147
+  word rises: 2 distinct moves, shape mirror | turn False: (0, 1)x348; turn True: (0, -1)x147
+  word pushed: 2 distinct moves, shape mirror | turn False: (1, 0)x348; turn True: (-1, 0)x147
+  word pulled: 2 distinct moves, shape mirror | turn False: (-1, 0)x348; turn True: (1, 0)x147
+  word rolls: 2 distinct moves, shape mirror | turn False: (1, -1)x180; turn True: (-1, 1)x147
+--- ascii-frame (seeds 0-2)
+  word falls: 4 distinct moves, shape turned | turn 1: (1, 0)x21; turn 2: (0, 1)x35; turn 3: (-1, 0)x42; turn False: (0, -1)x348
+  word rises: 4 distinct moves, shape turned | turn 1: (-1, 0)x35; turn 2: (0, -1)x21; turn 3: (1, 0)x56; turn False: (0, 1)x348
+  word pushed: 4 distinct moves, shape turned | turn 1: (0, 1)x42; turn 2: (-1, 0)x42; turn 3: (0, -1)x42; turn False: (1, 0)x348
+  word pulled: 4 distinct moves, shape turned | turn 1: (0, -1)x42; turn 2: (1, 0)x42; turn 3: (0, 1)x63; turn False: (-1, 0)x348
+  word rolls: 4 distinct moves, shape turned | turn 1: (1, 1)x28; turn 2: (-1, 1)x28; turn 3: (-1, -1)x49; turn False: (1, -1)x180
+--- ascii-grav (seeds 0-2)
+  word falls: 8 distinct moves, shape other | turn False: (0, -4)x21, (0, -3)x31, (0, -2)x52, (0, -1)x532; turn True: (0, 1)x226, (0, 2)x22, (0, 3)x10, (0, 4)x15
+  word rises: 2 distinct moves, shape mirror | turn False: (0, 1)x472; turn True: (0, -1)x200
+  word pushed: 2 distinct moves, shape mirror | turn False: (1, 0)x479; turn True: (-1, 0)x203
+  word pulled: 2 distinct moves, shape mirror | turn False: (-1, 0)x469; turn True: (1, 0)x198
+  word rolls: 2 distinct moves, shape mirror | turn False: (1, -1)x234; turn True: (-1, 1)x197
+--- ascii-contain (seeds 0-2)
+  word falls: 2 distinct moves, shape mirror | turn False: (0, -1)x444; turn True: (0, 1)x189
+  word rises: 2 distinct moves, shape mirror | turn False: (0, 1)x444; turn True: (0, -1)x189
+  word pushed: 2 distinct moves, shape mirror | turn False: (1, 0)x444; turn True: (-1, 0)x189
+  word pulled: 2 distinct moves, shape mirror | turn False: (-1, 0)x442; turn True: (1, 0)x189
+  word rolls: 2 distinct moves, shape mirror | turn False: (1, -1)x228; turn True: (-1, 1)x189
+--- ascii-sp (seeds 0-2)
+  word falls: 2 distinct moves, shape mirror | turn False: (0, -1)x444; turn True: (0, 1)x189
+  word rises: 2 distinct moves, shape mirror | turn False: (0, 1)x444; turn True: (0, -1)x189
+  word pushed: 2 distinct moves, shape mirror | turn False: (1, 0)x444; turn True: (-1, 0)x189
+  word pulled: 2 distinct moves, shape mirror | turn False: (-1, 0)x442; turn True: (1, 0)x189
+  word rolls: 2 distinct moves, shape mirror | turn False: (1, -1)x228; turn True: (-1, 1)x189
+--- ascii-d72next (seeds 0-2)
+  word (no word): 4 distinct moves, shape turned | turn False: (-1, 0)x90, (0, -1)x90, (0, 1)x90, (1, 0)x90; turn True: (-1, 0)x42, (0, -1)x42, (0, 1)x42, (1, 0)x42
+  word falls: 2 distinct moves, shape mirror | turn False: (0, -1)x348; turn True: (0, 1)x147
+  word rises: 2 distinct moves, shape mirror | turn False: (0, 1)x348; turn True: (0, -1)x147
+  word pushed: 2 distinct moves, shape mirror | turn False: (1, 0)x348; turn True: (-1, 0)x147
+  word pulled: 2 distinct moves, shape mirror | turn False: (-1, 0)x348; turn True: (1, 0)x147
+  word rolls: 2 distinct moves, shape mirror | turn False: (1, -1)x180; turn True: (-1, 1)x147
+READING: D105 stays the second candidate
+exit 0

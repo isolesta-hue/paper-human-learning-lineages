@@ -1,0 +1,12 @@
+{
+ "items_same": 17847,
+ "items_pair_ctx": 960,
+ "items_other_diff": 0,
+ "keys_same": 18807,
+ "keys_diff": 0,
+ "exp_same": 54927,
+ "exp_added": 699,
+ "exp_other": 0,
+ "new_words": 60
+}
+generator gen-v1 -> gen-v2

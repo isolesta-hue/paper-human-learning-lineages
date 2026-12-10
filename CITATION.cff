@@ -1,19 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
-title: "Learning from Its Own Input: A Small Self-Tuning Learner, Its Infant-Inspired Logic, and a Sealed Exam"
+title: "From Internal Imitation to Wave-Physics Intelligence: Four Editions of a Non-Attention Self-Improving Learner (Helix / Dami v1–v4)"
 authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
-version: "1.1"
-# doi: the DOI of version 1.0 (the paper, unchanged in 1.1); version 1.1 gets its own DOI at its release
+version: "2.0"
+# doi: DOI of Version 1.0 (paper1/, preserved unchanged); Version 2.0 receives its own DOI at GitHub release
 doi: "10.5281/zenodo.23585254"
-date-released: "2026-11-05"
+date-released: "2026-12-10"
 license: CC-BY-4.0
 repository-code: "https://github.com/isolesta-hue/paper-human-learning-lineages"
 keywords:
+  - non-attention architecture
+  - wave-physics memory
   - self-improving learner
-  - world model
-  - pre-registered ablation
+  - wake-sleep program synthesis
   - sealed exam
   - developmental machine learning

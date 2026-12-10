@@ -1,8 +1,8 @@
 {
-  "title": "Learning from Its Own Input: A Small Self-Tuning Learner, Its Infant-Inspired Logic, and a Sealed Exam",
+  "title": "From Internal Imitation to Wave-Physics Intelligence: Four Editions of a Non-Attention Self-Improving Learner (Helix / Dami v1–v4)",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>Infants first keep what they hear and see, then try to produce it from memory and correct themselves until it matches: the input is its own answer. We built a small learner, Helix Gold, around this internal imitation — memory first, connections without outside feedback, and a closed loop that tunes how it learns and keeps a change only when its own test says it is better — and gave it logic borrowed from infant learning: a world model read off its own first-hand moments on a grid centred on the self, per-object state, re-reading before speaking. Switching each piece off (pre-registered) shows large contributions in its own world. The closed loop meets a pre-registered completion criterion, but its effect is small next to the designed logic, and rules outside the design are not learned. On a shared sealed exam taken by three independently built learners, its general body passed 0 of 10 criteria; a pre-registered diagnosis rules out the most obvious cause. We report this as an honest case of non-transfer.</p><p>This record contains the paper (English, with a Korean translation), the learner's code and records, the shared exam's generator and grader with the opened edition v1 and its keys, and every graded answer set. Code: MIT; text, figures and records: CC BY 4.0. AI use is disclosed in the paper.</p><p>Version 1.1 (2026-11-05) adds a savepoint record of the shared exam's second sealed edition, v2 (paper1/SAVEPOINT_v2.md, with a Korean version): the edition with its keys and its shuffle edition, the three learners' graded answers, and Helix Gold's records brought up to date. The paper itself is unchanged.</p>",
+  "description": "<p>This Version 2.0 release extends Paper 1.0 (Zenodo DOI 10.5281/zenodo.23585254) and Savepoint v2 with the complete four-edition trajectory of the Helix Gold / Dami non-attention learner lineage: Edition 1 (internal imitation, bag-of-moments GRA, honest 0/10 non-transfer on sealed exams v1-v3), Edition 2 (structural redesign passing 10/10 criteria and 27/27 three-layer checks on sealed exam v4), Edition 3 (general symbolic scene-graph logic, 15 definitions & 7 machine-checked axioms, 234-rule schema library, 10/10 on sealed exam v4 without word meanings, 44 procedural Grade-1 worlds across Findings 245-409, and formal archival upon reaching a 96-switch symbolic ceiling), and Edition 4 / Helix v6.0 Base Locked (0% Attention, 0% Softmax differentiable wave-physics architecture with 10 ACTIVE_CORE DNAs in a 45-card Dormant DNA Vault, statistically locked across 8 unified pillars over 3 seeds with 3/3 paired wins and 100% shuffle(y) null-control pass).</p><p>Paper 1.0 and Savepoint v2 remain archived unchanged in paper1/; the new bilingual Version 2.0 paper and 4 verification dashboards are in paper2/. Code: MIT; text, figures and records: CC BY 4.0. AI use (Claude and Gemini/Antigravity) is disclosed transparently in the paper.</p>",
   "creators": [
     {
       "name": "isolesta-hue",
@@ -12,12 +12,15 @@
   "license": "cc-by-4.0",
   "language": "eng",
   "keywords": [
+    "non-attention architecture",
+    "wave-physics memory",
     "internal imitation",
     "self-improving learner",
-    "world model",
-    "infant-inspired learning",
-    "pre-registered ablation",
-    "sealed exam"
+    "wake-sleep program synthesis",
+    "radar CFAR",
+    "Early-Z shader culling",
+    "sealed exam",
+    "permutation null control"
   ],
-  "version": "1.1"
+  "version": "2.0"
 }

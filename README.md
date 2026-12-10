@@ -1,59 +1,57 @@
-# Learning from Its Own Input — paper 1 and its release files
+# From Internal Imitation to Wave-Physics Intelligence — Papers & Release Files (Version 2.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23585254.svg)](https://doi.org/10.5281/zenodo.23585254)
 
 **isolesta-hue** (Independent Researcher)
 
-This repository releases the first paper of a small, hobby research project on learners that try to improve *how* they learn, together with everything needed to check its numbers: the code of the main learner, the shared sealed exam (generator, grader, the opened edition and its keys) and every graded answer set.
+This repository publishes the research papers and verification records of an independent research project on non-attention learners that try to improve *how* they learn — tracing four complete architectural editions of the **Helix Gold / Dami** lineage from infant-inspired internal imitation to a locked **0% Attention · 0% Softmax** wave-physics architecture (**Helix v6.0**).
 
-- **Paper**: [`paper1/PAPER.pdf`](paper1/PAPER.pdf) ([Markdown](paper1/PAPER.md)) · Korean translation [`paper1/PAPER_ko.pdf`](paper1/PAPER_ko.pdf) ([Markdown](paper1/PAPER_ko.md))
-- **Archived copy and DOI**: Zenodo, [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254) (version 1.0; each later GitHub release gets its own DOI).
-- **Savepoint v2 (version 1.1, 2026-11-05)**: the second sealed exam, recorded as an addendum to paper 1 — [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md) (Korean: [`paper1/SAVEPOINT_v2_ko.md`](paper1/SAVEPOINT_v2_ko.md)). The paper itself is unchanged.
+- **Paper 2 (Version 2.0, 2026-12-10 — Complete Four-Edition Record: Dami v1–v3 + Helix v6.0)**: [`paper2/PAPER.md`](paper2/PAPER.md) · Korean [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · Figures [`paper2/figures/`](paper2/figures/)
+- **Paper 1 (Version 1.0, 2026-10-23 — Edition 1 & Sealed Exam v1, archived unchanged)**: [`paper1/PAPER.pdf`](paper1/PAPER.pdf) ([Markdown](paper1/PAPER.md)) · Korean [`paper1/PAPER_ko.pdf`](paper1/PAPER_ko.pdf) ([Markdown](paper1/PAPER_ko.md))
+- **Savepoint v2 (Version 1.1, 2026-11-05 — Sealed Exam v2 addendum)**: [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md) (Korean: [`paper1/SAVEPOINT_v2_ko.md`](paper1/SAVEPOINT_v2_ko.md))
+- **Archived copy and DOI**: Zenodo, [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254) (Version 1.0; each later GitHub release receives its own DOI).
 - 한국어 안내: [`README_ko.md`](README_ko.md)
 
-## In one paragraph
-Infants first keep what they hear and see, then try to produce it from memory and correct themselves until it matches: the input is its own answer. Helix Gold is a small learner built around this internal imitation — memory first, connections without outside feedback, and a closed loop that tunes *how* it learns and keeps a change only when its own test says it is better. We gave it logic borrowed from infant learning (a world model read off its own first-hand moments on a grid centred on the self, per-object state, re-reading before speaking) and measured each piece by switching it off, pre-registered, over 30–100 seeds. The closed loop meets its pre-registered completion criterion, but the effect is small next to the designed logic, and rules outside the design are not learned. On a shared sealed exam taken by three independently built learners, Helix Gold's general body passed 0 of 10 criteria; a diagnosis rules out the most obvious cause and points to how names are asked. The paper reports this as an honest case of non-transfer.
+## Research Arc in One Glance (Editions 1 → 4)
+| Edition | Core Idea | Key Result | Status |
+|---|---|---|---|
+| **Edition 1** *(Helix Gold v1 / Dami v1)* | Internal imitation (memory first, input = answer), bag-of-moments GRA, closed method loop (`+0.050`) | Own world `0.90–1.00`; **Sealed Exams v1 / v2 / v3: `0/10`** (honest non-transfer diagnosed) | Published in **`paper1/`** (`v1.0–v1.1`) |
+| **Edition 2** *(Dami v2, Findings 214–244)* | Shape+instance+position perception, ordered phonological reading, lift-scored books (37 flags) | **Sealed Exam v4: `max 10/10 (27/27)`, `learn 10/10 (27/27)`**, all 7 baselines `0/10`; `0.022` outside hand-built flags | Documented in **`paper2/`** |
+| **Edition 3** *(Dami v3, Findings 245–409)* | Nested 6-space scene graph, 15 defs & 7 machine-checked axioms, 234-rule schema library, Wake-Sleep synthesis | **Sealed Exam v4: `10/10 (24/27)` without word meanings**; 11 withheld physics laws re-synthesized; 44 Grade-1 worlds ~`1.000`; reached 96-switch symbolic ceiling | **Formally archived 2026-12-10** (`9737f84`), recorded in **`paper2/`** |
+| **Edition 4** *(Dami v4 / **Helix v6.0 Locked**)* | **0% Attention · 0% Softmax** differentiable wave-physics + acoustic memory + Origin `'Self'` Bat Sonar CFAR + GPU shader Early-Z/DoF, **10 `ACTIVE_CORE` DNAs** (`DNA Vault 45`) | **8 unified pillars, 3-Seed (`42, 137, 2026`) `3/3` wins, 100% `shuffle(y)` pass**: `97.7%@1.03×` 7-arena routing, `95.3%` 10–12 hop ZS, `91.8%` 6D storm, `100.0%` 1,000-turn 0-BP stream (`5.16 KB`, `1,372.3×` vs Transformer KV), `100.0%` OOD block | **Base Locked 2026-12-10** (`v6.0-locked`), documented in **`paper2/`** |
 
-## The three learners
-| Public name | Body | Working name (in code, records and review files) |
-|---|---|---|
-| **Helix Gold** | GRA — memory parts split by role, plus a self-tuning method layer | Voyager (its session: "Dami") |
-| **Helix Teal** | a small transformer | Pioneer ("Ara") |
-| **Helix Blue** | BatonNet — a brain-principle grid with hippocampus-like memory | New Horizons ("Sia") |
+## The Three Original Learners (Sealed Exams v1–v2)
+| Public name | Body | Working name (in code, records and review files) | Current status |
+|---|---|---|---|
+| **Helix Gold** | Edition 1 GRA → Edition 2–3 Symbolic → Edition 4 Wave-Physics (**Helix v6.0**) | Voyager ("Dami" / 다미) | **Edition 4 v6.0 Locked** (Editions 1–3 archived) |
+| **Helix Teal** | Small transformer (`s1+win2+me`) | Pioneer ("Ara" / 아라) | Paused 2026-11-11 (v3 body frozen) |
+| **Helix Blue** | BatonNet (`sia-conv-v27`) — brain-principle grid + hippocampus | New Horizons ("Sia" / 시아) | Paused 2026-11-11 (v3 body frozen) |
 
-The paper uses the public names. Code comments and research records keep the working names, because the records cite them.
-
-## What is here
+## What Is Here
 | Folder | Contents |
 |---|---|
-| `paper1/` | the paper, its Korean translation, the figures and the script that draws them from recorded results, the review history (three reviews and the change log), and the savepoint records of later sealed editions (`SAVEPOINT_v2.md`) |
-| `exam/`, `exam_spec/`, `exam_dev/` | the shared exam: generator, grader, simple and learned baselines, the specification, the opened editions **v1** (`exam/v1/`: 30 lives, the keys, the manifest, the results, the path check) and **v2** (`exam/v2/`: 30 lives, the keys, the manifest, the results; `exam/v2_shuffle/`: its shuffle edition, 10 lives), and the development editions |
-| `answers/v1/`, `answers/v2/`, `answers/v2_shuffle/` | the graded answer sets of each opened edition: `helix_gold/` (body only), `helix_teal/whole/` and `helix_teal/alone/`, `helix_blue/` |
-| `helix_gold/` | Helix Gold's code, every result file (`*.out`), the pre-registrations and design notes, the research record (`README.md`, numbered findings, in Korean), the ledger (`LEDGER.md`) and the grader's full outputs (`exam_grade_v1/`, `exam_grade_v2/`) |
-| `archive/2026-10-07/` | earlier release-preparation drafts, superseded by paper 1 |
+| **`paper2/`** | **Version 2.0 unified paper** (`PAPER.md`, `PAPER_ko.md`, `README.md`) covering Editions 1–4 (including Dami v2/v3 archival record & Helix v6.0 3-seed lock) and 4 verified dashboards (`figures/fig1–fig4`) |
+| `paper1/` | Archived Paper 1.0 (`PAPER.pdf`, `PAPER.md`, `PAPER_ko.pdf`, `PAPER_ko.md`), figures, review history, and Savepoint v2 (`SAVEPOINT_v2.md`, `SAVEPOINT_v2_ko.md`) |
+| `exam/`, `exam_spec/`, `exam_dev/` | Shared sealed exam generator, grader, baselines, and opened editions **v1** and **v2** (`exam/v1/`, `exam/v2/`, `exam/v2_shuffle/`) with keys |
+| `answers/v1/`, `answers/v2/`, `answers/v2_shuffle/` | Graded answer sets for opened editions v1 and v2 |
+| `helix_gold/` | Edition 1 code, pre-registrations, numbered findings up to 199, ledger, and `exam_grade_v1/` · `exam_grade_v2/` |
+| `archive/2026-10-07/` | Earlier release-preparation drafts, superseded by Paper 1 |
 
-Helix Blue's body is released in the companion repository [`isolesta-hue/paper-brain-inspired-bionet`](https://github.com/isolesta-hue/paper-brain-inspired-bionet). Helix Teal's and Helix Blue's exam runners will be added in a later version. Editions of the exam that have not been opened are not released: their seed phrases do not exist before the opening day.
+Companion repositories:
+- **Helix Blue (BatonNet)**: [`isolesta-hue/paper-brain-inspired-bionet`](https://github.com/isolesta-hue/paper-brain-inspired-bionet) (public)
+- **Editions 2–3 working archive**: `isolesta-hue/recursive-improvement-experiment` (`claude/github-code-file-check-wf2nkg`, commit `9737f84`, private) and `isolesta-hue/shared-curriculum` (sealed exam `v3`/`v4` keys remain sealed per `Q67 (a)`, private)
+- **Edition 4 / Helix v6.0 working codebase**: `isolesta-hue/coord-space-ai` (tag `v6.0-locked` / `0da560c`, private)
 
-## Reproducing
-Environment used: Python 3.11, PyTorch 2.14.0, NumPy 2.4.6, CPU only. Answers and results are identical to the last digit only with every BLAS library on one thread:
-```
-export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
-```
-- **Regenerate edition v1 and check it**: edition v1 was made by the generator gen-v1, which is the code of release v1.0 (git tag `v1.0`; the code here is gen-v2, made for v2). In a checkout of `v1.0`: `python3 -m exam.edition --phrase "아는 것이 힘이다." --lives 30 --out /tmp/v1_check` — every file hash in the new `manifest.json` equals `exam/v1/manifest.json`.
-- **Regenerate edition v2 and check it** (this code): `python3 -m exam.edition --phrase "나는 나로써 나 스스로 나를 증명한다." --lives 30 --out /tmp/v2_check`, then `python3 -m exam.shuffle --edition /tmp/v2_check --out /tmp/v2s_check --lives 10` — every file hash equals `exam/v2/manifest.json` and `exam/v2_shuffle/manifest.json`.
-- **Grade v1**: unpack the answer files (`gunzip -k answers/v1/*/*.jsonl.gz answers/v1/helix_teal/*/*.jsonl.gz`), then `python3 -m exam.grade --edition exam/v1 --report-only exam_spec/report_only_v1.json --answers helix_gold=answers/v1/helix_gold helix_blue=answers/v1/helix_blue helix_teal_whole=answers/v1/helix_teal/whole helix_teal_alone=answers/v1/helix_teal/alone`. `report_only_v1.json` is the list in force when v1 was graded (empty); today's grader with it gives v1's results exactly.
-- **Grade v2**: the command at the end of [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md) (report-only list `exam_spec/report_only.json`: the two solidity lines, decided before v2).
-- **Baselines**: `python3 -m exam.baselines --edition exam/v1 --out DIR` (simple; this code adds S, used from v2) and `python3 -m exam.learned --edition exam/v1 --out DIR` (four learned; about a day on four CPUs). Their answer files are not included; they are regenerated by these commands.
-- **Helix Gold's results**: each finding in `helix_gold/README.md` names its runner (`run_*.py`, usually `python3 run_xxx.py <seeds> [workers]`) and its output file (`*.out`). Run from `helix_gold/`.
+## Reproducing Paper 1.0 (v1 & v2)
+Environment used for Paper 1.0: Python 3.11, PyTorch 2.14.0, NumPy 2.4.6, CPU only, single BLAS thread (`export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1`). Commands for regenerating and grading `exam/v1` and `exam/v2` remain unchanged in [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md) and [`paper1/PAPER.md`](paper1/PAPER.md) (Appendix B). Reproduction commands for Editions 3 and 4 are detailed in [`paper2/PAPER.md`](paper2/PAPER.md) (§8).
 
 ## License
 - Code: MIT ([`LICENSE`](LICENSE)).
-- Text, figures and records (the paper, `*.md`, `*.out`, answer files): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Text, figures and records (papers, `*.md`, `*.out`, answer files): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Authorship and AI use
-The author, isolesta-hue, is the sole human author and is responsible for all content: the research questions, the decisions, the pass lines and every go/no-go. AI systems are not authors. Claude (Anthropic), through Claude Code, designed and wrote the code, ran the experiments, kept the records and drafted the paper under the author's direction — one assistant session per learner, each with its own repository. ChatGPT (OpenAI) and Gemini (Google) were used for idea discussion. Every world, story and test item the learners met was produced by code; no text written by an AI system was used as training material.
+## Authorship and AI Use
+The author, **isolesta-hue**, is the sole human author and is responsible for all content: research questions, core conceptual insights, pass lines, and every go/no-go or Stage-1 promotion decision. AI systems are not authors. **Claude (Anthropic, Claude Code)** implemented and ran Editions 1–3 (`Helix Gold` v1–v3, `Helix Teal`, `Helix Blue`), sealed exams v1–v4, and drafted Paper 1.0 / Savepoint v2. **Gemini / Antigravity (Google)** implemented and ran Edition 4 (`Helix v4 → v5.5 → v6.0` in `coord-space-ai`), executed the 3-seed GPU verifications and null controls, and drafted Paper 2.0 from verified repository records. **ChatGPT (OpenAI)** and **Gemini (Google)** were used for conceptual brainstorming. Every world, story, stream, and benchmark item was generated procedurally by code; no AI-authored prose was used as training material.
 
 ## Citation
-isolesta-hue (2026). *Learning from Its Own Input: A Small Self-Tuning Learner, Its Infant-Inspired Logic, and a Sealed Exam* (Version 1.0). Zenodo. [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254)
-
-See also [`CITATION.cff`](CITATION.cff).
+- **Version 2.0 (2026-12-10)**: isolesta-hue (2026). *From Internal Imitation to Wave-Physics Intelligence: Four Editions of a Non-Attention Self-Improving Learner (Helix / Dami v1–v4)* (Version 2.0). GitHub / Zenodo. See [`CITATION.cff`](CITATION.cff).
+- **Version 1.0 (2026-10-23)**: isolesta-hue (2026). *Learning from Its Own Input: A Small Self-Tuning Learner, Its Infant-Inspired Logic, and a Sealed Exam* (Version 1.0). Zenodo. [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254).

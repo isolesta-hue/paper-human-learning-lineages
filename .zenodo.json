@@ -1,8 +1,8 @@
 {
-  "title": "From Internal Imitation to Wave-Physics Intelligence: Four Editions of a Non-Attention Self-Improving Learner (Helix / Dami v1–v4)",
+  "title": "From Internal Imitation to Wave-Physics Intelligence: Four Editions of a Non-Attention Self-Improving Learner (Helix / Dami v1–v4, v6.0 to Stage 4B)",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>This Version 2.0 release extends Paper 1.0 (Zenodo DOI 10.5281/zenodo.23585254) and Savepoint v2 with the complete four-edition trajectory of the Helix Gold / Dami non-attention learner lineage: Edition 1 (internal imitation, bag-of-moments GRA, honest 0/10 non-transfer on sealed exams v1-v3), Edition 2 (structural redesign passing 10/10 criteria and 27/27 three-layer checks on sealed exam v4), Edition 3 (general symbolic scene-graph logic, 15 definitions & 7 machine-checked axioms, 234-rule schema library, 10/10 on sealed exam v4 without word meanings, 44 procedural Grade-1 worlds across Findings 245-409, and formal archival upon reaching a 96-switch symbolic ceiling), and Edition 4 / Helix v6.0 Base Locked (0% Attention, 0% Softmax differentiable wave-physics architecture with 10 ACTIVE_CORE DNAs in a 45-card Dormant DNA Vault, statistically locked across 8 unified pillars over 3 seeds with 3/3 paired wins and 100% shuffle(y) null-control pass).</p><p>Paper 1.0 and Savepoint v2 remain archived unchanged in paper1/; the new bilingual Version 2.0 paper and 4 verification dashboards are in paper2/. Code: MIT; text, figures and records: CC BY 4.0. AI use (Claude and Gemini/Antigravity) is disclosed transparently in the paper.</p>",
+  "description": "<p>This Version 2.1 release extends Paper 1.0 (Zenodo DOI 10.5281/zenodo.23585254), Savepoint v2, and Version 2.0 with the complete four-edition trajectory of the Helix Gold / Dami non-attention learner lineage through Stage 4B (2026-12-14): Edition 1 (internal imitation, honest 0/10 non-transfer on sealed exams v1-v3), Edition 2 (10/10 criteria and 27/27 three-layer checks on sealed exam v4), Edition 3 (general symbolic scene-graph logic, 409 findings, 10/10 on sealed exam v4 without word meanings, formally archived upon hitting a 96-switch symbolic ceiling), and Edition 4 / Helix v6.0 Base Locked through Stage 4B (0% Attention, 0% Softmax wave-physics locked across 8 pillars over 3 seeds; Stage 1 unified .helixmem chassis; Stage 2 0% Attention free Korean/English generator with 98.9% unseen Korean / 100.0% unseen English; Stage 3A official birth 2026-12-13 and Stage 3B 7-stage curriculum including embodied 3D games, bidirectional ASCII-3D Visual Hull reconstruction, sealed CSAT 12/12 & SAT 12/12, and 0%-retraining wave scaling D=256->512->1024; Stage 4A honest 639-question real public exam baseline at 22.9% forced-choice and 93.4% honest abstention; and Stage 4B autonomous maintenance chassis HelixLivingRuntime + permanently locked 2,632-page Complete Encyclopedia v5 with 65/65 octuple zero forgetting).</p><p>Paper 1.0 and Savepoint v2 remain archived unchanged in paper1/; the updated bilingual Version 2.1 paper and 7 verified figures are in paper2/. Code: MIT; text, figures and records: CC BY 4.0. AI use (Claude and Gemini/Antigravity) is disclosed transparently in the paper.</p>",
   "creators": [
     {
       "name": "isolesta-hue",
@@ -20,7 +20,8 @@
     "radar CFAR",
     "Early-Z shader culling",
     "sealed exam",
+    "zero-retraining scaling",
     "permutation null control"
   ],
-  "version": "2.0"
+  "version": "2.1"
 }

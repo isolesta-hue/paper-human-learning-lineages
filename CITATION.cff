@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
-title: "From Internal Imitation to Wave-Physics Intelligence: Four Editions of a Non-Attention Self-Improving Learner (Helix / Dami v1–v4)"
+title: "From Internal Imitation to Wave-Physics Intelligence: Four Editions of a Non-Attention Self-Improving Learner (Helix / Dami v1–v4, v6.0 to Stage 4B)"
 authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
-version: "2.0"
-# doi: DOI of Version 1.0 (paper1/, preserved unchanged); Version 2.0 receives its own DOI at GitHub release
+version: "2.1"
+# doi: DOI of Version 1.0 (paper1/, preserved unchanged); each GitHub release receives its own DOI
 doi: "10.5281/zenodo.23585254"
-date-released: "2026-12-10"
+date-released: "2026-12-14"
 license: CC-BY-4.0
 repository-code: "https://github.com/isolesta-hue/paper-human-learning-lineages"
 keywords:

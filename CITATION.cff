@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
-title: "Waves Embrace All: Helix — A Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave Architecture for Lifelong Autonomous Learning (Editions 1–4, v6.0 to Step 4)"
+title: "Waves Embrace All: Helix — A Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave Architecture for Lifelong Autonomous Learning (Editions 1–4, v6.0 to Step 5.9)"
 authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
-version: "2.2"
+version: "2.3"
 # doi: DOI of Version 1.0 (paper1/, preserved unchanged); each GitHub release receives its own DOI
 doi: "10.5281/zenodo.23585254"
 date-released: "2026-12-15"
@@ -18,3 +18,6 @@ keywords:
   - wake-sleep program synthesis
   - sealed exam
   - developmental machine learning
+  - coordinate-space geometric reasoning
+  - multimodal sensory-wave cortex
+  - autonomous self-play thought experiments

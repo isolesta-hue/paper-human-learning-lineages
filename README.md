@@ -1,4 +1,4 @@
-# Waves Embrace All — Helix / Dami Non-Attention Wave-Physics AI Papers & Release Files (Version 2.3)
+# Waves Embrace All — Helix / Dami Non-Attention Wave-Physics AI Papers & Release Files (Version 2.4)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23585254.svg)](https://doi.org/10.5281/zenodo.23585254)
 
@@ -6,7 +6,7 @@
 
 This repository publishes the research papers and verification records of an independent research project on non-attention learners that try to improve *how* they learn — tracing four complete architectural editions of the **Helix Gold / Dami** lineage from infant-inspired internal imitation to a locked **0% Attention · 0% Softmax** wave-physics architecture (**Helix v6.0**).
 
-- **Paper 2 (Version 2.3, 2026-12-15 — *Waves Embrace All*: Dami v1–v3 + Helix v6.0 → Step 5.9)**: [`paper2/PAPER.md`](paper2/PAPER.md) · Korean [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · Figures [`paper2/figures/`](paper2/figures/) (`fig1–fig9`)
+- **Paper 2 (Version 2.4, 2026-12-16 — *Waves Embrace All*: Dami v1–v3 + Helix v6.0 → Step 12)**: [`paper2/PAPER.md`](paper2/PAPER.md) · Korean [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · Figures [`paper2/figures/`](paper2/figures/) (`fig1–fig10`)
 - **Paper 1 (Version 1.0, 2026-10-23 — Edition 1 & Sealed Exam v1, archived unchanged)**: [`paper1/PAPER.pdf`](paper1/PAPER.pdf) ([Markdown](paper1/PAPER.md)) · Korean [`paper1/PAPER_ko.pdf`](paper1/PAPER_ko.pdf) ([Markdown](paper1/PAPER_ko.md))
 - **Savepoint v2 (Version 1.1, 2026-11-05 — Sealed Exam v2 addendum)**: [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md) (Korean: [`paper1/SAVEPOINT_v2_ko.md`](paper1/SAVEPOINT_v2_ko.md))
 - **Archived copy and DOI**: Zenodo, [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254) (Version 1.0; each later GitHub release receives its own DOI).
@@ -18,7 +18,7 @@ This repository publishes the research papers and verification records of an ind
 | **Edition 1** *(Helix Gold v1 / Dami v1)* | Internal imitation (memory first, input = answer), bag-of-moments GRA, closed method loop (`+0.050`) | Own world `0.90–1.00`; **Sealed Exams v1 / v2 / v3: `0/10`** (honest non-transfer diagnosed) | Published in **`paper1/`** (`v1.0–v1.1`) |
 | **Edition 2** *(Dami v2, Findings 214–244)* | Shape+instance+position perception, ordered phonological reading, lift-scored books (37 flags) | **Sealed Exam v4: `max 10/10 (27/27)`, `learn 10/10 (27/27)`**, all 7 baselines `0/10`; `0.022` outside hand-built flags | Documented in **`paper2/`** |
 | **Edition 3** *(Dami v3, Findings 245–409)* | Nested 6-space scene graph, 15 defs & 7 machine-checked axioms, 234-rule schema library, Wake-Sleep synthesis | **Sealed Exam v4: `10/10 (24/27)` without word meanings**; 11 withheld physics laws re-synthesized; 44 Grade-1 worlds ~`1.000`; reached 96-switch symbolic ceiling | **Formally archived 2026-12-10** (`9737f84`), recorded in **`paper2/`** |
-| **Edition 4** *(Dami v4 / **Helix v6.0 → Step 5.9**, birth 2026-12-13)* | **0% Attention · 0% Softmax · 0-BP** wave-physics (`10 ACTIVE_CORE`) + `411,620p` disk wave archive `v8` (`533 MB` RAM) + `Q9-Reflect-2x` + **pure coordinate math/science & hole-boxing (`0% eval`)** + **V1/A1/S1 sensory cortex** + **internal Dream-Play Lab** | **v6.0 8 pillars 3-Seed `3/3`** · **`Ep.14` Practice `42.3% (9.02×)` · Blind Sealed `9.7% (1.76×)`** · **Pure geo-math `2,449`-Q `102 O / 1 X (99.0%)` (Blind SAT `27/120`, E2E `28/120 = 9.33×`)** · **3-modal cortex & Dream Lab `6/6` laws · `52/52 PASS`** | **All 4 cognitive axes unified (`2accaee`)**, documented in **`paper2/`** |
+| **Edition 4** *(Dami v4 / **Helix v6.0 → Step 12**, birth 2026-12-13)* | **0% Attention · 0% Softmax · 0-BP** wave-physics (`10 ACTIVE_CORE`) + `411,720p` archive (`37` Tier-1 Lean anchors) + **3-Layer `CoordinateWorldModel (L0→L3)` & `5-Stratum Rule Overlay (S0–S4)`** + **pure coordinate math/science (`0% eval`)** + **V1/A1/S1 cortex** + **Dream-Play Lab** | **v6.0 8 pillars 3-Seed `3/3`** · **Practice SAT Math `75/100 (100.0%)`** · **Cloud Blind `908`-Q 4 records: `Normal 141`, `Pass-0 148`, `Max Honest 165`, `Force 0%A 263 (28.96%)`** · **Pure Geo-Math `28/0 (100.0%)`** · **`105/105 PASS`** | **3-Layer cognitive stack complete (`25ce22e`)**; next: **`0% Attn Signal-Wave JEPA`**, documented in **`paper2/`** |
 
 ## The Three Original Learners (Sealed Exams v1–v2)
 | Public name | Body | Working name (in code, records and review files) | Current status |
@@ -30,7 +30,7 @@ This repository publishes the research papers and verification records of an ind
 ## What Is Here
 | Folder | Contents |
 |---|---|
-| **`paper2/`** | **Version 2.3 unified paper (*Waves Embrace All*)** (`PAPER.md`, `PAPER_ko.md`, `README.md`) covering Editions 1–4 through Step 5.9 (including `411k`-page disk wave archive `v8`, `Ep.14` self-study, zero-calculator pure coordinate-space math/science & hole-boxing, V1/A1/S1 multimodal sensory cortex & YouTube learning, and `D139`-isolated Dream-Play Lab) and 9 verified figures (`figures/fig1–fig9`) |
+| **`paper2/`** | **Version 2.4 unified paper (*Waves Embrace All*)** (`PAPER.md`, `PAPER_ko.md`, `README.md`) covering Editions 1–4 through Step 12 (including `411,720`-page offline wave archive, `37` Tier-1 Lean anchors, YouTube autonomous study 2×2, universal 3-layer `CoordinateWorldModel (L0→L3)` & `5-Stratum Rule Overlay (S0–S4)`, pure coordinate math/science `75/100 [100.0%]`, and Cloud Blind `908`-Q Dual-Mode records `141 / 148 / 165 / 263`) and 10 verified figures (`figures/fig1–fig10`) |
 | `paper1/` | Archived Paper 1.0 (`PAPER.pdf`, `PAPER.md`, `PAPER_ko.pdf`, `PAPER_ko.md`), figures, review history, and Savepoint v2 (`SAVEPOINT_v2.md`, `SAVEPOINT_v2_ko.md`) |
 | `exam/`, `exam_spec/`, `exam_dev/` | Shared sealed exam generator, grader, baselines, and opened editions **v1** and **v2** (`exam/v1/`, `exam/v2/`, `exam/v2_shuffle/`) with keys |
 | `answers/v1/`, `answers/v2/`, `answers/v2_shuffle/` | Graded answer sets for opened editions v1 and v2 |
@@ -40,7 +40,7 @@ This repository publishes the research papers and verification records of an ind
 Companion repositories:
 - **Helix Blue (BatonNet)**: [`isolesta-hue/paper-brain-inspired-bionet`](https://github.com/isolesta-hue/paper-brain-inspired-bionet) (public)
 - **Editions 2–3 working archive**: `isolesta-hue/recursive-improvement-experiment` (`claude/github-code-file-check-wf2nkg`, commit `9737f84`, private) and `isolesta-hue/shared-curriculum` (sealed exam `v3`/`v4` keys remain sealed per `Q67 (a)`, private)
-- **Edition 4 / Helix v6.0 → Step 5.9 working codebase**: `isolesta-hue/coord-space-ai` (tag `v6.0-locked` → commit `2accaee`, private)
+- **Edition 4 / Helix v6.0 → Step 12 working codebase**: `isolesta-hue/coord-space-ai` (tag `v6.0-locked` → commit `25ce22e`, private)
 
 ## Reproducing Paper 1.0 (v1 & v2)
 Environment used for Paper 1.0: Python 3.11, PyTorch 2.14.0, NumPy 2.4.6, CPU only, single BLAS thread (`export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1`). Commands for regenerating and grading `exam/v1` and `exam/v2` remain unchanged in [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md) and [`paper1/PAPER.md`](paper1/PAPER.md) (Appendix B). Reproduction details for Editions 3 and 4 (through Stage 4B) are given in [`paper2/PAPER.md`](paper2/PAPER.md) (§9).
@@ -50,8 +50,8 @@ Environment used for Paper 1.0: Python 3.11, PyTorch 2.14.0, NumPy 2.4.6, CPU on
 - Text, figures and records (papers, `*.md`, `*.out`, answer files): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Authorship and AI Use
-The author, **isolesta-hue**, is the sole human author and is responsible for all content: research questions, core conceptual insights, pass lines, and every go/no-go or Stage-1 promotion decision. AI systems are not authors. **Claude (Anthropic, Claude Code)** implemented and ran Editions 1–3 (`Helix Gold` v1–v3, `Helix Teal`, `Helix Blue`), sealed exams v1–v4, and drafted Paper 1.0 / Savepoint v2. **Gemini / Antigravity (Google)** implemented and ran Edition 4 (`Helix v4 → v6.0 → Step 5.9` in `coord-space-ai`), executed all local/GPU verifications (`52/52 PASS`) and null controls, and drafted Paper 2.0–2.3 from verified repository records. **ChatGPT (OpenAI)** and **Gemini (Google)** were used for conceptual brainstorming. Procedural worlds and sensory benchmarks were generated by seeded code, alongside open-license public datasets under strict `0%` LLM distillation and `0%` blind-sealed leakage rules.
+The author, **isolesta-hue**, is the sole human author and is responsible for all content: research questions, core conceptual insights, pass lines, and every go/no-go or Stage-1 promotion decision. AI systems are not authors. **Claude (Anthropic, Claude Code)** implemented and ran Editions 1–3 (`Helix Gold` v1–v3, `Helix Teal`, `Helix Blue`), sealed exams v1–v4, and drafted Paper 1.0 / Savepoint v2. **Gemini / Antigravity (Google)** implemented and ran Edition 4 (`Helix v4 → v6.0 → Step 12` in `coord-space-ai`), executed all local/cloud verifications (`105/105 PASS`) and null controls, and drafted Paper 2.0–2.4 from verified repository records. **ChatGPT (OpenAI)** and **Gemini (Google)** were used for conceptual brainstorming. Procedural worlds and sensory benchmarks were generated by seeded code, alongside open-license public datasets under strict `0%` LLM distillation and `0%` blind-sealed leakage rules.
 
 ## Citation
-- **Version 2.3 (2026-12-15)**: isolesta-hue (2026). *Waves Embrace All: Helix — A Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave Architecture for Lifelong Autonomous Learning (Editions 1–4, v6.0 → Step 5.9)* (Version 2.3). GitHub / Zenodo. See [`CITATION.cff`](CITATION.cff).
+- **Version 2.4 (2026-12-16)**: isolesta-hue (2026). *Waves Embrace All: Helix — A Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave Architecture for Lifelong Autonomous Learning (Editions 1–4, v6.0 → Step 12)* (Version 2.4). GitHub / Zenodo. See [`CITATION.cff`](CITATION.cff).
 - **Version 1.0 (2026-10-23)**: isolesta-hue (2026). *Learning from Its Own Input: A Small Self-Tuning Learner, Its Infant-Inspired Logic, and a Sealed Exam* (Version 1.0). Zenodo. [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254).

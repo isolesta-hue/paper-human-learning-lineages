@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
-title: "Waves Embrace All: Helix — A Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave Architecture for Lifelong Autonomous Learning (Editions 1–4, v6.0 to Step 5.9)"
+title: "Waves Embrace All: Helix — A Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave Architecture for Lifelong Autonomous Learning (Editions 1–4, v6.0 to Step 12)"
 authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
-version: "2.3"
+version: "2.4"
 # doi: DOI of Version 1.0 (paper1/, preserved unchanged); each GitHub release receives its own DOI
 doi: "10.5281/zenodo.23585254"
-date-released: "2026-12-15"
+date-released: "2026-12-16"
 license: CC-BY-4.0
 repository-code: "https://github.com/isolesta-hue/paper-human-learning-lineages"
 keywords:
@@ -21,3 +21,6 @@ keywords:
   - coordinate-space geometric reasoning
   - multimodal sensory-wave cortex
   - autonomous self-play thought experiments
+  - universal coordinate world model
+  - multi-stratum rule overlay
+  - dual-mode blind evaluation

@@ -1,4 +1,4 @@
-# 파동이야말로 모든 것을 아우른다 — Helix / 다미 0% 어텐션 파동-물리 AI 논문 및 공개 파일 (2.4판)
+# 파동이야말로 모든 것을 아우른다 — Helix / 다미 0% 어텐션 파동-물리 AI 논문 및 공개 파일 (2.5판)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23585254.svg)](https://doi.org/10.5281/zenodo.23585254)
 
@@ -6,7 +6,7 @@
 
 배우는 방식 자체를 스스로 나아지게 하는 **0% 어텐션** 학습자 연구의 논문과 검증 기록을 공개한다. 아기의 내부 따라 하기에서 출발해 기호 기반 범용 로직을 거쳐 **파동-물리 기본 아키텍처(Helix v6.0)**를 고정하기까지 **Helix Gold / 다미 계보의 4개 판본 전체**를 담았다.
 
-- **논문 2 (2.4판, 2026-12-16 — *파동이야말로 모든 것을 아우른다*: 다미 1~3판 + Helix v6.0 → Step 12)**: 한국어 [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · 영어 원문 [`paper2/PAPER.md`](paper2/PAPER.md) · 검증 그림 [`paper2/figures/`](paper2/figures/) (`fig1~fig10`)
+- **논문 2 (2.5판, 2026-12-18 — *파동이야말로 모든 것을 아우른다*: 다미 1~3판 + Helix v6.0 → Step 13 Phase 8 `Wave-JEPA v10.5` · Rust `ABI 8060` · 10대 논리 오류)**: 한국어 [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · 영어 원문 [`paper2/PAPER.md`](paper2/PAPER.md) · 검증 그림 [`paper2/figures/`](paper2/figures/) (`fig1~fig11`)
 - **논문 1 (1.0판, 2026-10-23 — 다미 1판 & 봉인 시험 v1, 원판 보존)**: 한국어 [`paper1/PAPER_ko.pdf`](paper1/PAPER_ko.pdf) ([마크다운](paper1/PAPER_ko.md)) · 영어 [`paper1/PAPER.pdf`](paper1/PAPER.pdf) ([마크다운](paper1/PAPER.md))
 - **세이브 포인트 v2 (1.1판, 2026-11-05 — 봉인 시험 v2 덧붙임)**: [`paper1/SAVEPOINT_v2_ko.md`](paper1/SAVEPOINT_v2_ko.md) (영어: [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md))
 - **보관과 DOI**: Zenodo, [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254) (1.0판; 이후 GitHub 릴리스마다 새 DOI 부여).
@@ -18,7 +18,7 @@
 | **다미 1판** *(Helix Gold v1)* | 내부 모방(입력 = 정답), 순간 주머니 GRA, 닫힌 방법 층(`+0.050`) | 자기 세상 `0.90~1.00`; **봉인 시험 v1·v2·v3: `0/10`** (정직한 비전이 진단) | **`paper1/`** 공개 (`v1.0–v1.1`) |
 | **다미 2판** *(발견 214~244)* | 모양·개체·자리 분리, 순서·받침 음운 읽기, 들어 올림 책(깃발 37) | **봉인 시험 v4: `max 10/10 (27/27)`, `learn 10/10 (27/27)`**, 기준선 7벌 `0/10`; 설계 밖 새 동사 `0.022` | **`paper2/`** 기록 |
 | **다미 3판** *(발견 245~409)* | 6좌표 중첩 장면 그래프, 15정의·7공리, 234규칙 도서관, 깸-잠 프로그램 합성 | **봉인 시험 v4: 낱말 뜻 없이 `10/10 (24/27)`**, 11개 물리 법칙 자가 재합성, 1학년 잣대 44세상 ~`1.000`; 스위치 96개 기호 천장 확인 | **2026-12-10 공식 중단·아카이브** (`9737f84`), **`paper2/`** 기록 |
-| **다미 4판** *(**Helix v6.0 → Step 12**, 탄생일 2026-12-13)* | **0% Attention · 0% Softmax · 0-BP** 파동-물리(`10 ACTIVE_CORE`) + `411,720p` 도서관(`37` Tier-1 Lean 앵커) + **범용 3계층 `CoordinateWorldModel (L0→L3)` & `5계층 규칙 오버레이 (S0~S4)`** + **순수 좌표 수리·과학(`eval 0%`)** + **3감각 피질** + **내면 실험실** | **v6.0 8대 기둥 3-시드 `3/3`** · **Practice SAT Math `75/100 (100.0%)`** · **클라우드 블라인드 `908`문항 4대 신기록: `Normal 141` · `Pass-0 148` · `Max Honest 165` · `Force 0%A 263 (28.96%)`** · **순수 좌표 수학 `28/0 (100.0%)`** · **`105/105 PASS`** | **3계층 범용 인지 완성 (`25ce22e`)**; 차세대 **`0% Attn Signal-Wave JEPA`** 진입, **`paper2/`** 기록 |
+| **다미 4판** *(**Helix v6.0 → Step 13 Phase 8**, 탄생일 2026-12-13)* | **0% Attention · 0% Softmax · 0-BP** 파동-물리(`10 ACTIVE_CORE`) + `411,720p` 도서관(`37` Tier-1 Lean 앵커) + **동결 `Wave-JEPA v8.0→v10.5` (마트료시카 탄력 · 하우스홀더 유니터리 $U^\dagger U=I$ · 저랭크 `R=64` 하이브리드 연역 · `180° ANC`)** + **네이티브 Rust 코어(`ABI 8060`)** + **4층 `128×128` 도트 정비 & `Genie 0-BP`** + **10대 논리 오류 & 소크라테스 대처 엔진** | **v6.0 3-시드 `3/3`** · **블라인드 `908`문항 `Max Force 268/908 (29.52%)` · `Normal 정밀도 42.14%` · `Max Honest 정밀도 36.16%`** · **Rust `ABI 8060` 로컬 `6.37×` / 클라우드 `3.09×` 가속** · **미학습 2-홉 연역 `Max 55.56%` (`v9.0 Std 61.11%`)** · **유니터리 왕복 오차 `5.0×10⁻⁸`** · **10대 논리 오류 `10/10`** · **비시험 `5/5` + 도트 `2/2`** | **Step 13 Phase 8 완성 (`Wave-JEPA v10.5` + Rust `ABI 8060`)**, 비영리 공개 (`CC BY-NC 4.0`), **`paper2/`** 기록 |
 
 ## 세 초기 학습자 (봉인 시험 v1~v2)
 | 공개 이름 | 몸 | 작업 이름 | 현재 상태 |
@@ -30,16 +30,17 @@
 ## 폴더 구성
 | 폴더 | 내용 |
 |---|---|
-| **`paper2/`** | **2.4판 통합 논문 (*파동이야말로 모든 것을 아우른다*)**(`PAPER_ko.md`, `PAPER.md`, `README.md`) — 다미 1~3판 아카이브, Helix v6.0 3-시드 고정, Stage 1~4B, Step 3~5.9, **Step 6~12 Tier-1 37 Lean 앵커·유튜브 2×2·범용 3계층 월드모델 & 5계층 규칙 오버레이·클라우드 908문항 이중 평가 4대 신기록(`141 / 148 / 165 / 263`)** 및 그림 10종(`figures/fig1~fig10`) |
+| **`paper2/`** | **2.5판 통합 논문 (*파동이야말로 모든 것을 아우른다*)**(`PAPER_ko.md`, `PAPER.md`, `README.md`) — 다미 1~3판 아카이브, Helix v6.0 3-시드 고정, Stage 1~Step 12, **Step 13 Phases 1–8 (`Wave-JEPA v7.0→v10.5` 하이브리드 유니터리·네이티브 Rust 코어 `ABI 8051→8060`·4층 `128×128` 도트 정비 & `Genie 0-BP`·10대 논리 오류 소크라테스 엔진·블라인드 `908`문항 `268/908` 및 정직한 반증)** 및 그림 11종(`figures/fig1~fig11`) |
 | `paper1/` | 1.0판 논문 원판(`PAPER_ko.pdf`, `PAPER.pdf`), 그림, 검토 기록, 세이브 포인트 v2(`SAVEPOINT_v2_ko.md`) |
 | `exam/`, `exam_spec/`, `exam_dev/` | 공용 봉인 시험 생성기·채점기·기준선 및 연 판 **v1 · v2**와 열쇠 |
 | `answers/v1/`, `answers/v2/`, `answers/v2_shuffle/` | v1 · v2 채점 답안 |
 | `helix_gold/` | 다미 1판 코드, 발견 1~199 기록, 장부, `exam_grade_v1/` · `exam_grade_v2/` |
 | `archive/2026-10-07/` | 논문 1 이전 공개 준비 초안 |
 
-## 이용 조건
-- 코드: MIT([`LICENSE`](LICENSE)).
-- 글·그림·기록(논문, `*.md`, `*.out`, 답 파일): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko).
+## 이용 조건 (비영리 · 비상업 연구 전용)
+- 코드: **Non-Commercial Research License** ([`LICENSE`](LICENSE)) — 학술·개인 연구·교육 전용, 상업적 이용 금지.
+- 글·그림·기록(논문, `*.md`, `*.out`, 답 파일): **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ko)** (저작자 표시 · 비영리).
+- 사용자 개인 기억 파일(`.helixmem`, 개인 아카이브 `.helixlib`/`.helixdb`, 질문 공책)은 공개 저장소에 절대 포함되지 않으며 영구 비공개로 분리 보관됩니다.
 
 ## 저자와 AI 사용
-저자 **isolesta-hue**가 유일한 사람 저자이며 연구 물음, 핵심 아이디어, 통과선, 모든 승격·중단 결정에 책임을 진다. AI 시스템은 저자가 아니다. **Claude (Anthropic, Claude Code)**가 다미 1~3판, 아라·시아, 봉인 시험 v1~v4 및 논문 1.0·세이브 포인트 v2를 구현·기록했고, **Gemini / Antigravity (Google)**가 다미 4판(`Helix v4→v6.0→Step 12`, `coord-space-ai`)의 구현, 3-시드 GPU 검증, Tier-1 37 Lean 앵커·범용 3계층 월드모델 & 5계층 규칙 오버레이·클라우드 908문항 이중 평가(`105/105 PASS`) 및 논문 2.0~2.4 작성을 수행했다. 아이디어 토론에는 ChatGPT와 Gemini를 활용했으며, 모든 절차적 학습·시험 자료는 결정론적 코드 생성기와 공개 오픈 라이선스 데이터셋으로 제작했다.
+저자 **isolesta-hue**가 유일한 사람 저자이며 연구 물음, 핵심 아이디어, 통과선, 모든 승격·중단 결정에 책임을 진다. AI 시스템은 저자가 아니다. **Claude (Anthropic, Claude Code)**가 다미 1~3판, 아라·시아, 봉인 시험 v1~v4 및 논문 1.0·세이브 포인트 v2를 구현·기록했고, **Gemini / Antigravity (Google)**가 다미 4판(`Helix v4→v6.0→Step 13 Phase 8`, `coord-space-ai`)의 구현, 3-시드 GPU 검증, `Wave-JEPA v7.0→v10.5` 하이브리드 유니터리·네이티브 Rust 코어(`ABI 8060`)·4층 도트 정비 & `Genie 0-BP`·10대 논리 오류 엔진·클라우드 908문항 이중 실증 및 논문 2.0~2.5 작성을 수행했다. 아이디어 토론에는 ChatGPT와 Gemini를 활용했으며, 모든 절차적 학습·시험 자료는 결정론적 코드 생성기와 공개 오픈 라이선스 데이터셋(`0%` LLM 증류 · `0%` 봉인 유출)으로 제작했다.

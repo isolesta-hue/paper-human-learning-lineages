@@ -9,7 +9,7 @@ version: "2.4"
 # doi: DOI of Version 1.0 (paper1/, preserved unchanged); each GitHub release receives its own DOI
 doi: "10.5281/zenodo.23585254"
 date-released: "2026-12-16"
-license: CC-BY-4.0
+license: CC-BY-NC-4.0
 repository-code: "https://github.com/isolesta-hue/paper-human-learning-lineages"
 keywords:
   - non-attention architecture

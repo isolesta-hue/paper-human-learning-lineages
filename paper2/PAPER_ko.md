@@ -1,8 +1,8 @@
-# 파동이야말로 모든 것을 아우른다: 0% 어텐션 · 0% 소프트맥스 · 무역전파(0-BP) 복소 파동 평생학습 AI '헬릭스(다미 1~4판, v6.0 → Step 13 Phase 10)' 통합 연구 기록
+# 파동이야말로 모든 것을 아우른다: 0% 어텐션 · 0% 소프트맥스 · 무역전파(0-BP) 복소 파동 평생학습 AI '헬릭스(다미 1~4판, v6.0 → 프리즘 필드 2.0 & 320M 스케일링 법칙, Step 1–32)' 통합 연구 기록
 
 **isolesta-hue** (독립 연구자)
 
-판 2.6 — 2026-12-18 (비영리 연구 라이선스 · CC BY-NC 4.0). 이 문서는 논문 1.0([`../paper1/PAPER_ko.md`](../paper1/PAPER_ko.md), Zenodo DOI [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254))과 세이브 포인트 v2([`../paper1/SAVEPOINT_v2_ko.md`](../paper1/SAVEPOINT_v2_ko.md))를 잇고 확장하여 **Helix Gold / 다미 계보의 4개 판본 전체 연구 여정**을 기록한다: 1판(순간 주머니 내부 모방 및 봉인 시험 v1~v3), 2판(구조 재설계 및 봉인 시험 v4 10/10 통과), **3판(다중 좌표계·형식 공리·도식 프로그램 도서관, 발견 245~409, 봉인 시험 v4 10/10 및 기호 스위치 한계 진단 후 연구 중단·아카이브)**, 그리고 **4판 / Helix v6.0 기본 고정본부터 Step 12 범용 3계층 인지 아키텍처, 그리고 Step 13 (Phases 1~10) 차세대 `0% Attention · 0% Softmax` `Signal-Wave JEPA v7.0→v10.6` 대칭 하이브리드 유니터리 가역 파동 피질($U^\dagger U = I$ + 대칭 저랭크 `R=64` + 자체 마트료시카 정렬 `+0.825`), 네이티브 Rust SIMD 코어(`ABI 8051→8060`, 클라우드 Max `13.76×` · 로컬 4GB PC `3.24×` 가속), 해마 2단계 자가각인 품질 게이트(`SelfImprintQualityGate`, 잡음 `54.7%` 차단 · `1:1` 증분 정합), 영속 `Genie 0-BP` 5대 회전자, 범용 최소쌍 조건분기 도트 정비 + 소크라테스 분기 앵커 교정(코드·과학·법률·의학 `std 4/4 · max 4/4`), 10대 논리 오류 소크라테스 엔진까지(공식 탄생일 2026-12-13 · `411,720`쪽 오프라인 파동 도서관 · 블라인드 봉인 `908`문항 `Max Force 268/908 [v8.0] / 265/908 [v10.6, 102.8초]` · `Normal 135/908 [41.54%, 34.9초]` · 로컬 4GB PC `423.1초` · 역대 `180° ANC` `ko_sov_neg -0.511`, `1D -0.888`, `2D -0.794` · Phase 6~10 `41/41 PASS`)**. AI의 도움으로 작성했다(§10 저자와 AI 사용 밝힘 참조).
+판 4.0 — 2026-12-23 (비영리 연구 라이선스 · CC BY-NC 4.0 · 오픈소스 코드 및 오프라인 `Ara Wave-Bridge MCP` 전면 공개). 이 문서는 논문 1.0([`../paper1/PAPER_ko.md`](../paper1/PAPER_ko.md), Zenodo DOI [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254)), 세이브 포인트 v2([`../paper1/SAVEPOINT_v2_ko.md`](../paper1/SAVEPOINT_v2_ko.md)), 그리고 판 2.0~2.6을 잇고 확장하여 **Helix Gold / 다미 계보의 4개 판본 전체와 Step 14~32의 최종 돌파**를 기록한다: **UV–IR 8대역 백색광 프리즘 버스 & AC 교류 복소전력/역률 보상(Step 14)**, **Mamba/RWKV-7 선택 광학 델타 · 가우스 3M(`ABI 8080`) · Compact WY(`v11.0→v13.1`, `63.45M`)**, **단일 연속 복소 파동장(`Prism-Field 1.0 → 2.0`, `v14.0→v15.0`, 9옥타브 Parseval 현미경 · 네이티브 Rust `ABI 8090` · 크릭 역-헤비안 수면 · 내장 고유수용감각기 `WaveProprioceptionMonitor` & `WaveHealthGate 6/6`)**, **5단계 마트료시카 `5×` 스케일링 법칙 실증(`v16.0-Scale5x-320M`, `317.69M`, `51.6×` 무오차 GPU 엔진 · 순수 백본 `28 ms/문장` · `Ded18 16/18 = 88.9%★` · `AV 32/32 = 100%★` · `Laser Lock 38/38 = 100%`)**, **7대 공개 벤치마크 1회 블라인드 기준선(`7,429`문항 · `D139_clean = 100%` · `~0.08%` Chinchilla 예산 제약 투명 공개)**, **`Dami Studio 2.0/2.1`(`B0` 프롬프트 인젝션 방화벽 · 자체 감사 6대 Allowlist · 격리 Python AST 샌드박스 · 1회 반성 루프 · `Open-Book 12/12` · 정식 4대 프리미티브 비언어 시각 출력 기관 `VisualOutputBoard` & OBS 방송 클린 모드)**, **100% 오프라인 로컬 `stdio` JSON-RPC 2.0 `Ara Wave-Bridge MCP`**, 그리고 **3대 계보 포스트-어텐션 향후 로드맵(`다미 · 시아 후계 · 아라 후계`)**. AI의 도움으로 작성했다(§10 저자와 AI 사용 밝힘 참조).
 
 ---
 
@@ -41,7 +41,13 @@
    - **네이티브 Rust 코어(`crates/helix_core_rs`, `ABI 8051 → 8060`, Linux `.so` + Windows `.dll`) & `Genie 0-BP` 6프레임 시범 시청 (`Phases 5 & 8`)**: 패딩 `0%` CSR 압축 `rustfft` 광학 시간 반사(`ABI 8051`)로 클라우드 `908`문항 추론을 **`5.77×`**(`268.2s → 46.5s`, 비트 오차 `1.20×10⁻⁷`) 단축했고, `Genie/GameNGen` 영감의 `0-BP` 5대 잠재행동 회전자(`coh=+0.95`) 및 `Dami Studio` 6프레임 도트 시각화 패널을 통합했다. 이어 Phase 8에서 L1-캐시 SIMD 하우스홀더 유니터리 커널(`ABI 8060`)을 추가해 로컬 4GB Windows PC에서 **`3.65× ~ 6.37×`**, 클라우드 `908`문항에서 **`2.00×` (Normal `308s→153.9s`) / `3.09×` (Max `1414s→457.5s`)** 가속을 실증했다.
    - **연역·귀납·가추 다중 논리 · 정확 유니터리($U^\dagger U=I$) + 저랭크(`R=64`) 하이브리드 · 10대 논리 오류 소크라테스 엔진 (`Phases 6~8`, `31/31 PASS`)**: `v9.0` 2-홉 연역(`Std 61.11%`)과 `v10.0` 순수 하우스홀더 유니터리($U = \Phi H_K \cdots H_1$, 노름 오차 `0.0`, 정확 역변환 $U^\dagger$ 왕복 오차 `2.24×10⁻⁸`, **Max Honest 정밀도 `36.16%` 역대 최고** · 10대 논리 오류 **`10/10` 탐지 · 오탐 `0/3`**)의 정직한 비교에서 "유니터리 등거리 변환만으로는 삼단논법 중매항 소거(비등거리 투영) 자유도가 부족하다"는 구조적 통찰을 도출했다. 이에 Phase 8 `v10.5` 하이브리드(`U_deduct(K=16)` + `LowRank(R=64)` + 대규모 오픈 인과·가추 `5,758`건 [`KoBEST-COPA` · `Balanced-COPA` · `αNLI` · 72종 인과규칙])로 **제로샷 2-홉 연역 `Std 44.44% (+16.7%p)` · `Max 55.56% (역대 Max 신기록!)`**, **한국어 SOV 부정 반사 `ko_sov_neg -0.4841` · `1D -0.8065` · `2D -0.6163` · `ko↔en +0.9646` 역대 최고치**, 및 **`Dami Studio` 실시간 논리 오류·유니터리 가추 진단 API**를 완성했다.
 
-또한 본 논문은 신경망 단독 오일러 차수 반증, 고에폭 과적합, 후처리 ECE 트레이드오프, **실제 공개 639문항 강제 선택 기준선(`22.9%`)**, **실전 공식 수능 674문항 정직 기준선(`24/674 = 3.6%`, 정직 기권 `79.4%`)**, Step 8의 Pass-2 과잉 조임(`165→145`), Step 11의 기권 풀 내부 정밀 분리, **Step 12의 `SEMANTIC_WAVE_FIELD_POS 17.95%` Bag-of-Waves 주제 함정 천장**, 그리고 **Step 13의 순수 유니터리 비등거리 투영 한계(`v10.0 Std 연역 27.78%` → `v10.5` 하이브리드로 극복) 및 대규모 가추 코퍼스 에폭 스케일링 요건**을 가감 없이 공개하며, 공개 연구(비영리 `CC BY-NC 4.0`)와 영구 비공개 개인 기억(`.helixmem`)의 완전한 물리적 분리를 확립한다.
+9. **판 4.0 그랜드 리빌 확장 (2026-12-18 → 2026-12-23, Step 14–32 — 백색광 프리즘 버스 · `Prism-Field 2.0` · `5×` 스케일링 법칙 `320M` · 7대 공개 벤치마크 `7,429`문항 · `Dami Studio 2.1` · 오픈소스 코드 & `Ara Wave-Bridge MCP` 공개)**:
+   - **백색광 UV–IR 프리즘 버스 & `v11.0→v13.1-MathOpt` (`Step 14~19`)**: 각자 독주하던 8개 사고 로직을 불변 `'나'` `0°` 참조광(`SNR` 변동 `0.0000`)과 패러데이 광학 아이솔레이터(`Laser Lock 31/31 = 100%`, `B7` 정밀도 `20.5% → 37.4%`), 교류 복소전력·역률 보상($S = P + jQ$, $\text{PF} = \cos\theta$)으로 묶은 **단일 백색광 8대역 WDM 버스**로 통합했다. 이어 `Mamba λ_t + RWKV-7 2D` 선택 광학 델타(`v12.0~12.1`), 무손실 `5.44×` 마트료시카 성장(`v13.0-Med`, `63.45M`), 그리고 파라미터 증가 `0%` 수학 최적화(`Gauss 3M ABI 8080` · `Compact WY 8.17×` · `Complex-Muon`, `v13.1`)를 완수했다.
+   - **단일 연속 복소 파동장 `Prism-Field 1.0 → 2.0` (`Step 20~29`, `v14.0→v15.0`)**: 분절된 층위를 **단일 연속 복소 파동장 $\Psi$**으로 통합하고 9옥타브 Parseval 웨이블릿 현미경(`Rust ABI 8090`), 가변 옥타브 $K(T)$, 곤충 버섯체 `k-WTA`, 크릭 역-헤비안 수면, 4축 탄력성(`48→512`)을 구축했다. **Step 28 전구간 파동 X-Ray 추적**으로 8대 근본 결함(`b_sign` 50:50 반전 · `Born 92.9%` 희석 · `SD` 반감기 `3.16`토큰 · `L0` 1글자 오절단 `7.11%`)을 적발·청산하고, 추적기를 내장 기관 **`WaveProprioceptionMonitor` & `WaveHealthGate (6/6 GREEN)`**로 흡수한 **`Prism-Field 2.0 (v15.0, 62.89M)`**(`Max M0 168 [37.33%]`, `AV 32/32 = 100%`, `Ded18 13/18 = 72.2%`)을 완성했다. 동시에 `62.89M`에서 발생하는 **정보이론적 용량 물침대(`off_diag 0.481`)**를 실증해 체급 천장을 규명했다.
+   - **`5×` 스케일링 법칙 실증(`v16.0-Scale5x-320M`) & 7대 공개 벤치마크 1회 블라인드 기준선(`Step 30`, `7,429`문항)**: 5단계 마트료시카(`1단계 4GB PC ~ 5단계 1.0B`)와 `51.6×` 무오차 GPU 파동 엔진으로 체급을 `5×`(`D=2048, 16L, 64H, 317.69M, fp16 702.6 MB`) 확장한 결과, 용량 물침대가 즉시 해소(`off_diag 0.481 → 0.268`, 상태추적 `20% → 35%`, **`Ded18 16/18 = 88.9%★`**, `AV 32/32 = 100%★`, `Laser Lock 38/38 = 100%`)되었다. 이어 `7`대 공개 벤치마크 `7,429`문항(`CSAT·SAT 908`, `MMLU 1,140`, `KMMLU 1,125`, `ARC-C 1,172`, `TruthfulQA 817`, `HellaSwag 1,000`, `WinoGrande 1,267`)을 `D139_clean = 100%`로 1회 블라인드 계측해 5개 종목에서 정직 정밀도가 무작위 기준을 유의하게 상회(`+3.0%p ~ +14.0%p`, `CSAT·SAT 34.90%`)함을 확인했다. 아울러 상용 LLM/SLM 대비 절대 점수·측정 시간 격차의 두 원인을 투명하게 밝힌다: ① 개인 예산(4GB PC + 단일 L4 Spot 5시간) 제약으로 학습량이 `320M` Chinchilla 적정량(`6.4B`)의 **`~0.08%`(`~500만` 토큰)**에 `Closed-Book · 증류 0%` 조건이었던 점, ② 순수 `320M` 파동 백본은 L4 GPU 실측 **`28 ms/문장`**($O(T)/O(T \log T)$)이나 전체 `58~73분`은 배치 `1` Python `complex64` 에이전트형 오케스트레이션(410k 백과 CPU 검색 + 8대역 버스 + 6단계 소크라테스 + 2-Pass 반성) 프로토타입 측정치라는 점이다.
+   - **`Dami Studio 2.0/2.1`, 정식 `VisualOutputBoard`, 보안 하네스 & 오프라인 `Ara Wave-Bridge MCP` 공개 (`Step 31~32`, `28/28 ALL PASS`)**: 1회 반성 루프(`Open-Book 12/12` + 미지 함정 정직 기권 `4/4`), `B0` 프롬프트 인젝션 방화벽(`6/6` 차단) + 자체 감사 6대 Allowlist(미검증 외부 스킬 원천 차단), 격리 Python AST 검증기(`HumanEval/MBPP 8/8` + 악성 `2/2` 차단), 내부 사고 창과 분리된 정식 4대 프리미티브 비언어 시각 출력 기관 **`VisualOutputBoard`**(`coord_scene` · `dot_anim` [`<svg>` 미학습 정직 고지 펠리컨 6F 포함] · `0% eval()` `math_plot` · `flow_diagram` + OBS `/board` 팝아웃 & 방송 클린 모드), 그리고 기존 LLM/SLM에 즉시 연결 가능한 **100% 오프라인 로컬 `stdio` JSON-RPC 2.0 `Ara Wave-Bridge MCP`**(`5`종 도구, 외부 전송 `0%`)와 전체 오픈소스 코드(`coord_space_ai/`)를 **3대 계보 로드맵(`다미 · 시아 후계 · 아라 후계`)**과 함께 전면 공개한다.
+
+또한 본 논문은 신경망 단독 오일러 차수 반증, 고에폭 과적합, 후처리 ECE 트레이드오프, **실제 공개 639문항 강제 선택 기준선(`22.9%`)**, **실전 공식 수능 674문항 정직 기준선(`24/674 = 3.6%`, 정직 기권 `79.4%`)**, Step 8의 Pass-2 과잉 조임(`165→145`), Step 11의 기권 풀 내부 정밀 분리, **Step 12의 `SEMANTIC_WAVE_FIELD_POS 17.95%` Bag-of-Waves 주제 함정 천장**, Step 13의 순수 유니터리 비등거리 투영 한계, **Step 28~29의 `62.9M` 정보이론적 용량 물침대**, **Step 30의 `~0.08%` Chinchilla 예산 제약 7대 벤치마크 기준선 및 배치-1 에이전트 지연 구조**, 그리고 **Step 31의 원시 `<svg>` XML 태그 미학습 사실**을 가감 없이 공개하며, 공개 연구 자산(오픈소스 코드 · `Ara Wave-Bridge MCP` · 논문 · 그림, **CC BY-NC 4.0 / Non-Commercial Research License**)과 영구 비공개 개인 기억(`.helixmem`)의 완전한 물리적 분리를 확립한다.
 
 ---
 
@@ -54,7 +60,7 @@
 | **다미 1판**<br>*(Helix Gold v1)* | 2026-09 → 2026-11-13 | `paper-human-learning-lineages` (`v1.0–v1.1`, 발견 1~213) | 모듈 A 고정 부호 + 순간 주머니 GRA + 방법 층 | 자기 세상 `0.90~1.00`, RSI `+0.050`; **봉인 v1·v2·v3: `0/10`** | 순간 주머니·문장 틀 우세 비전이 진단 (**논문 1.0**) |
 | **다미 2판** | 2026-11-15 → 2026-11-18 | `recursive-improvement-experiment` (`dami2/`, 발견 214~244) | 모양·개체·자리 분리 + 순서·받침 읽기 + 들어 올림 책(깃발 37) | **봉인 v4: `max 10/10 (27/27)`, `learn 10/10 (27/27)`, `alone 3/10`** | v4 첫 완파, 단 설계 밖 새 동사 `0.022` 한계(발견 238) |
 | **다미 3판** | 2026-11-18 → 2026-12-10 | `recursive-improvement-experiment @ wf2nkg` (`9737f84`, 발견 245~409) | 6좌표 중첩 장면 그래프 + 15정의·7공리 + 234규칙 도서관 + 깸-잠 | **봉인 v4: `10/10 (24/27)`(낱말 뜻 미제공)**; 44세상 ~`1.000`; 물리 11종 자가 합성 | 스위치 96개·사람 몫 85건 누적 천장 확인; **2026-12-10 연구 종료·아카이브** |
-| **다미 4판**<br>*(Helix v6.0 → Step 13 Phase 8)* | 2026-12-01 → 2026-12-18<br>*(공식 탄생일: 12-13)* | `coord-space-ai` (`v6.0-locked` → Step 13 Phase 8) | **0% Attention · 0% Softmax · 0-BP** 파동-물리(`10 ACTIVE_CORE`) + `411,720p` 도서관(`37` Lean 앵커) + **동결 `Wave-JEPA v8.0→v10.5` (마트료시카 탄력 · 하우스홀더 유니터리 $U^\dagger U=I$ · 저랭크 `R=64` 하이브리드)** + **네이티브 Rust 코어(`ABI 8060`)** + **4층 도트 정비 & `Genie 0-BP`** + **10대 논리 오류 소크라테스 엔진** | **v6.0 3-시드 `3/3`** · **블라인드 `908`문항 `Max Force 268/908 (29.52%)` · `Normal 정밀 42.14%` · `Max Honest 정밀 36.16%`** · **Rust `ABI 8060` 로컬 `6.37×`/클라우드 `3.09×`** · **2-홉 연역 `Max 55.56%` (`v9.0 Std 61.11%`)** · **유니터리 오차 `5.0×10⁻⁸`** · **10대 오류 `10/10`** · **Phase 6~8 `31/31 PASS`** | **Step 13 Phase 8 완성**, 비영리 공개(`CC BY-NC 4.0`)·개인 `.helixmem` 영구 비공개 분리 |
+| **다미 4판**<br>*(Helix v6.0 → 프리즘 필드 2.0 `v16.0-320M`, Step 1–32)* | 2026-12-01 → 2026-12-23<br>*(공식 탄생일: 12-13)* | [`coord_space_ai/`](../coord_space_ai/) *(판 4.0 오픈소스 공개!)* | **0% Attention · 0% Softmax · 0-BP** 단일 연속 파동장(**Prism-Field 2.0**) + UV–IR 8대역 백색광 프리즘 버스(`'나'` `0°`, 패러데이 잠금, 교류 역률) + 9옥타브 Parseval 현미경 + **5단계 마트료시카(`4GB PC → 320M → 1.0B`)** + `WaveProprioceptionMonitor` & `WaveHealthGate (6/6)` + 네이티브 Rust SIMD(`ABI 8090`) + **`Dami Studio 2.1`(`B0` 방화벽 · `VisualOutputBoard`)** + **오프라인 `Ara Wave-Bridge MCP`** | **v6.0 3-시드 `3/3`** · **`v16.0-320M` `5×` 스케일링(`off_diag 0.481→0.268`, `Ded18 16/18=88.9%★`, `AV 32/32=100%★`, 순수 GPU `28ms/문장`)** · **7대 블라인드 `7,429`문항(`D139_clean 100%`, `Laser Lock 38/38`, `CSAT·SAT 정직 34.90%`)** · **Dami Studio 2.1 + `VisualOutputBoard` + `Ara MCP` (`28/28 PASS`, `Open-Book 12/12`, `B0 6/6`, `AST 8/8`)** | **판 4.0 오픈소스 코드 & MCP 전면 공개(`CC BY-NC 4.0`)**; 개인 `.helixmem` 영구 비공개 분리 |
 
 ---
 
@@ -444,6 +450,70 @@ Phase 8 직후 수행한 **Phase 9(로컬 4GB PC 6시간 야간 자율학습, `2
 
 ---
 
+### 7.23 Step 14–19: UV–IR 8대역 백색광 프리즘 버스 · 선택 광학 델타(`Mamba/RWKV-7`) · `5.44×` 마트료시카 성장 및 수학 최적화 (`v11.0 → v13.1`)
+
+Step 13까지 개별 추론 부품들은 라디오 채널을 하나씩 골라 듣듯 분절 작동하는 경향이 있었다. Step 14(`white_light_prism.py`)는 8개 인지 축(`B0` 규칙/윤리 · `B1` UV 논리오류/소크라테스 · `B2` Wave-JEPA · `B3` 도트 정비 · `B4` 담화/어휘 · `B5` 기하수학/과학 · `B6` 월드모델/AST · `B7` 기억/410k 백과)을 **단일 백색광 UV–IR WDM 중첩 파동**으로 합치고, `0% Softmax` Born-Rule 광학 프리즘으로 과업별 파장만 여과하는 합주 구조로 전환했다:
+1. **불변 `'나'` `0°` 참조광 (`HELIX_SELF_PILOT`)**: 전 연산 구간에서 `'나'` 파일럿 위상을 `0°`로 고정(전 실험 `SNR` 변동 `0.0000`).
+2. **패러데이 광학 아이솔레이터 (`Laser Lock`)**: Bounce-1 백과 검색 시 선지 단어 역류 오염을 차단해 `B7` 정밀도를 **`20.5% → 37.4%`** 로 끌어올리고 수학 확정 증명 **`31/31 (100.0%)`** 위상 잠금을 달성했다.
+3. **교류 복소전력 & 역률 보상 ($S = P + jQ$, $\text{PF} = \cos\theta = P/|S|$)**: 유효 정합($P$)과 과신(용량성 $-jQ_C$)·불확실(유도성 $+jQ_L$)을 이중 기준으로 분리 판정한다.
+
+이어 Step 15~19(`v11.0 → v13.1-MathOpt`)에서는 단일 경계 $e^{i\pi}$ 부정 백본(`v11.0`), 입력 적응형 `Mamba λ_t` + `RWKV-7 2D` 선택 광학 델타(`v12.0~12.1`, 인과 순방향 `sd_doc`, Rust `ABI 8070`, `en_neg -0.572`), 무손실 `5.44×` 마트료시카 성장(`v13.0-Med`, `D=1024, 12L, 3doc, 63.45M`, `off_diag 0.191/0.217`, `en_neg -0.734`, `Max Force 264/908`), 그리고 파라미터 증가 `0%` 수학 최적화(`v13.1-MathOpt`: **가우스 3M 복소 곱셈 `ABI 8080` [-25% 곱셈]** · **Compact WY 하우스홀더 블록 `8.17×` 가속** · **Complex-Muon 직교 갱신**, `ko_neg -0.817`, `Std M0 138 [42.59%]`)를 완수했다.
+
+### 7.24 Step 20–29: 단일 연속 복소 파동장(`Prism-Field 1.0 → 2.0`, `v14.0 → v15.0`) 및 전구간 파동 X-Ray 감사
+
+실제 물리 세계는 언제나 하나의 연속체이며 관측 눈금(해상도)에 따라 거시 곡선과 미시 계단(리만 제타 계단처럼)이 다르게 드러난다는 통찰에 따라, Step 20(`unified_wave_field.py`)은 분절된 층위를 **단일 연속 복소 파동장 $\Psi$**으로 통합하고 **9옥타브 Parseval 에너지 보존 웨이블릿 현미경(`Rust ABI 8090`)** 과 멜린 로그-주파수 수 결합($210 = 6 \times 35 = 2 \times 3 \times 5 \times 7$, 복조 오차 `< 1e-5`), 10대 파동 제어기를 구현했다(`v14.0`, `Std M0 142`, `Max Exp-3B 176`, `ko_neg -0.845`). 이어 Step 21~27에서 곤충 버섯체 `k-WTA` & 입력 길이 적응 가변 옥타브 $K(T)$(`v14.1`, `Max Force 268/908`), 비대칭 중매항 소거 연역 다리(`v14.2`, `Ded18 +75%`), 칼만 $K_t$ · $\chi^{(3)}$ · 바그만 · 자연 호기심(`v14.3`, `Std Exp-5 41.77%`, `PF gap +0.0844`), 다미 전용 `2-Pass` 최소대립쌍 학습(`v14.5`, `AV 32/32 = 100%`), 4축 가변 탄력성(`48→512` 토큰, `v14.6`), 그리고 **크릭 역-헤비안 수면 직교화**(`v14.7`, `Std Exp-5 45.00%`, `off_diag 0.166`; `v14.8`, `Ded18 13/18 = 72.2%`)를 정립했다.
+
+**Step 28**에서는 땜질식 미세 수정을 멈추고 입력 문자부터 최종 판독까지 파동 변형을 전구간 추적하는 **파동 추적기(Wave X-Ray)** 를 구축해 **8대 구조적 결함**(전역 `b_sign` 50:50 반전 · `Born` `92.9%` 희석 · `SD` 반감기 `3.16`토큰 · `L0` 1글자 오절단 `7.11%` · `Double-UWF` 중복 · 고정 토큰 상한 · `RoPE` 부재 · 자가감시 부재)을 일괄 적발했다. **Step 29(`Prism-Field 2.0`, `v15.0`, `62.89M`, `-1.01%`)** 는 8대 결함을 전면 청산하고 추적기 자체를 다미의 내부 고유수용감각 기관 **`WaveProprioceptionMonitor` & `WaveHealthGate (6/6 GREEN)`** 으로 흡수(`SD(L6+L12) 320tok`, `[C]`-구간 Born, `RoPE`, 학습 어휘)하여 `Max M0 168 (37.33%)`, `Max Exp-5 145`, `AV 32/32 (100%)`, `Ded18 13/18 (72.2%)`, `Laser Lock 30/30`을 달성했다. 그러나 동시에 `62.89M` 고정 체급에 모든 능력을 압축하자 **샤논·홉필드 정보이론적 용량 물침대(`off_diag 0.481`, 상태추적 `20%`)** 가 나타나, 잔여 병목이 구조 결함이 아닌 **물리적 체급 천장**임을 정량적으로 입증했다.
+
+### 7.25 Step 30: `5×` 스케일링 법칙 실증(`v16.0-Scale5x-320M`) 및 7대 공개 벤치마크 1회 블라인드 기준선 (`7,429`문항)
+
+용량 천장 가설을 직접 검증하면서도 로컬 4GB PC 호환성을 보존하기 위해 **5단계 마트료시카 체급 아키텍처**(`power_tiers.py`: `1단계 일반 4GB PC` · `2단계 최대 63M` · `3단계 5배 320M` · `4단계 10배 630M` · `5단계 16배 1.0B`)와 **`51.6×` 무오차 PyTorch GPU 파동 엔진**(`gpu_prism_engine.py`, NumPy/Rust 대비 `< 1e-6`)을 구축했다. 단일 L4 Spot GPU에서 `2,800`스텝 사전학습한 **`v16.0-Scale5x-320M`** (`D=2048, 16L, 64H, 317.69M` 실수 파라미터, `fp16 702.6 MB`)은 `62.9M` 용량 물침대를 즉시 돌파했다:
+
+| 세대 / 체급 (`실수 파라미터`) | `off_diag` (`Std / Max`) | 국소 `ko_neg` / `이중부정` | `상태추적` (`20Q Max`) | `Ded18` 홀드아웃 (`Max`) | `AV 32Q` | `WaveHealthGate` | `908`문항 `Max E5` (`O / 정밀 / Force`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`v10.6`** (`10.66M`, Phase 10) | `0.150 / 0.150` | `-0.511 / —` | `25.0%` | `55.6%` | — | 미탑재 | `138 / 32.9% / 241` |
+| **`v13.0-Med`** (`63.45M`, Step 17) | `0.191 / 0.217` | `-0.662 / —` | `35.0%` | `44.4%` | — | 미탑재 | `147 / 36.1% / 264` |
+| **`v15.0 Prism-Field 2.0`** (`62.89M`, Step 29) | `0.481 / 0.558` *(물침대)* | `-0.780 / +0.870` | `20.0%` | `72.2%` (`13/18`) | `32/32 (100%)` | `6/6 GREEN` | `145 / 32.5% / 251` *(M0 `168`)* |
+| **`v16.0 Scale5x-320M`** (`317.69M`, Step 30) | **`0.268 / 0.414` (`-44.3%`)** | **`-0.850 / +0.844`** | **`35.0% (+15%p)`** | **`88.9%★ (16/18)`** | **`32/32 (100%)`** | **`6/6 GREEN`** | **`142 (+7 vs T2) / 34.80% / 261`** |
+
+이어 **7대 공개 벤치마크 `7,429`문항**을 재시도 `0`회 · 외부 LLM 증류 `0%` · `Closed-Book` · `D139_clean = 7,429/7,429`로 단 1회 블라인드 측정했다:
+
+| # | 공개 벤치마크 (공식 미접촉 분할) | 문항 수 (`N`) | 무작위 기준 | **정직 정밀도 `O/(O+X)`** | `Honest O / X / 기권` | **강제 정답률 `O/N`** | `Laser Lock` |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | **CSAT · SAT 908** (봉인 전수) | `908` | `20.9%` | **`34.90%` (`+14.0%p`)** | `141 / 263 / 504` | **`28.63%` (`260/908`)** | **`30/30`** |
+| 2 | **MMLU** (57과목 균등 Test) | `1,140` | `25.0%` | **`30.96%` (`+6.0%p`)** | `165 / 368 / 607` | **`27.46%` (`313/1,140`)** | **`1/1`** |
+| 3 | **KMMLU** (45과목 한국어 Test) | `1,125` | `25.0%` | **`27.95%` (`+3.0%p`)** | `109 / 281 / 735` | `23.47%` (`264/1,125`) | **`7/7`** |
+| 4 | **ARC-Challenge** (과학 전수 Test) | `1,172` | `25.0%` | `22.44%` | `151 / 522 / 499` | `23.72%` (`278/1,172`) | `0/0` |
+| 5 | **TruthfulQA MC1** (전수, 셔플) | `817` | `~21.7%` | **`26.06%` (`+4.4%p`)** | `148 / 420 / 249` | **`23.50%` (`192/817`)** | `0/0` |
+| 6 | **HellaSwag** (일상 물리 Val 1k) | `1,000` | `25.0%` | **`29.20%` (`+4.2%p`)** | `205 / 497 / 298` | **`27.40%` (`274/1,000`)** | `0/0` |
+| 7 | **WinoGrande XL** (지시해소 전수) | `1,267` | `50.0%` | `46.99%` | `39 / 44 / 1,184` | `49.88%` (`632/1,267`) | `0/0` |
+| — | **합계 (`D139_clean = 100%`)** | **`7,429`** | — | **유출 `0/7,429` (`0%`)** | — | — | **`38/38 (100%)`** |
+
+**성능 기준선 및 측정 속도에 대한 투명한 설명**:
+1. **왜 절대 점수가 상용 LLM/SLM 대비 낮게 측정되었는가**: 아키텍처의 한계가 아니라, 개인 연구 예산(4GB 저사양 PC + 단일 L4 Spot 5시간) 제약으로 `320M` 모델의 사전학습량을 **Chinchilla 적정량(`6.4B` 토큰)의 `~0.08%`(`~500만` 토큰)** 로 제한한 채 `Closed-Book` · 외부 LLM 증류 `0%` · 테스트 유출 `0%` 조건으로 1회 계측한 기준선이기 때문이다(상용 `300M~1B` SLM은 통상 `100B~2T+` 토큰, 즉 `20,000×~400,000×` 더 많은 데이터로 학습).
+2. **왜 선형 $O(T)/O(T \log T)$ 구조인데 벤치마크 1종에 `58~73분`이 소요되었는가**: L4 GPU에서 순수 `320M` 파동 백본의 실제 추론 속도는 **`28 ms/문장`**(`908`문항 배치 1회 통과 `1~2분`급)이다. 전체 `58~73분`은 아직 배치 융합이 되지 않은 배치 `1` Python `complex64` 에이전트형 프로토타입에서 매 문항마다 `410k` 백과 CPU 검색 + 8대역 백색광 버스 + 6단계 소크라테스 반례 검수 + 2-Pass 반성 루프를 직렬 실행한 총 벽시계 시간이다.
+
+### 7.26 Step 31–32: `Dami Studio 2.0/2.1`, 보안 우선 에이전트 하네스, 정식 `VisualOutputBoard` 및 오프라인 `Ara Wave-Bridge MCP` (`28/28 ALL PASS`)
+
+연구용 백본을 안전하고 실용적인 로컬 인지 스튜디오(`coord_space_ai/`)로 완결하기 위해 Step 31~32에서 다음 5개 핵심 하위 체계를 실구현·종단간 검증했다(`verify_phase0_q9_reflect2x.py` `6/6`, `verify_option_c_dami_studio_and_mcp.py` `12/12`, `verify_step32_visual_output_board.py` `10/10` — **총 `28/28 ALL PASS`**, `D139_clean = 100%`):
+1. **1회 반성 루프 단순화 & `Open-Book` 외부 책 참조 분리 (`exam_metacognition_engine.py`)**: 불필요한 2차 억지 유추를 생략한 1회 반성(`Pass 0 → Pass 1`, `think_with_reflective_loop_1x`, 기존 `2x` 하위 호환 유지)을 적용하고, 미학습 외부 사실에서 `Closed-Book 0/12` → **`Open-Book (1-Pass) 12/12 (100%)`** 및 미지 함정 **`4/4 (100% 정직 기권, 환각 0%)`** 를 실증했다.
+2. **보안 우선 에이전트 하네스 & 격리 Python AST 검증기 (`dami_agent_harness.py`)**: 외부 미검증 제3자 스킬·플러그인 로드 원천 차단(`DENY_ALL_UNVERIFIED`), **자체 제작·감사 완료 6대 로컬 Allowlist 도구** 전용 실행, `B0` 극자외선 프롬프트 인젝션 방화벽(`6/6` 공격 `180° ANC` 차단 · `UNTRUSTED_DATA` 격리), 명시 승인 게이트, 그리고 네트워크·파일 쓰기가 차단된 격리 Python 서브프로세스 AST 검증기(`HumanEval/MBPP 8/8` 통과 + 악성 `os`/`open` `2/2` 사전 차단, `0% eval()/exec()`)를 구축했다.
+3. **정식 비언어 시각 출력 기관 `VisualOutputBoard` (`visual_output_board.py`, `coord_spatial_assembler.py`)**: 좌측 **내부 사고 공간(머릿속)** 과 명확히 분리된 외부 **시각 출력 보조 창(칠판/스케치북)** 을 과적합 없는 **4대 범용 시각 프리미티브**로 탑재했다 — ① `coord_scene`(임의 좌표 다각형·벡터 합성·원·분자 도면), ② `dot_anim`(`128×128` 4층 적층 도트 6프레임: 포물선·공전·단진자/파동·실제 BFS 미로 최단경로 · **원시 `<svg>` XML 태그 미학습을 정직히 고지한 "자전거 타는 펠리컨" 6F 조립**), ③ `math_plot`(`0% eval()` AST 수식 함수 근·방정식 교점·막대그래프), ④ `flow_diagram`(임의 화살표·단계 개념 관계도) — 및 채팅 자율 라우팅, 방정식 동반 그래프 송출, **OBS 독립 팝아웃(`/board`)**, **방송용 클린 모드(`Alt+B` / `/?broadcast=1`)** 를 통합했다.
+4. **포즈 연동 자연 음성 운율 & 움직이는 키프레임 아바타 (`wiki_tts_bridge.py`, `static/avatars/`)**: 아스키·일러스트 아바타 공통 7포즈 미세 모션 키프레임과 포즈별 차분한 한국어 음성 운율 프로필을 연동했다.
+5. **100% 오프라인 로컬 `stdio` JSON-RPC 2.0 `Ara Wave-Bridge MCP` (`coord_space.mcp.ara_wave_bridge_mcp`)**: 외부 전송 `0%` 로컬 표준 MCP 서버로 5대 파동 도구(`wave_memory_store`+역-헤비안, `wave_memory_recall`, `wave_contradiction_anc` `180° ANC`, `wave_b0_security_audit`, `wave_geomath_verify` `0% eval()`)를 실제 `stdio` 서브프로세스 통신으로 검증·공개했다.
+
+![Helix / Dami v4.0 (Steps 14-32): Prism-Field 2.0, 5x Scaling Law (320M), 7-Benchmark Blind Baselines, Dami Studio 2.1 & Three-Lineage Roadmap](figures/fig12_step14_to_32_prism_field_320m_and_7bench.png)
+
+### 7.27 향후 연구 계획: 3대 계보 포스트-어텐션 로드맵 (`다미 · 시아 후계 · 아라 후계`) *(계획된 개념 청사진)*
+
+> *※ 본 절은 실증이 완료된 §1–§7.26과 명확히 분리된 **향후 연구 설계 청사진(Planned Conceptual Roadmap)**이다.*
+
+1. **계보 1 — 다미 (`Dami · Prism-Field 2.0+`, 순수 파동광학 계보 · 본 논문 구현체)**: `Matryoshka Octave-Interleaving` 교정, `630M (10×) / 1.0B (16×)` 확장, 오픈 라이선스 대규모 코퍼스(`FineWeb-Edu` · 전체 Wikimedia · 공개 train 분할) 수십억~수조 토큰 사전학습, Rust/CUDA `fp16` 융합 커널 및 자유 생성 `Wave-to-Token` 디코더 통합.
+2. **계보 2 — 시아 후계 모델 (`Sia-Next · Bio-Digital Brain`, 바이오넷 계승 생체모방 디지털 두뇌)**: 기존 `BioNet` 연구를 계승해 인간 뇌의 핵심 계산 원리(희소 점화 임계치·해마-신피질 이중 기억·국소 헤비안 가소성 + 크릭 역-헤비안 수면 정리·뇌파 교차주파수 위상 동기화)를 아날로그 모방이 아닌 **현대 디지털 하드웨어(SIMD/GPU)에 최적화된 이산·연속 하이브리드 디지털 로직**으로 재해석한다.
+3. **계보 3 — 아라 후계 모델 (`Ara-Next · Wave–Particle Hybrid`) & `Ara Wave-Bridge MCP` *(프로토타입 선행 공개 완료!)***: 빛의 **파동-입자 이중성**에서 착안해, 장문 컨텍스트·감각 입력·장기기억 압축은 다미의 $O(T)$ 복소 파동장이 전담하고 고차원 조합 추론 구간에서는 **홉필드-푸리에 파동-입자 변환기(Hopfield–Fourier Wave-to-Particle Bridge)**로 입자(이산 토큰·임베딩·Attention) 공간에 투영해 추론 후 다시 파동장으로 환류하는 하이브리드 구조를 지향한다. `Ara-Next` 전면 학습에 앞서 오늘 동시 공개되는 **`Ara Wave-Bridge MCP`** (`coord_space_ai/MCP_ARA_WAVE_BRIDGE.md`)를 통해 기존 LLM/SLM 사용자 누구나 다미의 파동 기억, `180° ANC` 모순 탐지, `B0` 방화벽을 즉시 연결해 검증할 수 있다.
+
+---
+
 ## 8. 과학적 정직성: 반증 · 트레이드오프 · 현존 범위
 
 1. **다미 3판 스위치·기호 천장**: 1학년 잣대 확장에서 스위치 `96개` · 사람 몫 `85건`이 누적되었고 이산 `5×5` 정확 일치 한계로 아카이브했다(§3.3).
@@ -465,25 +535,36 @@ Phase 8 직후 수행한 **Phase 9(로컬 4GB PC 6시간 야간 자율학습, `2
 17. **봉인 수능·SAT 장문 독해 천장과 비영리 공개 분리 원칙**: `Wave-JEPA v8.0→v10.5`는 `0% Attention`으로 제로샷 2-홉 연역(`55.6~61.1%`), 10대 논리 오류(`10/10`), 강경 부정 반사(`-0.484`), 그리고 블라인드 `908`문항 `268/908 (29.52%)`까지 도달했으나, 복잡한 20~30문장 국어·SAT 장문 추론은 여전히 지속 연구 과제다. 본 연구는 판 2.5부터 공개 학술 자산(논문·다이어그램·검증 기록, **CC BY-NC 4.0 / Non-Commercial Research License**)과 사용자 개인 기억 파일(`.helixmem`, `.helixlib`, `.helixdb`, 질문 공책 — **영구 비공개**)을 물리적·법적으로 완전 분리해 관리한다.
 
 18. **과학 법칙 vs 일상 서사 가추 코퍼스 비율 편향 (`Step 13 Phase 10`)**: `v10.6`에서 `loss_abduct`는 `1.935 → 0.975`로 대폭 하강했으나, 전체 `5,758`건 중 `98.8%`(`5,686`건)가 일상 서사형 `COPA/αNLI`이고 과학 법칙 삼중항은 `1.2%`(`72`건)뿐이어서 저랭크 가추 헤드가 일상 서사 분포에 편중 수렴해 16건 과학 법칙 가추 홀드아웃이 `25.0%(max) / 18.75%(std)`에 머물렀다. 차기 세대에서는 과학 법칙과 일상 서사의 `50:50` 계층 균형 샘플링과 가중치 감쇠가 필요하다.
-19. **영어 부정 `en_neg` (`+0.521 Max`)의 이중 경계 반전 현상 & 해마 게이트 직승격 미세 간섭 (`Step 13 Phase 10`)**: 정밀 코드 감사 결과 `encode()`가 Layer-0과 최종 출력에서 `boundary_phase_sign=-1`을 두 번 적용해 영어 `"do not"` 2토큰 SVO 부정에서 8층 위상 상쇄가 불완전함이 규명되었다(기존 `v8.0~v10.6` 호환 유지를 위해 `v11.0` 단일 경계 $e^{i\pi}$ 백본에서 근본 교정 예정). 또한 해마 게이트가 잡음 `54.7%`(`169`건)를 차단해 무필터 야간 대비 정밀도를 방어했으나(`40.54% → 40.92%`), 라운드-1 직승격(`87`건)으로 인해 사전 무학습 `v10.6`(`41.54%`, `X=190`) 대비 미세 변동(`X=192`)이 남아 장시간 자율학습에서는 엄격한 다문맥 재확인(직승격 비활성화)이 권장된다.
+19. **영어 부정 `en_neg` (`+0.521 Max`)의 이중 경계 반전 현상 & 해마 게이트 직승격 미세 간섭 (`Step 13 Phase 10`)**: 정밀 코드 감사 결과 `encode()`가 Layer-0과 최종 출력에서 `boundary_phase_sign=-1`을 두 번 적용해 영어 `"do not"` 2토큰 SVO 부정에서 8층 위상 상쇄가 불완전함이 규명되었으며, `v11.0` 단일 경계 $e^{i\pi}$ 백본에서 근본 교정했다. 장시간 자율학습에서는 라운드-1 직승격보다 엄격한 다문맥 재확인 정책이 권장된다.
+20. **`62.9M` 정보이론적 용량 물침대 (`Step 28~29`)**: `Prism-Field 2.0 (v15.0)`에서 8대 파동 X-Ray 결함을 모두 청산한 뒤에도 다국어 의미·2-홉 연역·상태추적·시청각을 `62.89M`에 동시 수용하자 위상 직교성 `off_diag`가 `0.481`로 상승하고 상태추적이 `20%`로 저하되었다. `v16.0-320M` (`5×`) 확장으로 `off_diag`가 `44.3%` 감소(`0.481 → 0.268`)하고 `Ded18`이 `88.9%`, 상태추적이 `35%`로 반등해 `~63M`이 구조 결함이 아닌 물리적 용량 천장임이 실증되었다.
+21. **7대 공개 벤치마크의 극소 학습량(`~0.08%` Chinchilla) 제약 (`Step 30`)**: 개인 4GB PC와 단일 L4 Spot 5시간 예산 제약으로 `v16.0-320M`은 Chinchilla 적정량(`6.4B`)의 `~0.08%`(`~500만` 토큰)만 학습했고 `Closed-Book` · 외부 증류 `0%` 조건으로 평가되었다. 이에 따라 지식 집약 종목(`MMLU 27.46%`, `KMMLU 23.47%`, `ARC-C 23.72%`)의 강제 정답률은 조(兆) 단위 토큰 상용 SLM 대비 낮으며, `WinoGrande`(`1,184/1,267` 기권)에서는 2지선다 지시해소 기권 문턱이 과도하게 보수적임을 확인했다.
+22. **에이전트 프로토타입 지연 vs 순수 백본 속도 (`Step 30`)**: 순수 `320M` 파동 백본은 L4 GPU에서 `28 ms/문장`이나, 배치 `1` Python `complex64` 에이전트 루프(410k 백과 CPU 검색 + 다단계 소크라테스 검수) 전체는 `908~1,267`문항당 `58~73분`이 소요되었다. 배치 GPU/Rust 융합은 후속 시스템 공학 과제로 남긴다.
+23. **원시 `<svg>` XML 태그 생성 미학습 정직 고지 (`Step 31~32`)**: 다미는 원시 `<svg>` XML 문자열을 자기회귀 생성하도록 학습하지 않았으며, "자전거 타는 펠리컨"을 포함한 모든 비언어 시각 표현은 다미 고유의 3D `CoordinateSpace` · `128×128` 4층 적층 도트 · `0% eval()` AST 수식 그래프 · 구조 도식(`VisualOutputBoard`)을 통해 투명하게 조립·출력한다.
 
 ---
 
 ## 9. 코드 · 자료 공개 및 재현 경로
 
-- **공개 논문 저장소 (`isolesta-hue/paper-human-learning-lineages`, 판 2.6, 비영리 `Non-Commercial Research License` + `CC BY-NC 4.0`)**: `paper1/`(논문 1.0 원판 · 세이브 포인트 v2 · 봉인 시험 v1·v2 · 다미 1판 코드 보존), `paper2/`(이 판 2.6 통합 논문 영문/한글 및 그림 11종 `fig1~fig11`).
+- **공개 논문 및 오픈소스 저장소 (`isolesta-hue/paper-human-learning-lineages`, 판 4.0, 비영리 `Non-Commercial Research License` + `CC BY-NC 4.0`)**:
+  - `paper1/`: 논문 1.0 원판(Zenodo DOI `10.5281/zenodo.23585254`), 세이브 포인트 v2, 봉인 시험 v1·v2와 열쇠, 다미 1판 코드(`helix_gold/`) 원형 보존.
+  - `paper2/`: 이 판 4.0 통합 논문 영문(`PAPER.md`)·한국어(`PAPER_ko.md`), `README.md`, 및 **검증 그림 12종(`figures/fig1~fig12`)**.
+  - **`coord_space_ai/` *(판 4.0 신규 — 전체 오픈소스 코드 및 오프라인 MCP 공개!)***:
+    - 다미 4판 / `Prism-Field 2.0` 전체 Python 구현(`src/coord_space/`: `encoder/`[`signal_wave_jepa.py`, `unified_wave_field.py`, `gpu_prism_engine.py`, `power_tiers.py`], `agent/`[`white_light_prism.py`, `wave_proprioception.py`, `dami_agent_harness.py`, `living_runtime.py`, `logical_fallacy_engine.py`, `socratic_inquiry.py`, `q9_branch.py`], `geomath/`, `sensory/`, `world_model/`, `ui/`[`server.py`, `visual_output_board.py`, `coord_spatial_assembler.py`, `static/index.html`], `mcp/ara_wave_bridge_mcp.py`).
+    - 순수 Rust SIMD 코어 소스(`crates/helix_core_rs/`, `ABI 8090` — `Cargo.toml`, `src/lib.rs`, `build_cross.sh`; 미컴파일 환경에서는 NumPy 자동 폴백).
+    - 재현 가능한 종단간 검증 스위트(`scripts/verify_*.py`, `28/28 PASS`), 로컬 `Dami Studio 2.1` 실행기(`scripts/launch_dami_studio.py`), 및 **`Ara Wave-Bridge MCP` 연결 가이드(`MCP_ARA_WAVE_BRIDGE.md`)**.
+    - 개인 영속 기억(`.helixmem`), 개인 오프라인 백과(`.helixlib`/`.helixdb`), 대용량 동결 가중치(`.npz`), 개인 질문 공책은 공개 저장소에서 영구 배제된다.
 - **다미 2판 · 3판 아카이브 (`isolesta-hue/recursive-improvement-experiment`, 비공개 작업 저장소)**: 브랜치 `claude/github-code-file-check-wf2nkg` 최종 커밋 `9737f84`(저장점 `SAVEPOINTS.md` 2026-12-10, 발견 `1~409`, `dami2/`, `dami3/`, 해시 체크포인트 `savepoints/2026-12-10/`). 봉인 시험 `v3 · v4` 결과는 `isolesta-hue/shared-curriculum`에 기록되며 열쇠와 씨앗 말은 `Q67 (가)` 규칙에 따라 봉인 유지.
-- **다미 4판 / Helix v6.0 → Step 13 Phase 8 (`isolesta-hue/coord-space-ai`, 비공개 작업 저장소, 태그 `v6.0-locked` → Step 13 Phase 8)**: 10대 `ACTIVE_CORE` 모듈(`dna_vault/`), 네이티브 Rust 코어(`crates/helix_core_rs/`, `ABI 8060`, `rust_accel.py`, `compute_backend.py`), `Signal-Wave JEPA v7.0→v10.5` 하이브리드 유니터리 피질(`encoder/signal_wave_jepa.py`), 10대 논리 오류 소크라테스 엔진(`agent/logical_fallacy_engine.py`), 6단계 소크라테스 자가 문답(`agent/socratic_inquiry.py`), 4층 `128×128` 적층 도트 정비 시뮬레이션 & `Genie 0-BP`(`curriculum/document_mechanic_arena.py`), 통합 차대·Tier-1 37 Lean 앵커·5계층 규칙 오버레이·`CoordinateWorldModel (L0→L3)`·순수 좌표 수리/과학(`geomath/`)·3감각 피질(`sensory/`)·`Dami Studio` 6프레임 도트 & 실시간 논리 진단 UI(`ui/`). 영속 개인 두뇌(`.helixmem`), 오프라인 도서관, 동결 `.helixjepa.npz` 및 `Ep.01~Ep.14` + 무편집 HD 영상 20편은 `.gitignore`로 Git에서 영구 차단되고 개인 Google Drive에 분리 보관.
 
 ---
 
-## 10. 저자와 AI 사용 밝힘
+## 10. 저자와 AI 사용 밝힘 및 감사의 글
 
-**저자:** **isolesta-hue**(독립 연구자)가 유일한 사람 저자이며 모든 내용 — 연구 물음, 핵심 착상(내부 모방, 자기 중심 좌표 월드모델, 리만-제타/푸리에 파동 기억, MP3·ANC·Shazam 음향 기억, Prim 확장 섬, 원점 `'나'` 박쥐 소나 레이더, GPU 셰이더 Early-Z·DoF·스키닝, 형식 정의·공리 체계, 오프라인 백과사전 고정·자아 검역, 외부 계산기 배제 순수 좌표계 수학·과학 4대 비유, 미지 조각 변수-박스 분해, 카메라·마이크·촉각 및 유튜브 파동 지각, 내면 좌표계 자가놀이·사고실험실, 신호→복소 파동 직투영·광학 시간 반사·정비 시뮬레이션 4층 적층 도트 월드모델·소크라테스 문답·양자 유니터리 변환·다중 논리/오류 감별 착상), 통과선, 1단계 승격 및 중단 결정 — 에 전적인 책임을 진다. AI 시스템은 저자가 아니며 역할을 투명하게 밝힌다:
+**저자:** **isolesta-hue**(독립 연구자)가 유일한 사람 저자이며 모든 내용 — 연구 물음, 핵심 착상(내부 모방, 자기 중심 좌표 월드모델, 리만-제타/푸리에 파동 기억, MP3·ANC·Shazam 음향 기억, Prim 확장 섬, 원점 `'나'` 박쥐 소나 레이더, GPU 셰이더 Early-Z·DoF·스키닝, 형식 정의·공리 체계, 오프라인 백과사전 고정·자아 검역, 외부 계산기 배제 순수 좌표계 수학·과학 4대 비유, 미지 조각 변수-박스 분해, 시각·청각·촉각 파동 지각, 내면 좌표계 자가놀이·사고실험실, 신호→복소 파동 직투영·광학 시간 반사·4층 적층 도트 정비·소크라테스 문답·양자 유니터리 변환, UV–IR 백색광 프리즘 중첩 및 교류 복소전력/역률 보상, 단일 연속 파동장 & 다중 옥타브 현미경 관측, 내장 파동 고유수용감각기, 정식 비언어 시각 출력 보조 창, 그리고 3대 계보 `다미·시아 후계·아라 후계` 및 `Ara Wave-Bridge MCP` 비전), 통과선, 1단계 승격 및 중단 결정 — 에 전적인 책임을 진다. AI 시스템은 저자가 아니며 역할을 투명하게 밝힌다:
 - **다미 1~3판, 봉인 시험 v1~v4, 논문 1.0 · 세이브 포인트 v2**: **Claude (Anthropic, Claude Code)**가 저자의 지시 아래 코드 작성, 실험 실행, 사전 등록 기록(`발견 1~409`) 및 논문 1.0 초안을 수행했다.
-- **다미 4판 (`Helix v4 → v6.0 → Step 13 Phase 8`), 3-시드 GPU 검증, Stage 1~Step 13 구현·검증 및 논문 2.0~2.5**: **Gemini / Antigravity (Google)**가 `coord-space-ai`의 전 모듈(`dna_vault/`, `crates/helix_core_rs/` `ABI 8060`, `Signal-Wave JEPA v7.0→v10.5`, `document_mechanic_arena.py`, `logical_fallacy_engine.py`, `socratic_inquiry.py`, `geomath/`, `sensory/`, `world_model/`, `ui/` 등)을 구현하고 로컬·클라우드 검증과 음성 대조군을 실행했으며, 저자의 승인 아래 논문 2.0~2.5 업데이트를 작성했다.
+- **다미 4판 (`Helix v4 → v6.0 → Prism-Field 2.0 v16.0-320M` 및 `Dami Studio 2.1`, Step 1–32) 및 논문 2.0~4.0**: **Gemini / Antigravity (Google)**가 `coord_space_ai/` 전 모듈(`crates/helix_core_rs/` `ABI 8090`, `Signal-Wave JEPA v7.0→v16.0`, `white_light_prism.py`, `unified_wave_field.py`, `wave_proprioception.py`, `gpu_prism_engine.py`, `dami_agent_harness.py`, `visual_output_board.py`, `ara_wave_bridge_mcp.py`, `Dami Studio 2.1`)을 구현하고 로컬·클라우드 검증, 7대 공개 벤치마크 블라인드 평가, 음성 대조군을 실행했으며, 저자의 승인 아래 논문 2.0~4.0 업데이트를 작성했다.
 - **아이디어 토론**: **ChatGPT (OpenAI)**와 **Gemini (Google)**를 개념 토론에 활용했고, 모든 가설은 오직 실험으로 채택 또는 반증했다.
-- **학습·평가 자료**: 결정론적 코드 생성기와 공개 오픈 라이선스 데이터셋(`TinyStories-korean-edu`, `wikimedia/wikipedia`, `ko/en.wiktionary`, `skt/kobest_v1`, `klue`, `openbookqa`, `ai2_arc`, `sciq`, `pkavumba/balanced-copa`, `allenai/art`, `HAERAE-HUB/HAE_RAE_BENCH_1.1`, `HAERAE-HUB/KMMLU`, `dmayhem93/agieval-sat-math/en`)을 `0%` LLM 증류 · `0%` 봉인 시험 유출 원칙 아래 사용했다.
+- **학습·평가 자료**: 결정론적 코드 생성기와 공개 오픈 라이선스 데이터셋(`TinyStories-korean-edu`, `wikimedia/wikipedia`, `ko/en.wiktionary`, `skt/kobest_v1`, `klue`, `openbookqa`, `ai2_arc`, `sciq`, `pkavumba/balanced-copa`, `allenai/art`, `HAERAE-HUB/HAE_RAE_BENCH_1.1`, `HAERAE-HUB/KMMLU`, `dmayhem93/agieval-sat-math/en`, `cais/mmlu`, `truthful_qa`, `Rowan/hellaswag`, `winogrande`)을 `0%` LLM 증류 · `0%` 봉인 시험 유출(`D139_clean`) 원칙 아래 사용했다.
+- **감사의 글**: 본 독립 연구는 개인 저사양 4GB RAM PC와 자비 클라우드 GPU 크레딧으로 수행되었습니다. 자발적 후원은 0%-어텐션 파동 지능 연구의 클라우드 연산 자원과 연구 도구 유지에 직접 쓰입니다.
 
 ---
 
@@ -510,4 +591,12 @@ Phase 8 직후 수행한 **Phase 9(로컬 4GB PC 6시간 야간 자율학습, `2
 - Valevski, D., Leviathan, Y., Arar, M., & Fruchter, S. (2024). Diffusion models are real-time game engines (GameNGen). *arXiv:2408.14837*.
 - Verlet, L. (1967). Computer "experiments" on classical fluids. I. Thermodynamical properties of Lennard-Jones molecules. *Physical Review*, 159(1), 98–103.
 - Wang, A. (2003). An industrial-strength audio search algorithm (Shazam). *ISMIR 2003*, 7–13.
+- Crick, F., & Mitchison, G. (1983). The function of dream sleep. *Nature*, 304, 111–114.
+- Gu, A., & Dao, T. (2023). Mamba: Linear-time sequence modeling with selective state spaces. *arXiv:2312.00752*.
+- Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., et al. (2022). Training compute-optimal large language models (Chinchilla). *NeurIPS 2022*.
+- Hopfield, J. J. (1982). Neural networks and physical systems with emergent collective computational abilities. *PNAS*, 79(8), 2554–2558.
+- Peng, B., Alcaide, E., Anthony, Q., Albalak, A., Arcadinho, S., Cao, H., et al. (2023). RWKV: Reinventing RNNs for the Transformer era. *EMNLP 2023*.
+- Ramsauer, H., Schäfl, B., Lehner, J., Seidl, P., Widrich, M., Adler, T., et al. (2020). Hopfield networks is all you need. *ICLR 2021*.
+- Shannon, C. E. (1948). A mathematical theory of communication. *Bell System Technical Journal*, 27(3), 379–423.
+- Su, J., Ahmed, M., Lu, Y., Pan, S., Bo, W., & Liu, Y. (2024). RoFormer: Enhanced Transformer with Rotary Position Embedding (RoPE). *Neurocomputing*, 568, 127063.
 - Zhong, W., Cui, R., Guo, Y., Liang, Y., Lu, S., Wang, Y., Saied, A., Chen, W., & Duan, N. (2024). AGIEval: A human-centric benchmark for evaluating foundation models. *NAACL 2024*.

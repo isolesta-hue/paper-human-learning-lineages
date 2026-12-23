@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coord-space-ai"
+version = "4.0.0"
+description = "Prism-Field 2.0 (Dami Edition 4): Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave AI, Dami Studio 2.1, and Offline Ara Wave-Bridge MCP"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "isolesta-hue" }]
+dependencies = [
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+studio = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "pydantic>=2.6.0",
+    "pillow>=10.0.0",
+]
+voice = [
+    "edge-tts>=6.1.0",
+]
+gpu = [
+    "torch>=2.2.0",
+]
+
+[project.scripts]
+ara-wave-bridge-mcp = "coord_space.mcp.ara_wave_bridge_mcp:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,121 @@
+"""Helix Stage 3B 나선형 커리큘럼 · 오프라인 `.helixlib` 백과사전 · 3D/3면도 시각화 패키지."""
+
+from .ascii_3b6 import (
+    ascii_to_geometry_and_sentence,
+    build_multimodal_ascii_scene_space_3d,
+    build_reconstructed_3d_solids_space,
+    reconstruct_3d_from_triplane_ascii,
+    render_space_plane_to_ascii,
+    sentence_to_3d_and_ascii,
+)
+from .elementary_3b1 import (
+    ELEMENTARY_CAUSAL_CHAINS,
+    ELEMENTARY_LESSONS,
+    ELEMENTARY_OFFLINE_BOOK_PAGES,
+    build_elementary_concept_space_3d,
+    build_elementary_physics_geom_space_3d,
+)
+from .exam_3b7 import (
+    US_OPENSTAX_FOUNDATION_LESSONS,
+    build_sealed_csat_items,
+    build_sealed_sat_items,
+    build_stage3b7_exam_and_scaling_space_3d,
+    evaluate_exam_suite,
+    run_zero_retrain_scaling_law_benchmark,
+)
+from .games_3b5 import (
+    build_game_ballistics_ricochet_space_3d,
+    build_game_puzzle_patience_space_3d,
+    run_game1_gravity_ballistics,
+    run_game2_causal_switch_door,
+    run_game3_temporal_patience_gate,
+    run_game4_ricochet_reflection,
+)
+from .high_3b3 import (
+    HIGH_CAUSAL_CHAINS,
+    HIGH_LESSONS,
+    HIGH_OFFLINE_BOOK_PAGES,
+    HierarchicalWaveBVHIndex,
+    build_high_calculus_helix_space_3d,
+    build_high_concept_space_3d,
+    fastcdc_chunk_text,
+)
+from .middle_3b2 import (
+    MIDDLE_CAUSAL_CHAINS,
+    MIDDLE_LESSONS,
+    MIDDLE_OFFLINE_BOOK_PAGES,
+    build_middle_concept_space_3d,
+    build_middle_physics_func_space_3d,
+)
+from .offline_helixlib import (
+    HELIX_LIB_MAGIC,
+    HELIX_LIB_SCHEMA_VERSION,
+    HelixLibraryIntegrityError,
+    OfflineHelixLibrary,
+)
+from .triplane_visualizer import (
+    DEFAULT_GROUP_COLORS,
+    render_3d_and_triplane_png,
+    write_png_rgb,
+)
+from .univ_3b4 import (
+    UNIV_DISCIPLINE_HOMONYMS,
+    UNIV_LESSONS,
+    UNIV_MULTIDISCIPLINE_6HOP_CHAINS,
+    UNIV_OFFLINE_BOOK_PAGES,
+    UNIV_SCAFFOLDING_REUSE_MAP,
+    build_univ_concept_space_3d,
+    build_univ_fourier_eigen_space_3d,
+)
+
+__all__ = [
+    "HELIX_LIB_MAGIC",
+    "HELIX_LIB_SCHEMA_VERSION",
+    "HelixLibraryIntegrityError",
+    "OfflineHelixLibrary",
+    "DEFAULT_GROUP_COLORS",
+    "render_3d_and_triplane_png",
+    "write_png_rgb",
+    "ELEMENTARY_LESSONS",
+    "ELEMENTARY_CAUSAL_CHAINS",
+    "ELEMENTARY_OFFLINE_BOOK_PAGES",
+    "build_elementary_concept_space_3d",
+    "build_elementary_physics_geom_space_3d",
+    "MIDDLE_LESSONS",
+    "MIDDLE_CAUSAL_CHAINS",
+    "MIDDLE_OFFLINE_BOOK_PAGES",
+    "build_middle_concept_space_3d",
+    "build_middle_physics_func_space_3d",
+    "HIGH_LESSONS",
+    "HIGH_CAUSAL_CHAINS",
+    "HIGH_OFFLINE_BOOK_PAGES",
+    "HierarchicalWaveBVHIndex",
+    "fastcdc_chunk_text",
+    "build_high_concept_space_3d",
+    "build_high_calculus_helix_space_3d",
+    "UNIV_LESSONS",
+    "UNIV_DISCIPLINE_HOMONYMS",
+    "UNIV_MULTIDISCIPLINE_6HOP_CHAINS",
+    "UNIV_OFFLINE_BOOK_PAGES",
+    "UNIV_SCAFFOLDING_REUSE_MAP",
+    "build_univ_concept_space_3d",
+    "build_univ_fourier_eigen_space_3d",
+    "run_game1_gravity_ballistics",
+    "run_game2_causal_switch_door",
+    "run_game3_temporal_patience_gate",
+    "run_game4_ricochet_reflection",
+    "build_game_ballistics_ricochet_space_3d",
+    "build_game_puzzle_patience_space_3d",
+    "sentence_to_3d_and_ascii",
+    "ascii_to_geometry_and_sentence",
+    "reconstruct_3d_from_triplane_ascii",
+    "render_space_plane_to_ascii",
+    "build_reconstructed_3d_solids_space",
+    "build_multimodal_ascii_scene_space_3d",
+    "US_OPENSTAX_FOUNDATION_LESSONS",
+    "build_sealed_csat_items",
+    "build_sealed_sat_items",
+    "evaluate_exam_suite",
+    "run_zero_retrain_scaling_law_benchmark",
+    "build_stage3b7_exam_and_scaling_space_3d",
+]

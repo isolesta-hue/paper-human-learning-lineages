@@ -1,0 +1,25 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Rust build artifacts & compiled shared libraries
+crates/*/target/
+src/coord_space/native/*.dll
+src/coord_space/native/*.so
+src/coord_space/native/*.dylib
+
+# Strictly excluded personal memories, private archives & large weights
+*.helixmem
+*.helixlib
+*.helixdb
+*.helixjepa.npz
+*.npz
+*.pt
+*.pth
+*.mp4
+*.wav
+*.log
+.env

@@ -1,0 +1,2213 @@
+{
+  "schema_version": "1.0.0",
+  "project": "helix_dami_v4_coord_space_ai",
+  "summary": {
+    "by_status": {
+      "INCUBATING": 1,
+      "ACTIVE_CORE": 10,
+      "DORMANT": 31,
+      "RETIRED": 3
+    },
+    "by_slot": {
+      "feedback_rule": 15,
+      "boundary_gate": 4,
+      "slow_plasticity": 6,
+      "memory_geometry": 14,
+      "eval_harness": 6
+    },
+    "total": {
+      "cards": 45
+    }
+  },
+  "cards": [
+    {
+      "dna_id": "M0_full_bptt",
+      "name": "M0 전체 시간축 역전파 (참조 상한선)",
+      "origin": "phase5c_baseline",
+      "slot": "feedback_rule",
+      "physics_law": "전역 연쇄법칙 dL/dtheta = sum_t (dL/ds_T)(ds_T/ds_t)(ds_t/dtheta)",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "reference_ceiling"
+        ],
+        "description": "신규 과제 벤치마크 상한선 계측 시에만 대조군으로 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase5c_20261207_t4",
+          "task": "task_c",
+          "accuracy": 0.86,
+          "ood_accuracy": 0.86,
+          "swap_0ep_acc": 0.86,
+          "swap_recovered_acc": 0.86,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 112.6,
+          "sec_per_epoch": 8.6,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": false,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:36:11Z",
+          "notes": "Phase 5-C Task C 기준선 (20ep)"
+        },
+        {
+          "run_id": "phase5c_20261207_t4",
+          "task": "task_s",
+          "accuracy": 0.7778,
+          "ood_accuracy": 0.7778,
+          "swap_0ep_acc": 0.4944,
+          "swap_recovered_acc": 0.4944,
+          "swap_retention": 0.6356,
+          "peak_vram_mb": 528.5,
+          "sec_per_epoch": 25.33,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": false,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:36:11Z",
+          "notes": "고정확도이나 Mid-Model Swap -28.3%p 붕괴 (공적응 심각)"
+        },
+        {
+          "run_id": "step2_t1_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.86,
+          "ood_accuracy": 0.86,
+          "swap_0ep_acc": 0.8667,
+          "swap_recovered_acc": 0.9067,
+          "swap_retention": 1.0543,
+          "peak_vram_mb": 113.7,
+          "sec_per_epoch": 8.222,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1533,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:46:53Z",
+          "notes": "Step 2 T1 bake-off (M0: Full BPTT (Ceiling))"
+        },
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.7778,
+          "ood_accuracy": 0.7778,
+          "swap_0ep_acc": 0.4889,
+          "swap_recovered_acc": 0.7444,
+          "swap_retention": 0.9571,
+          "peak_vram_mb": 530.5,
+          "sec_per_epoch": 24.481,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1111,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T10:12:29Z",
+          "notes": "Step 2 T1 bake-off (M0: Full BPTT (Ceiling))"
+        }
+      ],
+      "absorption_notes": "고대역폭 방향 정보의 상한 기준선; Swap 붕괴로 코어 채택 불가",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "M2_local_pc",
+      "name": "M2 층위별 국소 예측 부호화 방화벽 (현 국소 챔피언)",
+      "origin": "phase5c_local_pc_firewall",
+      "slot": "feedback_rule",
+      "physics_law": "블록 경계 stop_gradient(.detach()) + 블록별 국소 타깃 손실 최소화",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "local_pc_baseline"
+        ],
+        "description": "Task C 100% 및 전통 Local PC 기준선 비교 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase5c_20261207_t4",
+          "task": "task_c",
+          "accuracy": 0.9133,
+          "ood_accuracy": 0.9133,
+          "swap_0ep_acc": 0.88,
+          "swap_recovered_acc": 0.88,
+          "swap_retention": 0.9635,
+          "peak_vram_mb": 112.6,
+          "sec_per_epoch": 8.4,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": false,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:36:11Z",
+          "notes": "Phase 5-C Task C 전체 1위 (+5.3%p vs M0), global_bp=0.0 증명"
+        },
+        {
+          "run_id": "phase5c_20261207_t4",
+          "task": "task_s",
+          "accuracy": 0.6389,
+          "ood_accuracy": 0.6389,
+          "swap_0ep_acc": 0.6389,
+          "swap_recovered_acc": 0.6556,
+          "swap_retention": 1.0261,
+          "peak_vram_mb": 526.2,
+          "sec_per_epoch": 25.0,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": false,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:36:11Z",
+          "notes": "w2aIoU 0.894(1위), Swap 0.0%p 완벽 무충격; 단 정확도 77.8% 대비 -13.9%p 대역폭 갭 존재"
+        },
+        {
+          "run_id": "step2_t1_task_c_s42",
+          "task": "task_c",
+          "accuracy": 1.0,
+          "ood_accuracy": 1.0,
+          "swap_0ep_acc": 0.8733,
+          "swap_recovered_acc": 1.0,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 113.8,
+          "sec_per_epoch": 8.309,
+          "extra_params": 984,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.2,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:50:45Z",
+          "notes": "Step 2 T1 bake-off (M2: Local PC (Champion))"
+        },
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5833,
+          "ood_accuracy": 0.5833,
+          "swap_0ep_acc": 0.5667,
+          "swap_recovered_acc": 0.5833,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 530.5,
+          "sec_per_epoch": 25.122,
+          "extra_params": 1040,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1389,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T10:24:18Z",
+          "notes": "Step 2 T1 bake-off (M2: Local PC (Champion))"
+        },
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5611,
+          "ood_accuracy": 0.5611,
+          "swap_0ep_acc": 0.5611,
+          "swap_recovered_acc": 0.6,
+          "swap_retention": 1.0693,
+          "peak_vram_mb": 528.9,
+          "sec_per_epoch": 22.897,
+          "extra_params": 1040,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1389,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T12:37:41Z",
+          "notes": "Step 2 T1 bake-off (M2: Local PC (Champion))"
+        }
+      ],
+      "absorption_notes": "현재 모듈 독립성 챔피언; Step 2에서 고대역폭 타깃과 1-Step DEQ 결합 예정",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "ACTIVE_CORE",
+          "to_status": "DORMANT",
+          "reason": "T1-E_ood_local_deq 신임 챔피언 승격에 따라 안정 기준선으로 냉동 보관",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-07T13:35:30Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "M1_eq_1step",
+      "name": "M1 1-스텝 평형점 미분 (DEQ)",
+      "origin": "phase5c_eq_1step",
+      "slot": "feedback_rule",
+      "physics_law": "t=1..K-1 무미분 물리 평형 수렴 후 최종 1스텝 음함수 평형 미분",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": 24,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "vram_constrained"
+        ],
+        "description": "장기 반복 공명 또는 VRAM 절감(-67%)이 핵심일 때 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase5c_20261207_t4",
+          "task": "task_s",
+          "accuracy": 0.6278,
+          "ood_accuracy": 0.6278,
+          "swap_0ep_acc": 0.6222,
+          "swap_recovered_acc": 0.6833,
+          "swap_retention": 1.0884,
+          "peak_vram_mb": 174.4,
+          "sec_per_epoch": 13.49,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": false,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:36:11Z",
+          "notes": "속도 1.88x, VRAM -67.0% 절감, Swap -0.6%p 강건성 입증"
+        }
+      ],
+      "absorption_notes": "T1-A/T1-C에서 모듈 내부 메모리·속도 엔진으로 흡수 테스트",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "M3_eqprop_0bp_perturb",
+      "name": "M3 순전파 대칭 섭동 0-BP (MeZO/SPSA 근사)",
+      "origin": "phase5c_eqprop_0bp",
+      "slot": "feedback_rule",
+      "physics_law": "대칭 라데마허 섭동 g = (L(theta+eps*z) - L(theta-eps*z)) / (2*eps)",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "low_dim_control",
+          "non_differentiable_hw"
+        ],
+        "description": "저차원 물리 제어(Task C) 또는 비미분 하드웨어 튜닝 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase5c_20261207_t4",
+          "task": "task_c",
+          "accuracy": 0.8933,
+          "ood_accuracy": 0.8933,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 1.052,
+          "peak_vram_mb": 112.6,
+          "sec_per_epoch": 13.4,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": false,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:36:11Z",
+          "notes": "Task C 2위(+3.3%p vs M0); 고차원 Task S에서는 sqrt(P) 분산 장벽으로 57.2%"
+        },
+        {
+          "run_id": "step3_t2_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.8667,
+          "ood_accuracy": 0.8667,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 95.2,
+          "sec_per_epoch": 12.271,
+          "extra_params": 984,
+          "code_complexity_lines": 24,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.14,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T13:54:53Z",
+          "notes": "Step 3 T2 static bake-off (M3: 0-BP Perturb (SPSA Base))"
+        },
+        {
+          "run_id": "step3_t2_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5889,
+          "ood_accuracy": 0.5889,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 452.2,
+          "sec_per_epoch": 34.496,
+          "extra_params": 1040,
+          "code_complexity_lines": 24,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1333,
+          "forgetting_drop": 0.71,
+          "timestamp_utc": "2026-12-07T14:19:04Z",
+          "notes": "Step 3 T2 static bake-off (M3: 0-BP Perturb (SPSA Base))"
+        }
+      ],
+      "absorption_notes": "고차원에서는 T2-A(진짜 물리 EqProp)와 T2-B(EKI)로 대체 검증",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "T1-A_local_deq",
+      "name": "T1-A 경계 분리 하이브리드 (M2 방화벽 + 내부 1-Step DEQ)",
+      "origin": "topic1_discussion_20261207",
+      "slot": "feedback_rule",
+      "physics_law": "모듈 경계 .detach() 방화벽 + 모듈 내부 1-Step 평형 미분 (M3 섭동 노이즈 제거)",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "vram_constrained"
+        ],
+        "description": "최소 파라미터(+1k) 저메모리 국소 학습 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step2_t1_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.88,
+          "ood_accuracy": 0.88,
+          "swap_0ep_acc": 0.72,
+          "swap_recovered_acc": 0.8733,
+          "swap_retention": 0.9924,
+          "peak_vram_mb": 45.1,
+          "sec_per_epoch": 4.415,
+          "extra_params": 984,
+          "code_complexity_lines": 8,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.2,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:52:49Z",
+          "notes": "Step 2 T1 bake-off (T1-A: Local-DEQ (M2+M1))"
+        },
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5667,
+          "ood_accuracy": 0.5667,
+          "swap_0ep_acc": 0.4444,
+          "swap_recovered_acc": 0.5556,
+          "swap_retention": 0.9804,
+          "peak_vram_mb": 176.3,
+          "sec_per_epoch": 13.286,
+          "extra_params": 1040,
+          "code_complexity_lines": 8,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1389,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T10:30:29Z",
+          "notes": "Step 2 T1 bake-off (T1-A: Local-DEQ (M2+M1))"
+        }
+      ],
+      "absorption_notes": "M4 실패 원인이 M3 노이즈였음을 검증하고 Swap 0%p + VRAM -67% 동시 확보 목표",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "장점(1-Step DEQ)을 T1-E-DEQ에 성공 흡수 후 단독 원형 냉동 보관",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-07T13:35:30Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T1-B_geo_target",
+      "name": "T1-B 순수 기하학적 국소 타깃 전파 (Geometric Target Prop)",
+      "origin": "topic1_discussion_20261207",
+      "slot": "feedback_rule",
+      "physics_law": "후단 모듈이 이상적 입력 파동장 텐서 s_hat을 역추정해 전단 모듈에 고대역폭 국소 타깃 제공",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "fast_early_convergence"
+        ],
+        "description": "초기 4에폭 급가속(+18.9%p) 및 DTP 역투영 비교 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step2_t1_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.8733,
+          "ood_accuracy": 0.8733,
+          "swap_0ep_acc": 0.58,
+          "swap_recovered_acc": 0.8467,
+          "swap_retention": 0.9695,
+          "peak_vram_mb": 113.8,
+          "sec_per_epoch": 8.021,
+          "extra_params": 8652,
+          "code_complexity_lines": 68,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1933,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:56:35Z",
+          "notes": "Step 2 T1 bake-off (T1-B: GeoTarget (DTP))"
+        },
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5944,
+          "ood_accuracy": 0.5944,
+          "swap_0ep_acc": 0.4667,
+          "swap_recovered_acc": 0.6,
+          "swap_retention": 1.0094,
+          "peak_vram_mb": 530.9,
+          "sec_per_epoch": 24.98,
+          "extra_params": 26681,
+          "code_complexity_lines": 68,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1111,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T10:42:08Z",
+          "notes": "Step 2 T1 bake-off (T1-B: GeoTarget (DTP))"
+        }
+      ],
+      "absorption_notes": "Task S의 -13.9%p 정보 대역폭 병목 정면 돌파 후보",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "공간 타깃 장점을 T1-E에 흡수 후 DTP 원형 냉동 보관",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-07T13:35:30Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T1-C_geotarget_deq",
+      "name": "T1-C 기하학적 국소 타깃 + 내부 1-Step DEQ 결합",
+      "origin": "topic1_discussion_20261207",
+      "slot": "feedback_rule",
+      "physics_law": "T1-B 고대역폭 기하 타깃 s_hat + T1-A 내부 1-Step 평형 수렴 미분",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "dtp_deq_reference"
+        ],
+        "description": "DTP+DEQ 조합 대조군"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step2_t1_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.8667,
+          "ood_accuracy": 0.8667,
+          "swap_0ep_acc": 0.84,
+          "swap_recovered_acc": 0.8533,
+          "swap_retention": 0.9845,
+          "peak_vram_mb": 45.2,
+          "sec_per_epoch": 4.483,
+          "extra_params": 8652,
+          "code_complexity_lines": 72,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1933,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:58:41Z",
+          "notes": "Step 2 T1 bake-off (T1-C: GeoTarget+DEQ)"
+        },
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5722,
+          "ood_accuracy": 0.5722,
+          "swap_0ep_acc": 0.4722,
+          "swap_recovered_acc": 0.5778,
+          "swap_retention": 1.0098,
+          "peak_vram_mb": 176.8,
+          "sec_per_epoch": 13.172,
+          "extra_params": 26681,
+          "code_complexity_lines": 72,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1056,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T10:48:12Z",
+          "notes": "Step 2 T1 bake-off (T1-C: GeoTarget+DEQ)"
+        }
+      ],
+      "absorption_notes": "T1-A(메모리·속도)와 T1-B(정확도)의 시너지 검증",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "T1-E-DEQ로 상위 대체되어 냉동 보관",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-07T13:35:30Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T2-A_true_phys_eqprop",
+      "name": "T2-A 진짜 물리적 대칭 평형 전파 (True Physical EqProp)",
+      "origin": "topic2_scellier_bengio",
+      "slot": "feedback_rule",
+      "physics_law": "에너지 함수 E(s,theta) 하에서 자유 평형 s^0과 약한 목표 넛지 평형 s^beta의 국소 상태차로 갱신",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "symmetric_physics",
+          "masked_inpainting"
+        ],
+        "description": "대칭 물리(Task C 86.0%) 및 가림 복원(stage3 33.3% 1위, 1.5x 속도) 특화 0-BP 재소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step3_t2_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.86,
+          "ood_accuracy": 0.86,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 98.3,
+          "sec_per_epoch": 8.334,
+          "extra_params": 984,
+          "code_complexity_lines": 92,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.18,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T13:57:17Z",
+          "notes": "Step 3 T2 static bake-off (T2-A: True Phys EqProp (±β))"
+        },
+        {
+          "run_id": "step3_t2_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5444,
+          "ood_accuracy": 0.5444,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 460.5,
+          "sec_per_epoch": 22.724,
+          "extra_params": 1040,
+          "code_complexity_lines": 92,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1222,
+          "forgetting_drop": 0.78,
+          "timestamp_utc": "2026-12-07T14:25:36Z",
+          "notes": "Step 3 T2 static bake-off (T2-A: True Phys EqProp (±β))"
+        }
+      ],
+      "absorption_notes": "0% 역전파로 Baur-Strassen sqrt(P) 분산 저주를 회피할 수 있는지 검증",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Step 3 실증 완료 후 사용자 1단계 승인으로 DORMANT 냉동 보관 (stage3 1위, 1.5x 속도)",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T01:37:42Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T2-B_eki_subspace",
+      "name": "T2-B 앙상블 칼만 역전파 (EKI 저차원 공분산 갱신)",
+      "origin": "topic2_ensemble_kalman",
+      "slot": "feedback_rule",
+      "physics_law": "소수 앙상블의 파라미터-출력 공분산 C_{theta,y}(C_{y,y}+R)^{-1}(y - y_hat)로 비미분 갱신",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "non_differentiable_0bp",
+          "high_dim_0bp"
+        ],
+        "description": "비미분 물리 규칙·고차원 0-BP(Task S 60.0% 0-BP 1위, M3 +1.11%p 돌파) 재소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step3_t2_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.8333,
+          "ood_accuracy": 0.8333,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 95.2,
+          "sec_per_epoch": 15.203,
+          "extra_params": 984,
+          "code_complexity_lines": 68,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.14,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T14:01:37Z",
+          "notes": "Step 3 T2 static bake-off (T2-B: EKI Subspace (0-BP))"
+        },
+        {
+          "run_id": "step3_t2_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6,
+          "ood_accuracy": 0.6,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 452.2,
+          "sec_per_epoch": 41.217,
+          "extra_params": 1040,
+          "code_complexity_lines": 68,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1333,
+          "forgetting_drop": 0.78,
+          "timestamp_utc": "2026-12-07T14:37:24Z",
+          "notes": "Step 3 T2 static bake-off (T2-B: EKI Subspace (0-BP))"
+        }
+      ],
+      "absorption_notes": "이산 양자화(Adaptive Vacuum)와 비미분 물리 규칙에서도 작동하는 0-BP 후보",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Step 3 실증 완료 후 사용자 1단계 승인으로 DORMANT 냉동 보관 (Task S 0-BP 1위)",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T01:37:42Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T2-C_three_factor_oja_rpe",
+      "name": "T2-C 정규화 3-인자 국소 가소성 (True RPE + Oja 보존 + Eligibility)",
+      "origin": "bionet_chunk8_15_fixed",
+      "slot": "feedback_rule",
+      "physics_law": "dW = eta * RPE * e_trace - alpha * (y^2) * W (클립 레일 포화 원천 차단)",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "fast_3factor_0bp",
+          "d22_scope"
+        ],
+        "description": "고속 3-인자 0-BP(1.66x, 포화 0.0%) 및 D22 범위 판별(80.6% 전체 1위) 재소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step3_t2_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.8533,
+          "ood_accuracy": 0.8533,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 98.9,
+          "sec_per_epoch": 7.398,
+          "extra_params": 984,
+          "code_complexity_lines": 74,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.14,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T14:03:45Z",
+          "notes": "Step 3 T2 static bake-off (T2-C: 3-Factor (RPE+Oja))"
+        },
+        {
+          "run_id": "step3_t2_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5722,
+          "ood_accuracy": 0.5722,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 460.7,
+          "sec_per_epoch": 20.838,
+          "extra_params": 1040,
+          "code_complexity_lines": 74,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1333,
+          "forgetting_drop": 0.7,
+          "timestamp_utc": "2026-12-07T14:43:24Z",
+          "notes": "Step 3 T2 static bake-off (T2-C: 3-Factor (RPE+Oja))"
+        }
+      ],
+      "absorption_notes": "바이오넷 99.8% 레일 포화를 Oja 에너지 보존으로 교정한 순수 3-인자 기준점",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Step 3 실증 완료 후 사용자 1단계 승인으로 DORMANT 냉동 보관 (D22 1위, 레일포화 0% 치유)",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T01:37:42Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T2-D_two_phase_sleep_marker",
+      "name": "T2-D 2-위상 각성 0-BP + 수면 지연·이정표 보정",
+      "origin": "bionet_chunk12_15_d16",
+      "slot": "feedback_rule",
+      "physics_law": "각성기 0-BP 자격 흔적·희소 이정표 축적 -> 수면기 오프라인 국소 정밀 응고화",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": 2,
+        "min_param_count": null,
+        "required_tags": [
+          "sleep_consolidation"
+        ],
+        "description": "연속 학습 오프라인 수면 응고화(보존율 87%) 결합 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step3_t2_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.8467,
+          "ood_accuracy": 0.8467,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 43.2,
+          "sec_per_epoch": 6.498,
+          "extra_params": 984,
+          "code_complexity_lines": 115,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.16,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T14:05:33Z",
+          "notes": "Step 3 T2 static bake-off (T2-D: 2-Phase Wake0BP+Sleep)"
+        },
+        {
+          "run_id": "step3_t2_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5611,
+          "ood_accuracy": 0.5611,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 205.3,
+          "sec_per_epoch": 18.544,
+          "extra_params": 11215,
+          "code_complexity_lines": 115,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.0944,
+          "forgetting_drop": 0.28,
+          "timestamp_utc": "2026-12-07T14:48:33Z",
+          "notes": "Step 3 T2 static bake-off (T2-D: 2-Phase Wake0BP+Sleep)"
+        }
+      ],
+      "absorption_notes": "온라인 안정성과 오프라인 정밀도의 시간축 분업 메타 전략",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Helix-CLS 수면 옵션 축으로 DORMANT 보관",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T1-D_free_boundary_gate",
+      "name": "T1-D 자유경계 게이트 (d-13 수용/무시 차별 + d-6 라플라시안 공유)",
+      "origin": "bionet_chunk15_d13_d6",
+      "slot": "boundary_gate",
+      "physics_law": "진공 경계(|u|>theta) 안쪽은 상태 오차 dL/du, 바깥쪽은 경계 이동 dL/dtheta + 공간 확산 nabla^2(theta)",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "continuous_physics_wave"
+        ],
+        "description": "연속 3D 물리 파동장(+3.33%p, +0 params) 과제에서 자동 재소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step2_t1_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.9,
+          "ood_accuracy": 0.9,
+          "swap_0ep_acc": 0.76,
+          "swap_recovered_acc": 0.8867,
+          "swap_retention": 0.9852,
+          "peak_vram_mb": 45.4,
+          "sec_per_epoch": 4.525,
+          "extra_params": 8652,
+          "code_complexity_lines": 84,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1933,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T10:00:49Z",
+          "notes": "Step 2 T1 bake-off (T1-D: T1-C + FreeBnd(d13/d6))"
+        },
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5611,
+          "ood_accuracy": 0.5611,
+          "swap_0ep_acc": 0.5111,
+          "swap_recovered_acc": 0.5667,
+          "swap_retention": 1.01,
+          "peak_vram_mb": 177.4,
+          "sec_per_epoch": 13.356,
+          "extra_params": 26681,
+          "code_complexity_lines": 84,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1056,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T10:54:25Z",
+          "notes": "Step 2 T1 bake-off (T1-D: T1-C + FreeBnd(d13/d6))"
+        }
+      ],
+      "absorption_notes": "최강 T1 베이스 위에 1변수 독립 ON/OFF 애블레이션으로 순효과 측정",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "연속 물리 특화(+3.33%p, +0 params) 조건부 DNA로 냉동 보관",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-07T13:35:30Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T3-A_mpath_dissonance_gate",
+      "name": "T3-A M-Path 고속 직관 + 인지 부조화 학습 게이트",
+      "origin": "bionet_chunk15_sec4_mpath",
+      "slot": "boundary_gate",
+      "physics_law": "가소성 트리거 = (pred_fast != pred_precise) OR (external_error > eps)",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "mpath_warmup_fast_exit"
+        ],
+        "description": "워밍업 후 고속 조기 종료 재실험 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step4a_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5722,
+          "ood_accuracy": 0.5722,
+          "swap_0ep_acc": 0.3222,
+          "swap_recovered_acc": 0.6,
+          "swap_retention": 1.0486,
+          "peak_vram_mb": 214.0,
+          "sec_per_epoch": 12.924,
+          "extra_params": 0,
+          "code_complexity_lines": 78,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1444,
+          "forgetting_drop": 0.75,
+          "timestamp_utc": "2026-12-08T02:49:21Z",
+          "notes": "Step 4-A Topic 3 (T3-A: M-Path Dissonance Gate)"
+        }
+      ],
+      "absorption_notes": "익숙한 패턴의 중복 갱신을 막아 연산량과 파국적 망각을 동시 절감하는지 검증",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Step 4-A 과도 스킵(-4.45%p) -> 워밍업 개선 대기 DORMANT",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "D_salience_gain_d7_d8",
+      "name": "국소·전역 Salience 민감도 변조 (GoL/항상성의 어텐션 대체)",
+      "origin": "bionet_chunk15_d7_d8",
+      "slot": "boundary_gate",
+      "physics_law": "이웃 활성 밀도 및 전역 중요도에 따른 순간 진공 문턱 gain(x) 변조",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": 48,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "sparse_scene"
+        ],
+        "description": "넓은 48x48+ 희소 장면에서 배경 억제·핵심 객체 집중이 필요할 때 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "T3-B1_mconn_energy_norm",
+      "name": "T3-B1 간결 물리형 (M_conn 희소 마스크 + 에너지 보존 정규화)",
+      "origin": "bionet_chunk11_bnate_v4_distilled",
+      "slot": "slow_plasticity",
+      "physics_law": "연속 희소 연결 마스크 M_conn in [0,1] 감쇄·가지치기 + 전역 활성 에너지 보존 제약",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "sparse_compression"
+        ],
+        "description": "21% 무손실 가중치 희소화·경량화 필요 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step4a_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6167,
+          "ood_accuracy": 0.6167,
+          "swap_0ep_acc": 0.3667,
+          "swap_recovered_acc": 0.6333,
+          "swap_retention": 1.0269,
+          "peak_vram_mb": 214.5,
+          "sec_per_epoch": 12.884,
+          "extra_params": 0,
+          "code_complexity_lines": 54,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1333,
+          "forgetting_drop": 0.76,
+          "timestamp_utc": "2026-12-08T02:53:40Z",
+          "notes": "Step 4-A Topic 3 (T3-B1: M_conn + Energy Norm)"
+        }
+      ],
+      "absorption_notes": "주제 3 초저속 구조 관리 3파전 후보 1 (최소 복잡도 기준)",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Step 4-A 20.9% 무손실 희소화 특화 DORMANT",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T3-B2_neg_detector_c13",
+      "name": "T3-B2 오답 검출기 억제 보존형 (c-13)",
+      "origin": "bionet_chunk14_c13",
+      "slot": "slow_plasticity",
+      "physics_law": "오답 경로를 제거하지 않고 음의 위상/억제 필터 채널로 보존해 재발 오답 사전 차단",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "shock_resilience",
+          "ood_invariance"
+        ],
+        "description": "Swap 0ep 충격 방어(+17.2%p 1위) 및 기호 불변성(69.4% 1위) 특화 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step4a_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6222,
+          "ood_accuracy": 0.6222,
+          "swap_0ep_acc": 0.5056,
+          "swap_recovered_acc": 0.6,
+          "swap_retention": 0.9643,
+          "peak_vram_mb": 214.0,
+          "sec_per_epoch": 13.032,
+          "extra_params": 0,
+          "code_complexity_lines": 74,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1389,
+          "forgetting_drop": 0.76,
+          "timestamp_utc": "2026-12-08T02:58:00Z",
+          "notes": "Step 4-A Topic 3 (T3-B2: Neg Detector (c-13))"
+        }
+      ],
+      "absorption_notes": "주제 3 초저속 구조 관리 3파전 후보 2",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Step 4-A Swap 0ep 50.6% 1위 특화 DORMANT",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T3-B3_dev_invariant_rewiring_v8",
+      "name": "T3-B3 발달 불변식 기반 이웃 재배선형 (v8.0 / d-11)",
+      "origin": "bionet_chunk9_v8_chunk15_d11",
+      "slot": "slow_plasticity",
+      "physics_law": "최소 용량 하한(60%) 및 기여도 기반 불변식 하에서 비효율 노드만 고기여 이웃 구조로 재배선",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [
+        {
+          "run_id": "step4a_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6444,
+          "ood_accuracy": 0.6444,
+          "swap_0ep_acc": 0.3667,
+          "swap_recovered_acc": 0.65,
+          "swap_retention": 1.0087,
+          "peak_vram_mb": 214.0,
+          "sec_per_epoch": 12.961,
+          "extra_params": 0,
+          "code_complexity_lines": 82,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1389,
+          "forgetting_drop": 0.79,
+          "timestamp_utc": "2026-12-08T03:02:20Z",
+          "notes": "Step 4-A Topic 3 (T3-B3: Dev Rewiring (v8.0))"
+        }
+      ],
+      "absorption_notes": "주제 3 초저속 구조 관리 3파전 후보 3 (생태계 재배선 대비 복잡도 효율 판결)",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "Step 4-A strict D169 통과(+2.77%p, Swap 65.0%, +0 params/VRAM) -> 사용자 1단계 승인으로 ACTIVE_CORE 승격",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "D_hub_ratio_evo_d14",
+      "name": "허브 비율(6:1:3) 및 장거리 반경 구조 진화",
+      "origin": "bionet_chunk15_d14",
+      "slot": "slow_plasticity",
+      "physics_law": "장거리 전파 허브 밀도와 도달 반경의 다중 규모 최적화",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": 64,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": 1000000,
+        "required_tags": [],
+        "description": "대규모 64x64+ 격자 및 멀티도메인 확장 시 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_octopus_hierarchical_dist",
+      "name": "문어식 계층 분산 vs 완전 분산 처리 비교 구조",
+      "origin": "youtube_20261207_item3_octopus",
+      "slot": "slow_plasticity",
+      "physics_law": "하위 국소 반사 모듈의 독립 처리 + 경량 중앙 합의(Raft/Condenser) 계층화",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": 3,
+        "min_param_count": null,
+        "required_tags": [
+          "multitask_orchestration"
+        ],
+        "description": "복수 감각/행동 모듈을 병렬 조율하는 멀티태스크 단계에서 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_redis_single_loop_commit",
+      "name": "Redis식 단일 결정론적 이벤트 루프 전역 커밋",
+      "origin": "youtube_20261207_item6_redis",
+      "slot": "slow_plasticity",
+      "physics_law": "병렬 국소 연산 후 전역 상태 합의·기억 커밋을 무충돌 단일 직렬 루프로 처리",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "multi_module_async"
+        ],
+        "description": "비동기 다중 규칙/모듈이 동시에 기억을 갱신하는 런타임 단계에서 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "G1_nonogram_tomography_memory",
+      "name": "G1 네모로직 이산 토모그래피 다축 투영 기억 압축·복원",
+      "origin": "youtube_20261207_item16_nonogram",
+      "slot": "memory_geometry",
+      "physics_law": "2D/3D 파동장을 4방향(수평·수직·±45도 대각) 라돈 투영 O(H+W)로 압축 저장 및 교차 투영 복원",
+      "status": "INCUBATING",
+      "scale_trigger": {
+        "min_grid_size": 24,
+        "min_num_episodes": 500,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "143b 해마 기억 압축 및 투영-교차 추론 실험에 우선 투입"
+      },
+      "evidence_log": [],
+      "absorption_notes": "가로·세로 2축 스위칭 모호성 방지를 위해 4축(±45도 포함) 또는 복소 위상 투영 사용",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "G2_minesweeper_constraint_prop",
+      "name": "G2 지뢰찾기 국소 8이웃 제약 전파 (Local Belief Propagation)",
+      "origin": "youtube_20261207_item9_minesweeper",
+      "slot": "memory_geometry",
+      "physics_law": "국소 이웃 합/개수 제약의 반복 연립 차분으로 0% 어텐션 장거리 논리 추론 수행",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase2_g2_logic_s42",
+          "task": "task_m_minesweeper_12_to_24",
+          "accuracy": 0.82,
+          "ood_accuracy": 0.8233,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 91.6,
+          "sec_per_epoch": 0.553,
+          "extra_params": 48341,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.5067,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-08T04:23:20Z",
+          "notes": "G2_Neural_8Nbr_0Attn: 12x12=82.0%, 24x24 ZeroShot=82.3% (vs Transformer 59.7%, PhysicsHybrid 100.0%)"
+        },
+        {
+          "run_id": "phase4_dirA_v5_g2_unified_s42",
+          "task": "task_sm_unified_perception_logic_continual",
+          "accuracy": 0.6056,
+          "ood_accuracy": 0.8333,
+          "swap_0ep_acc": 0.4111,
+          "swap_recovered_acc": 0.6333,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 314.8,
+          "sec_per_epoch": 16.488,
+          "extra_params": 53537,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.0611,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-08T05:43:47Z",
+          "notes": "Direction A Helix v5.5 Unified: StaticS=60.6%, Logic24ZS=83.3%, ContinualJoint24HM=57.3% (vs NoG2+CLS 46.6%, G2+NoCLS 0.0%)"
+        }
+      ],
+      "absorption_notes": "부분 관측 좌표 추론 벤치마크 및 G1 토모그래피와 결합 시 강력한 비-어텐션 추론기",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "방향 2 단독(24x24 제로샷 82.3%, TF 대비 +22.6%p, 0% Attn, shuffle 50.7% PASS) 및 방향 A 통합 검증(Task S +1.7%p, 불변성 +16.7%p, Swap +34.4%p, 결합 24x24 H-Mean 57.3%, 방화벽 0.0) 통과 -> 사용자 1단계 승인으로 6번째 ACTIVE_CORE 승격",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T10:18:51Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "D_bvh_spatial_index",
+      "name": "BVH 계층적 바운딩 볼륨 공간 색인 (O(N log N))",
+      "origin": "youtube_20261207_item14_bvh",
+      "slot": "memory_geometry",
+      "physics_law": "3D 입자 군집을 계층 트리로 분할해 O(N^2) 상호작용을 O(N log N)으로 감축",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": 64,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "many_particles"
+        ],
+        "description": "입자 수가 수백 개 이상으로 커져 O(N^2) 병목이 발생할 때 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_fastcdc_episodic_chunk",
+      "name": "FastCDC 내용 기반 동적 에피소드 분절",
+      "origin": "youtube_20261207_item14_fastcdc",
+      "slot": "memory_geometry",
+      "physics_law": "고정 길이 절단 대신 상태 변화량/롤링 해시 경계에서 기억을 의미 단위로 동적 분절",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": 5000,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "장기 스트리밍 시퀀스 기억 축적 단계에서 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_rag_hierarchical_gate",
+      "name": "대규모 해마 기억 계층적 검색-파동 리랭킹 파이프라인",
+      "origin": "youtube_20261207_item5_rag",
+      "slot": "memory_geometry",
+      "physics_law": "거친 색인 필터(1차) -> 정밀 파동 공명 리랭킹(2차) 2단계 검색",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": 10000,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "143b 해마 저장 에피소드가 1만 건 이상으로 커질 때 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_yarn_freq_scale",
+      "name": "YaRN식 주파수 대역별 비균일 좌표 해상도 외삽",
+      "origin": "youtube_20261207_item14_yarn",
+      "slot": "memory_geometry",
+      "physics_law": "푸리에 고조파에서 저주파 대역은 확장하고 고주파 미세 경계는 보존해 OOD 해상도 일반화",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": 48,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "resolution_extrapolation"
+        ],
+        "description": "24x24 학습 후 48x48+ 고해상도 OOD 외삽 검증 시 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_jello_frame_stabilizer",
+      "name": "동적 입력 좌표계 강체 흔들림 보정 (Reference-Frame Stabilization)",
+      "origin": "youtube_20261207_item10_jello",
+      "slot": "memory_geometry",
+      "physics_law": "관측자 좌표계 전역 변환(호모그래피/회전)과 물체 고유 운동을 분리 역보정",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "noisy_video_worldmodel"
+        ],
+        "description": "실제 흔들리는 센서/비디오 관측 월드모델 단계에서 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_rubik_commutator_curved_metric",
+      "name": "루빅스 교환자 국소 가역 연산 & 정보밀도 곡률 적응 스텝",
+      "origin": "youtube_20261207_item13_rubik_gravity",
+      "slot": "memory_geometry",
+      "physics_law": "교환자 ABA^{-1}B^{-1}형 국소 불변 수정 + 에너지 밀도에 비례한 시공간 스텝 세분화",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": 64,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "high_dim_reasoning"
+        ],
+        "description": "복합 심볼릭-기하 추론 및 비균일 시공간 동역학 단계에서 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "E1_forensic_shuffle_control",
+      "name": "E1 포렌식 구조 증명 + shuffle(y) 순열 음성 대조군",
+      "origin": "bionet_chunk11_phase5c",
+      "slot": "eval_harness",
+      "physics_law": "방화벽 0.0 증명 + 가중치 실제 갱신 확인 + 무작위 라벨 셔플 시 찬스 레벨 수렴 필수",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [
+        {
+          "run_id": "step1_bootstrap",
+          "task": "forensic_unit_suite",
+          "accuracy": 1.0,
+          "ood_accuracy": 1.0,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T09:36:11Z",
+          "notes": "Step 1 필수 공통 검증 하네스로 기본 탑재"
+        }
+      ],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "E2_d169_occam_ratchet_strict",
+      "name": "E2 D169 엄격 간결성 라쳇 정책 (Strict Occam Tax)",
+      "origin": "topic4_discussion_20261207",
+      "slot": "eval_harness",
+      "physics_law": "dU = dOOD - lambda*(dParam + dVRAM + dTime) >= tau_strict 일 때만 승격 제안",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [
+        {
+          "run_id": "step4a_topic4_s42",
+          "task": "topic4_governance",
+          "accuracy": 0.6944,
+          "ood_accuracy": 0.6944,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-08T03:31:27Z",
+          "notes": "1단계 단계적 이양 결합 시 연대기 +0.3259 / MC100 +0.2712 압도적 1위 (오승격 10.8% 최저, 치트 0%, 특화구출 98%)"
+        }
+      ],
+      "absorption_notes": "주제 4에서 E3(관대 정책)와 비교 테스트 예정",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "Step 4-A 주제 4 연대기/MC100 1위 -> 1단계 단계적 이양 공식 헌법으로 ACTIVE_CORE 승격",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "E3_d169_occam_ratchet_lenient",
+      "name": "E3 D169 관대 승격 + 주기적 가지치기 라쳇 정책",
+      "origin": "topic4_discussion_20261207",
+      "slot": "eval_harness",
+      "physics_law": "dU > 0 시 승격 허용 후 주기적 압축/가지치기로 복잡도 회수",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "governance_baseline"
+        ],
+        "description": "관대 라쳇 정책 대조군 재비교 시 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step4a_topic4_s42",
+          "task": "topic4_governance",
+          "accuracy": 0.7089,
+          "ood_accuracy": 0.7089,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-08T03:31:27Z",
+          "notes": "관대+가지치기 MC100 오승격 22.2%, 코드 422줄, 점수 +0.1573 -> 비교군 DORMANT 보관"
+        }
+      ],
+      "absorption_notes": "주제 4에서 E2(엄격 정책) 및 단계적 이양 방식과 비교 테스트 예정",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "Step 4-A 주제 4 비교군 DORMANT",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "E4_champion_floor_curriculum",
+      "name": "E4 1등 데이터 하한선(Floor) + 점진적 소목표 커리큘럼",
+      "origin": "youtube_20261207_item1_mariokart",
+      "slot": "eval_harness",
+      "physics_law": "초반 탐색 붕괴 방지용 기준 하한선 설정 후 1->2->3계단 점진 난이도 상승 및 후반 하한 해제",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "curriculum_training"
+        ],
+        "description": "국소/0-BP 학습 초반 수렴 불안정 시 커리큘럼 변종으로 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "E5_incremental_constraint_stress",
+      "name": "E5 인크리멘탈/자가 제약 스트레스 테스트 (최적화 함정 탈출)",
+      "origin": "youtube_20261207_item7_game_design",
+      "slot": "eval_harness",
+      "physics_law": "동일 과제에 부분 연결 차단·위상 외란·연속 전환 제약을 걸어 편법 고착 여부 판별",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "anti_mode_collapse"
+        ],
+        "description": "챔피언 후보가 편법에 고착되지 않았는지 2차 스트레스 검증 시 소환"
+      },
+      "evidence_log": [],
+      "absorption_notes": "",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "R1_blind_stack_m4_hybrid123",
+      "name": "R1 [실패 백신] 근사 3종 맹목 중첩 (Phase 5-C M4 hybrid_123)",
+      "origin": "phase5c_20261207_t4",
+      "slot": "feedback_rule",
+      "physics_law": "M1 + M2 + M3(섭동 노이즈) 동시 중첩 -> 오차 누적으로 Task C 84.0%, Task S 57.78% 하락",
+      "status": "RETIRED",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [],
+      "absorption_notes": "교훈: 다중 기법은 반드시 1변수 독립 검증 후 상호 간섭 없는 축만 결합한다 (T1-A로 계승)",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "R2_binary_reward_no_decay",
+      "name": "R2 [실패 백신] 감쇄 없는 이진 ±1 전역 보상 (클립 레일 99.8% 포화)",
+      "origin": "bionet_chunk8_forensic",
+      "slot": "feedback_rule",
+      "physics_law": "RPE 감쇄 및 Oja 정규화 없는 이진 보상 누적 -> 활성 가중치 99.8%가 ±clip 벽에 고착",
+      "status": "RETIRED",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [],
+      "absorption_notes": "교훈: 모든 국소 가소성 규칙은 반드시 Oja/노름 보존 또는 RPE 감쇄를 포함해야 함",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "R3_silent_default_bias",
+      "name": "R3 [실패 백신] 침묵 기본값 편향 (0.0 >= 0 -> +1.0 착시 승리)",
+      "origin": "bionet_chunk11_forensic",
+      "slot": "eval_harness",
+      "physics_law": "발화율 1.7% 상태에서 0.0 >= 0 기본 클래스 쏠림으로 불균형 데이터에서 가짜 정확도 상승",
+      "status": "RETIRED",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [],
+      "absorption_notes": "교훈: E1 포렌식 하네스의 발화 엔트로피 하한과 shuffle(y) 대조군으로 영구 봉인",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "T1-E_ood_local",
+      "name": "T1-E 방향 B 장점 흡수형 (Block 0 기호·가림 불변 JEPA + Block 1 BCE-Dice/교차모달)",
+      "origin": "step2_xray_direction_b_20261207",
+      "slot": "feedback_rule",
+      "physics_law": "M2 선형헤드 유지 + Block 0 기호무시·가림 자기지도 일관성 및 입자 기하보존 + Block 1 BCE-Dice·교차모달·D22 범위 정렬",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "zero_shock_swap"
+        ],
+        "description": "0에폭 즉시 무충격 Swap(55.0->61.1%)이 최우선일 때 소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6111,
+          "ood_accuracy": 0.6111,
+          "swap_0ep_acc": 0.55,
+          "swap_recovered_acc": 0.6111,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 570.8,
+          "sec_per_epoch": 23.218,
+          "extra_params": 11215,
+          "code_complexity_lines": 78,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1111,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T12:48:32Z",
+          "notes": "Step 2 T1 bake-off (T1-E: OOD-Inv Local (B0+B1))"
+        }
+      ],
+      "absorption_notes": "Step 2 X-Ray로 적발된 Task S OOD -18%p 갭 정밀 타격 후보",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "DORMANT",
+          "reason": "무충격 Swap 특화 변종으로 잠든 DNA 보관",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-07T13:35:30Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "T1-E_ood_local_deq",
+      "name": "T1-E-DEQ 방향 B + 내부 1-Step DEQ 결합형",
+      "origin": "step2_xray_direction_b_20261207",
+      "slot": "feedback_rule",
+      "physics_law": "T1-E OOD 불변 국소 피드백 + T1-A 내부 1-Step DEQ (-67% VRAM, 1.85x 속도)",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": ""
+      },
+      "evidence_log": [
+        {
+          "run_id": "step2_t1_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6667,
+          "ood_accuracy": 0.6667,
+          "swap_0ep_acc": 0.3444,
+          "swap_recovered_acc": 0.6389,
+          "swap_retention": 0.9583,
+          "peak_vram_mb": 217.7,
+          "sec_per_epoch": 12.603,
+          "extra_params": 11215,
+          "code_complexity_lines": 82,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1111,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T12:54:22Z",
+          "notes": "Step 2 T1 bake-off (T1-E-DEQ: T1-E + 1-Step DEQ)"
+        },
+        {
+          "run_id": "step3_t2_task_c_s42",
+          "task": "task_c",
+          "accuracy": 0.86,
+          "ood_accuracy": 0.86,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 45.1,
+          "sec_per_epoch": 3.991,
+          "extra_params": 984,
+          "code_complexity_lines": 82,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.14,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-07T13:51:23Z",
+          "notes": "Step 3 T2 static bake-off (Champ: T1-E-DEQ (Online Local))"
+        },
+        {
+          "run_id": "step3_t2_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6111,
+          "ood_accuracy": 0.6111,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 218.8,
+          "sec_per_epoch": 12.272,
+          "extra_params": 11215,
+          "code_complexity_lines": 82,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1389,
+          "forgetting_drop": 0.74,
+          "timestamp_utc": "2026-12-07T14:09:12Z",
+          "notes": "Step 3 T2 static bake-off (Champ: T1-E-DEQ (Online Local))"
+        },
+        {
+          "run_id": "step4a_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.6167,
+          "ood_accuracy": 0.6167,
+          "swap_0ep_acc": 0.3333,
+          "swap_recovered_acc": 0.6111,
+          "swap_retention": 0.9909,
+          "peak_vram_mb": 214.0,
+          "sec_per_epoch": 12.816,
+          "extra_params": 0,
+          "code_complexity_lines": 82,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1389,
+          "forgetting_drop": 0.75,
+          "timestamp_utc": "2026-12-08T02:45:03Z",
+          "notes": "Step 4-A Topic 3 (Champ: T1-E-DEQ (Base))"
+        }
+      ],
+      "absorption_notes": "OOD 정확도 돌파와 저메모리/고속화를 동시 달성하는지 1변수 애블레이션",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "Step 2-B 엄격 D169 라쳇 7배 초과 통과 (Task S +10.56%p, dU=+0.1041, VRAM -58.8%, 1.82x, 방화벽 0.0, shuffle=0.111 PASS) - 사용자 최종 승인",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-07T13:35:30Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "G1_wave_dirichlet_memory",
+      "name": "G1-Wave 4축 네모로직 + 유한 디리클레/푸리에 복소 파동 중첩 기억",
+      "origin": "user_wave_riemann_insight_20261208",
+      "slot": "memory_geometry",
+      "physics_law": "선발 숫자 집합 S -> 복소 파동 W_lin(이동불변) + 유한 디리클레 D_S(크기불변) + 위상키·DG버킷 중첩 + 간섭계 배경 소거 (0% BP)",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": 2,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "요동치는 장 자체를 기억으로 사용 — 연속 학습 망각 방어 및 교집합 무왜곡 보존 검증"
+      },
+      "evidence_log": [
+        {
+          "run_id": "g1_wave_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5778,
+          "ood_accuracy": 0.5778,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 217.0,
+          "sec_per_epoch": 21.444,
+          "extra_params": 0,
+          "code_complexity_lines": 130,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1333,
+          "forgetting_drop": 0.09,
+          "timestamp_utc": "2026-12-07T20:58:04Z",
+          "notes": "G1-Wave 실전 (T1-E_plus_G1-Wave_Sleep): TaskS=0.5778, Continual A_after=0.600, B_after=0.637, H-Mean=0.618"
+        },
+        {
+          "run_id": "step4b_task_s_s42",
+          "task": "task_s",
+          "accuracy": 0.5722,
+          "ood_accuracy": 0.5722,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 214.0,
+          "sec_per_epoch": 15.138,
+          "extra_params": 0,
+          "code_complexity_lines": 148,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1667,
+          "forgetting_drop": 0.16,
+          "timestamp_utc": "2026-12-08T02:05:49Z",
+          "notes": "Step 4-B Helix-CLS WakeOnNeed: Static=0.5722 (wake=0.0%), Continual H-Mean=0.670 (A=0.590, B=0.775, drift=1.335)"
+        }
+      ],
+      "absorption_notes": "3대 안전장치(복소 위상 보존, 위상키 바인딩, DG 희소 버킷)로 결합 문제·용량 한계 해결",
+      "plugin_ref": "",
+      "version": "0.1.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "G1-Wave & Step 4-B 실증(연속학습 H-Mean 67.0~68.5%, 홀로그램 100%, 16KB 박제) -> 사용자 1단계 승인으로 통합 기억 슬롯 ACTIVE_CORE 승격",
+          "approver": "user_stage1_approval",
+          "timestamp_utc": "2026-12-08T03:31:27Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "G2_shader_earlyz_dof_text",
+      "name": "G2-Shader (Early-Z 깊이 버퍼 + Shadow-Wall Bloom + DoF 조리개)",
+      "origin": "phase9b_gpu_shader_pipeline_20261210",
+      "slot": "memory_geometry",
+      "physics_law": "0% Attention O(L*K) CDMA 텍스트 제약 전파에 학습된 문장경계 불투명 벽(Shadow-Wall Raymarched Bloom), 미분 가능 1홉 파트너 CDMA 반향, Early-Z 깊이 버퍼 z_t 및 피사계 심도(DoF) 조리개 dof_w 결합 (+134 params)",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "Helix v6.0 기본 텍스트·관계 추론 코어 (상시 활성)"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase10_v60_3seed_20261210",
+          "task": "task_a_clean_3d_6d_storm_3seed",
+          "accuracy": 0.9965,
+          "ood_accuracy": 0.9585,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 134,
+          "code_complexity_lines": 155,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1283,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-10T02:15:53Z",
+          "notes": "3-Seed(42,137,2026) 3/3 완승: Clean 99.7±0.4%, 3D-Storm 96.1±2.7%, 6D-Storm 91.8±5.9%, AVG3 95.9±3.0% (vs M1 74.8±10.8%, TF 32.3±2.6%). Early-Z 배경 폐기율 Clean 54.4%->3D 64.9%->6D 72.1%."
+        }
+      ],
+      "absorption_notes": "단 +134 파라미터 추가만으로 Task A 3D/6D 미학습 방해 폭풍을 정면 돌파 (3-시드 평균: Clean 99.7±0.4%, 3D 96.1±2.7%, 6D 91.8±5.9%, M1 대비 +21.1%p 및 분산 3.7배 축소). 후처리 온도 보정(T=1.56)은 3D ECE를 0.038->0.021로 줄이나 Clean ECE와 트레이드오프가 있어 옵션으로 분리.",
+      "plugin_ref": "src/coord_space/dna_vault/shader_pipeline_ops.py::ShaderG2TextPropagator",
+      "version": "6.0.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "Phase 9B/10 공식 3-시드(42,137,2026) 3/3 완승 및 shuffle(y) 100% 통과 후 2026-12-10 사용자 1단계 승격 승인",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-10T02:15:53Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "M2_prim_island_cfar_multihop",
+      "name": "Prim-CFAR (Prim 확장 섬 + 쌍안정 CDMA 리피터 + 레이더 CFAR 적응 문턱)",
+      "origin": "phase7_prim_phase9a_cfar_20261210",
+      "slot": "memory_geometry",
+      "physics_law": "0% Attention O(L*K) Prim 최소 신장 섬 확장(최소 면적 정규화 +0.15*area) + 쌍안정 Sigmoid CDMA 리피터 + 원점 전역 핑 기반 실시간 레이더 CFAR 적응 문턱 th_cfar = base_th + k1*clutter_rms + k2*bg_floor (+2 params)",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "Helix v6.0 다중 홉 초장거리 관계 추론 코어 (상시 활성, 최적 50ep)"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase10_v60_3seed_20261210",
+          "task": "task_r_1to12hop_3d_storm_3seed",
+          "accuracy": 0.9958,
+          "ood_accuracy": 0.9762,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 2,
+          "code_complexity_lines": 110,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.1242,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-10T02:15:53Z",
+          "notes": "3-Seed(42,137,2026) 3/3 완승 (50ep 최적점): 1~2h 99.6±0.3%, 4~5h 98.8±0.4%, 3D-Storm 96.4±0.7%, 6~8h 98.0±0.8%, 10~12h(6배 ZS) 95.3±2.1%, 5관문 AVG 97.6±0.6% (vs Fixed 63.2±21.4%, TF 31.9±2.9%)."
+        }
+      ],
+      "absorption_notes": "1~2홉만 학습하고 10~12홉(6배 길이) 제로샷 외삽 95.3±2.1% 달성! 특히 단 +2 파라미터 CFAR이 기존 Fixed 문턱의 Seed 137 수렴 붕괴(33.0%)를 완전히 근절 (5관문 AVG 63.2±21.4% -> 97.6±0.6%, 분산 37.5배 축소).",
+      "plugin_ref": "src/coord_space/dna_vault/bat_sonar_radar.py::PrimIslandCFARPropagator",
+      "version": "6.0.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "Phase 9A/10 공식 3-시드(42,137,2026) 3/3 완승, 시드 분산 37.5배 축소 및 shuffle(y) 통과 후 2026-12-10 사용자 1단계 승격 승인",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-10T02:15:53Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "R1_bat_sonar_prerouter_ood_radar",
+      "name": "BatSonar-Radar (원점 '나' 박쥐 소나 사전 라우터 · OOD 환각 차단 · 도플러 수면 레이더)",
+      "origin": "phase9a_origin_self_bat_sonar_20261210",
+      "slot": "boundary_gate",
+      "physics_law": "원점 '나(Self)' 불변 파일럿에서 전역 핑 발사 -> (1) CFAR 신호대클러터비(SCR)로 미저장·취소·타범위 질의를 ABSTAIN_MISSING으로 환각 차단 & 모순 충돌 ABSTAIN_CONFLICT 감지, (2) 도플러 위상 변화 ΔΦ로 급변 버킷만 선택 수면, (3) ~12K 초경량 1회 소나 핑으로 ShaderG2Text vs Prim-CFAR 사전 분기(연산 2.00x -> 1.03x)",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "Helix v6.0 원점 안전 경계·사전 라우팅 코어 (상시 활성)"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase10_v60_3seed_20261210",
+          "task": "unified_7arena_routing_and_ood_radar_3seed",
+          "accuracy": 0.9769,
+          "ood_accuracy": 1.0,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 12193,
+          "code_complexity_lines": 190,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.125,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-10T02:15:53Z",
+          "notes": "3-Seed(42,137,2026): 7관문 BatSonar Pre-Router 97.7±0.2% @ 1.03x (Cascade 97.6±0.3% @ 1.04x vs Dual 88.2±1.0% @ 2.00x), Known 100.0±0.0%, OOD 환각 차단 100.0±0.0%, 모순 감지 100.0%, 도플러 선택 수면 82.4% 절감."
+        }
+      ],
+      "absorption_notes": "7관문 통합 평가 3-시드 평균 97.7±0.2% @ 1.03x 연산 (Dual Switcher 2.00x 88.2±1.0% 대비 연산 -48.5% 절감 + 정확도 +9.5%p). OOD/취소/타범위 환각 차단 3-시드 전원 100.0±0.0% (AUROC 1.0000), 모순 감지 100.0%, 도플러 수면 연산 82.4% 절감.",
+      "plugin_ref": "src/coord_space/dna_vault/bat_sonar_radar.py::BatSonarPreRouter+AcousticBatSonarRadar",
+      "version": "6.0.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "Phase 9A/10 공식 3-시드(42,137,2026) 7관문 97.7%@1.03x 및 OOD 환각 차단 100% 입증 후 2026-12-10 사용자 1단계 승격 승인",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-10T02:15:53Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "G1_acoustic_wave_hybrid_v60",
+      "name": "AcousticWave-v5.6 + Hybrid-Chronobreak (MP3·ANC·연속위상·Shazam + I/P프레임 시간세포 장기기억)",
+      "origin": "phase6_acoustic_phase7_hybrid_phase8_1000t_20261210",
+      "slot": "memory_geometry",
+      "physics_law": "연속 위상 범위 반송파 ks=exp(iθ) + 비포화 Softplus MP3 심리음향 마스킹(96% 잡담 0비트) + ANC 180° 역위상 상쇄 간섭(-α*W_old+W_new) + Shazam O(1) 개체 피크 라우팅(route_key=k_ent) + 1층 상태 파동(I-Frame) + 2층 결정론 이벤트 리플레이(P-Frame) + 시간세포(Chronobreak) 2계층 하이브리드 기억",
+      "status": "ACTIVE_CORE",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [],
+        "description": "Helix v6.0 0-BP 초장기 스트리밍·시간여행 기억 코어 (상시 활성, 포맷 스키마 v6.0 고정)"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase10_v60_3seed_20261210",
+          "task": "task_e_1000t_0bp_stream_and_hybrid5_3seed",
+          "accuracy": 0.9989,
+          "ood_accuracy": 1.0,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 1.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 0,
+          "code_complexity_lines": 480,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.141,
+          "forgetting_drop": 0.0,
+          "timestamp_utc": "2026-12-10T02:15:53Z",
+          "notes": "3-Seed(42,137,2026) 3/3 완승: Task E 99.9±0.2%, 200t/500t/1,000t 모두 100.0±0.0%, 1,000t rule_update 100.0±0.0% (vs NoANC 5.8±1.2%), 5,280B (1,372.3x 압축 vs TF 7.25MB), 잡담 96.02% 마스킹, Hybrid 5-Extreme 100.0% (14.4KB / 18.5KB)."
+        }
+      ],
+      "absorption_notes": "3-시드 전원 Task E 99.9±0.2%, 200t/500t/1,000t 0-BP 스트림 100.0±0.0%, ANC 수정 100.0±0.0% (NoANC 5.8%). 1,000턴 기준 5,280B(5.16KB)로 Transformer KV-캐시(6.91MB, 12.8%) 대비 1,372.3배 압축, 500t->1,000t 추가 메모리 0B! 하이브리드 5대 극한 스트레스(1000t, 2비트+60%손상, 12홉파생, 1000틱 크로노브레이크, 50% 패치드리프트) 100.0%.",
+      "plugin_ref": "src/coord_space/dna_vault/acoustic_wave_memory.py+hybrid_constellation_memory.py",
+      "version": "6.0.0",
+      "transitions": [
+        {
+          "from_status": "INCUBATING",
+          "to_status": "ACTIVE_CORE",
+          "reason": "Phase 6/7/8/10 공식 3-시드(42,137,2026) 1,000턴 0-BP 100%(1,372.3배 압축) 및 shuffle(y) 통과 후 2026-12-10 사용자 1단계 승격 승인",
+          "approver": "human_stage1",
+          "timestamp_utc": "2026-12-10T02:15:53Z"
+        }
+      ]
+    },
+    {
+      "dna_id": "D_euler_degree_symbolic_replay",
+      "name": "오일러 위상 차수(홀수/짝수) 센서 — 심볼릭 리플레이 특화 DORMANT",
+      "origin": "phase7_modular_tournament_20261208",
+      "slot": "memory_geometry",
+      "physics_law": "노드 차수 홀짝성(오일러 한붓그리기 위상 불변량)으로 체인 시작점·종착점·단절점 식별",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "symbolic_graph_replay"
+        ],
+        "description": "심볼릭 P-Frame 이벤트 그래프 위상 검증 및 오일러 경로 단절 감지 시 재소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase7_partB_20261208",
+          "task": "task_r_4to5hop_ablation",
+          "accuracy": 0.748,
+          "ood_accuracy": 0.228,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": 0.125,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-10T02:15:53Z",
+          "notes": "신경망 단독 4~5홉 22.8% 반증; 심볼릭 그래프 차수 검증 특화로 DORMANT 보관"
+        }
+      ],
+      "absorption_notes": "정직한 반증 기록: Phase 7 신경망 단독(M3_EulerDegree) 4~5홉 22.8%, C1(Prim+Euler) 45.8%로 순수 M2_PrimIsland(96.0%) 대비 신경망 내 차수 혼선 확인 -> 신경 코어 채택 기각, 심볼릭 리플레이 전용 DORMANT 보관.",
+      "plugin_ref": "src/coord_space/dna_vault/prim_constellation_prop.py::EulerDegreeOnlyPropagator",
+      "version": "1.0.0",
+      "transitions": []
+    },
+    {
+      "dna_id": "D_shader_skinning_uv_camera_projector",
+      "name": "스키닝 뼈대·UV 분리·버텍스 카메라 3-관점 투영기 (0-BP 유추 전이)",
+      "origin": "phase9b_part1_local_shader_20261210",
+      "slot": "memory_geometry",
+      "physics_law": "불변 관계 뼈대(BoneSkeleton)와 개체 텍스처(UV) 100% 분리 + 단일 복소 메시 파동장에 카메라 행렬(CAM_VIEW) 곱셈으로 3관점 무손실 투영, 0-BP ANC 뼈대 자리교환, 미학습 신조어 UV 리스키닝 9홉 제로샷 전이",
+      "status": "DORMANT",
+      "scale_trigger": {
+        "min_grid_size": null,
+        "min_num_episodes": null,
+        "min_continual_tasks": null,
+        "min_param_count": null,
+        "required_tags": [
+          "multiview_analogical_transfer",
+          "zero_bp_reskinning"
+        ],
+        "description": "다관점(현실/동화/상상) 월드모델 투영 및 신도메인 0-BP 유추 리스키닝 필요 시 자동 재소환"
+      },
+      "evidence_log": [
+        {
+          "run_id": "phase9b_part1_20261210",
+          "task": "skinning_uv_vertex_camera_local_proof",
+          "accuracy": 1.0,
+          "ood_accuracy": 1.0,
+          "swap_0ep_acc": 0.0,
+          "swap_recovered_acc": 0.0,
+          "swap_retention": 0.0,
+          "peak_vram_mb": 0.0,
+          "sec_per_epoch": 0.0,
+          "extra_params": 0,
+          "code_complexity_lines": 0,
+          "forensic_passed": true,
+          "shuffle_control_passed": true,
+          "shuffle_control_acc": null,
+          "forgetting_drop": null,
+          "timestamp_utc": "2026-12-10T02:15:53Z",
+          "notes": "3-관점 100%(18/18), 0-BP 뼈대교환 100%(18/18), UV 리스키닝 9홉 100%(30/30), Early-Z 10.11x"
+        }
+      ],
+      "absorption_notes": "Phase 9B Part 1 로컬 $0 검증 4/4 ALL PASS: 3-관점 투영 100.0%(18/18), 0-BP 자리교환 100.0%(18/18), UV 리스키닝 9홉 30종 100.0%(30/30), Early-Z 90% 폐기 10.11배 가속. v6.1+ 멀티뷰 세계모델 확장용 DORMANT.",
+      "plugin_ref": "src/coord_space/dna_vault/shader_pipeline_ops.py::SkinningUVMemoryProjector",
+      "version": "1.0.0",
+      "transitions": []
+    }
+  ]
+}

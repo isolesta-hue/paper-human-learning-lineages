@@ -1,0 +1,20 @@
+[package]
+name = "helix_core_rs"
+version = "0.1.0"
+edition = "2021"
+description = "Helix Signal-Wave JEPA native Rust core (0% Attention, 0% Softmax, branchless SIMD + O(L log L) optical time reflection)"
+
+[lib]
+name = "helix_core_rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+num-complex = "0.4"
+rustfft = "6.2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -564,7 +564,8 @@ Step 13까지 개별 추론 부품들은 라디오 채널을 하나씩 골라 �
 - **다미 4판 (`Helix v4 → v6.0 → Prism-Field 2.0 v16.0-320M` 및 `Dami Studio 2.1`, Step 1–32) 및 논문 2.0~4.0**: **Gemini / Antigravity (Google)**가 `coord_space_ai/` 전 모듈(`crates/helix_core_rs/` `ABI 8090`, `Signal-Wave JEPA v7.0→v16.0`, `white_light_prism.py`, `unified_wave_field.py`, `wave_proprioception.py`, `gpu_prism_engine.py`, `dami_agent_harness.py`, `visual_output_board.py`, `ara_wave_bridge_mcp.py`, `Dami Studio 2.1`)을 구현하고 로컬·클라우드 검증, 7대 공개 벤치마크 블라인드 평가, 음성 대조군을 실행했으며, 저자의 승인 아래 논문 2.0~4.0 업데이트를 작성했다.
 - **아이디어 토론**: **ChatGPT (OpenAI)**와 **Gemini (Google)**를 개념 토론에 활용했고, 모든 가설은 오직 실험으로 채택 또는 반증했다.
 - **학습·평가 자료**: 결정론적 코드 생성기와 공개 오픈 라이선스 데이터셋(`TinyStories-korean-edu`, `wikimedia/wikipedia`, `ko/en.wiktionary`, `skt/kobest_v1`, `klue`, `openbookqa`, `ai2_arc`, `sciq`, `pkavumba/balanced-copa`, `allenai/art`, `HAERAE-HUB/HAE_RAE_BENCH_1.1`, `HAERAE-HUB/KMMLU`, `dmayhem93/agieval-sat-math/en`, `cais/mmlu`, `truthful_qa`, `Rowan/hellaswag`, `winogrande`)을 `0%` LLM 증류 · `0%` 봉인 시험 유출(`D139_clean`) 원칙 아래 사용했다.
-- **감사의 글**: 본 독립 연구는 개인 저사양 4GB RAM PC와 자비 클라우드 GPU 크레딧으로 수행되었습니다. 자발적 후원은 0%-어텐션 파동 지능 연구의 클라우드 연산 자원과 연구 도구 유지에 직접 쓰입니다.
+- **Zenodo DOI · 기초 가중치 · 웹 체험판**: 판 4.0 DOI [10.5281/zenodo.25565289](https://doi.org/10.5281/zenodo.25565289) · 기초 가중치(`v16.0-320M` & `v15.0-63M`): [huggingface.co/isolesta/dami-prism-field-2.0](https://huggingface.co/isolesta/dami-prism-field-2.0) · 웹 라이브 체험판: [huggingface.co/spaces/isolesta/dami-studio-prism-field](https://huggingface.co/spaces/isolesta/dami-studio-prism-field).
+- **감사의 글**: 본 독립 연구는 개인 저사양 4GB RAM PC와 자비 클라우드 GPU 크레딧으로 수행되었습니다. 자발적 후원([ko-fi.com/isolesta](https://ko-fi.com/isolesta))은 0%-어텐션 파동 지능 연구의 클라우드 연산 자원과 연구 도구 유지에 직접 쓰입니다.
 
 ---
 

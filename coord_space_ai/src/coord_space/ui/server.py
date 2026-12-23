@@ -498,11 +498,19 @@ class DamiStudioController:
         lib_path: Optional[Path] = None,
         notebook_path: Optional[Path] = None,
         seed_starter_demo: bool = True,
+        jepa_path: Optional[Path] = None,
+        public_demo_mode: Optional[bool] = None,
     ) -> None:
         self.brain_label = "신규 경량 두뇌 (D=256 · 데모 시드)"
         self.lib_label = "내장 기본 참고서 (잠금)"
         self.brain_path = Path(brain_path) if brain_path else None
         self.lib_path = Path(lib_path) if lib_path else None
+        env_jepa = os.environ.get("DAMI_JEPA_PATH", "").strip()
+        self.explicit_jepa_path: Optional[Path] = Path(jepa_path) if jepa_path else (Path(env_jepa) if env_jepa else None)
+        if public_demo_mode is None:
+            self.public_demo_mode: bool = os.environ.get("DAMI_PUBLIC_DEMO", "").strip().lower() in ("1", "true", "yes", "on")
+        else:
+            self.public_demo_mode = bool(public_demo_mode)
         if notebook_path is not None:
             self.notebook_path: Optional[Path] = Path(notebook_path)
         elif self.brain_path is not None:
@@ -621,6 +629,8 @@ class DamiStudioController:
             "helix_signal_wave_jepa_elastic_v75.helixjepa.npz",
             "helix_signal_wave_jepa_base_v7.helixjepa.npz",
         )
+        if self.explicit_jepa_path is not None:
+            jepa_candidates.append(self.explicit_jepa_path)
         if self.lib_path is not None:
             for jn in jepa_names:
                 jepa_candidates.append(self.lib_path.with_name(jn))
@@ -852,6 +862,7 @@ class DamiStudioController:
             {
                 "brain_label": self.brain_label,
                 "lib_label": self.lib_label,
+                "public_demo_mode": bool(self.public_demo_mode),
                 "tick": int(self.runtime.agent.tick),
                 "axis_mode": self.axis_mode,
                 "current_axis": self.current_axis,
@@ -1481,7 +1492,7 @@ class DamiStudioController:
 
         # (0.2) 자연어 유튜브 영상 학습 명령 (URL이 포함되거나 유튜브 학습 지시 시!)
         m_yt = re.search(r"https?://(?:www\.|m\.)?(?:youtube\.com/watch\?[^\s]+|youtu\.be/[^\s]+|youtube\.com/shorts/[^\s]+)", msg)
-        if m_yt:
+        if m_yt and not self.public_demo_mode:
             yt_url = m_yt.group(0).rstrip(".,);!?'\"")
             out = self.runtime.sensory_cortex.study_youtube_url(url=yt_url, allow_network=True)
             last_mp = out.pop("last_percept", None)
@@ -1539,7 +1550,7 @@ class DamiStudioController:
             }
 
         # (0.4) 자연어 자율학습 / 자가학습 시작 명령
-        if any(k in low for k in ("자율학습", "자가학습", "자가놀이", "사고실험", "혼자 공부", "스스로 공부")) and any(
+        if (not self.public_demo_mode) and any(k in low for k in ("자율학습", "자가학습", "자가놀이", "사고실험", "혼자 공부", "스스로 공부")) and any(
             v in low for v in ("시작", "해줘", "해봐", "돌려", "실행", "켜", "해 ", "할래", "해보자")
         ):
             one_shot = any(o in low for o in ("한 번", "한번", "1회"))
@@ -2657,11 +2668,13 @@ def create_app(
     lib_path: Optional[Path] = None,
     notebook_path: Optional[Path] = None,
     seed_starter_demo: bool = True,
+    jepa_path: Optional[Path] = None,
+    public_demo_mode: Optional[bool] = None,
 ) -> FastAPI:
     app = FastAPI(
         title="Dami Studio — Helix 0% Attention Wave AI",
-        version="1.1.0",
-        description="다미 4판 (0% Attention · 0% Softmax · 3-Pane Thinking/Chat/Avatar Studio)",
+        version="2.1.0",
+        description="다미 4판 (0% Attention · 0% Softmax · Prism-Field 2.0 · VisualOutputBoard · Ara MCP)",
     )
     app.add_middleware(
         CORSMiddleware,
@@ -2675,6 +2688,8 @@ def create_app(
         lib_path=lib_path,
         notebook_path=notebook_path,
         seed_starter_demo=seed_starter_demo,
+        jepa_path=jepa_path,
+        public_demo_mode=public_demo_mode,
     )
     app.state.controller = controller
 
@@ -3313,12 +3328,16 @@ def create_app(
 
     @app.post("/api/save_brain")
     def api_save_brain() -> Dict[str, Any]:
+        if controller.public_demo_mode:
+            raise HTTPException(status_code=403, detail="공개 웹 데모 모드에서는 로컬 디스크 저장이 비활성화되어 있습니다.")
         res = controller.save_persistent_state()
         return {"ok": True, **res, "status": controller.get_status()}
 
     @app.post("/api/git_pull_code")
     def api_git_pull_code() -> Dict[str, Any]:
         """GitHub 원격 저장소에서 최신 다미 엔진 코드를 안전하게(--ff-only) 가져온다 (기억 파일 .helixmem은 무영향)."""
+        if controller.public_demo_mode:
+            raise HTTPException(status_code=403, detail="공개 웹 데모 모드에서는 코드 업데이트 명령이 비활성화되어 있습니다.")
         repo_root = Path(__file__).resolve().parents[3]
         try:
             proc = subprocess.run(
@@ -3335,6 +3354,8 @@ def create_app(
 
     @app.post("/api/shutdown")
     def api_shutdown() -> Dict[str, Any]:
+        if controller.public_demo_mode:
+            raise HTTPException(status_code=403, detail="공개 웹 데모 모드에서는 서버 종료가 비활성화되어 있습니다.")
         controller.runtime.autonomous_scheduler.stop_background(reason="shutdown")
         res = controller.save_persistent_state()
 
@@ -3442,6 +3463,8 @@ def create_app(
     @app.post("/api/sensory/study_youtube")
     def api_sensory_study_youtube(req: YouTubeStudyRequest) -> Dict[str, Any]:
         """Step 5.8 유튜브 공개 URL 자율 감각·개념 학습 엔드포인트."""
+        if controller.public_demo_mode:
+            raise HTTPException(status_code=403, detail="공개 웹 데모 모드에서는 외부 URL 크롤링이 비활성화되어 있습니다.")
         out = controller.runtime.sensory_cortex.study_youtube_url(
             url=req.url,
             concept_override=req.concept_override,
@@ -3485,6 +3508,8 @@ def create_app(
 
     @app.post("/api/autonomous/start")
     def api_autonomous_start(req: AutonomousStartRequest) -> Dict[str, Any]:
+        if controller.public_demo_mode:
+            raise HTTPException(status_code=403, detail="공개 웹 데모 모드에서는 백그라운드 자율학습 스레드가 비활성화되어 있습니다.")
         sched = controller.runtime.autonomous_scheduler
         if req.youtube_url:
             sched.enqueue_youtube_url(req.youtube_url)
@@ -3533,6 +3558,8 @@ def create_app(
 
     @app.post("/api/autonomous/queue_youtube")
     def api_autonomous_queue_youtube(req: YouTubeStudyRequest) -> Dict[str, Any]:
+        if controller.public_demo_mode:
+            raise HTTPException(status_code=403, detail="공개 웹 데모 모드에서는 외부 URL 예약이 비활성화되어 있습니다.")
         q_out = controller.runtime.autonomous_scheduler.enqueue_youtube_url(req.url)
         return {"ok": bool(q_out.get("ok")), "queue": q_out, "autonomous_study": controller.runtime.autonomous_scheduler.get_status()}
 

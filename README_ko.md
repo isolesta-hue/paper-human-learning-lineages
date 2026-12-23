@@ -1,6 +1,6 @@
 # 파동이야말로 모든 것을 아우른다 — Helix / 다미 0% 어텐션 파동-물리 AI 논문 · 오픈소스 코드 · Ara Wave-Bridge MCP (4.0판)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23585254.svg)](https://doi.org/10.5281/zenodo.23585254)
+[![DOI v4.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25565289.svg)](https://doi.org/10.5281/zenodo.25565289) [![Hugging Face Models](https://img.shields.io/badge/HuggingFace-Weights%20(320M%20%26%2063M)-yellow)](https://huggingface.co/isolesta/dami-prism-field-2.0) [![Live Demo Space](https://img.shields.io/badge/HuggingFace-Live%20Demo%20Space-blue)](https://huggingface.co/spaces/isolesta/dami-studio-prism-field) [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b)](https://ko-fi.com/isolesta)
 
 **isolesta-hue** (독립 연구자)
 
@@ -9,9 +9,12 @@
 - **논문 2 (4.0판, 2026-12-23 — *파동이야말로 모든 것을 아우른다*: 다미 1~4판 · `Prism-Field 2.0` · `5×` 스케일링 법칙 `320M` · 7대 블라인드 벤치마크 `7,429`문항 · `Dami Studio 2.1` · `Ara Wave-Bridge MCP` & 3대 계보 로드맵)**: 한국어 [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · 영어 원문 [`paper2/PAPER.md`](paper2/PAPER.md) · 검증 그림 [`paper2/figures/`](paper2/figures/) (`fig1~fig12`)
 - **오픈소스 코드 & `Dami Studio 2.1` (`coord_space_ai/`)**: [`coord_space_ai/README.md`](coord_space_ai/README.md) · 순수 Rust SIMD `ABI 8090` (`crates/helix_core_rs/`) · 재현 검증 스위트(`28/28 PASS`)
 - **오프라인 `Ara Wave-Bridge MCP` (기존 LLM/SLM 플러그인)**: [`coord_space_ai/MCP_ARA_WAVE_BRIDGE.md`](coord_space_ai/MCP_ARA_WAVE_BRIDGE.md) — 100% 로컬 `stdio` JSON-RPC 2.0 (`5`종 파동 도구 · 외부 전송 `0%`)
+- **기초 사전학습 가중치 (`v16.0-320M` & `v15.0-63M`, Hugging Face)**: [isolesta/dami-prism-field-2.0](https://huggingface.co/isolesta/dami-prism-field-2.0)
+- **웹 브라우저 라이브 체험판 (`Dami Studio 2.1`, Hugging Face Space)**: [isolesta/dami-studio-prism-field](https://huggingface.co/spaces/isolesta/dami-studio-prism-field)
+- **독립 연구 후원**: [Ko-fi (`ko-fi.com/isolesta`)](https://ko-fi.com/isolesta)
 - **논문 1 (1.0판, 2026-10-23 — 다미 1판 & 봉인 시험 v1, 원판 보존)**: 한국어 [`paper1/PAPER_ko.pdf`](paper1/PAPER_ko.pdf) ([마크다운](paper1/PAPER_ko.md)) · 영어 [`paper1/PAPER.pdf`](paper1/PAPER.pdf) ([마크다운](paper1/PAPER.md))
 - **세이브 포인트 v2 (1.1판, 2026-11-05 — 봉인 시험 v2 덧붙임)**: [`paper1/SAVEPOINT_v2_ko.md`](paper1/SAVEPOINT_v2_ko.md) (영어: [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md))
-- **보관과 DOI**: Zenodo, [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254) (1.0판; 이후 GitHub 릴리스마다 새 DOI 부여).
+- **보관과 DOI**: Zenodo v4.0 [10.5281/zenodo.25565289](https://doi.org/10.5281/zenodo.25565289) (1.0판 원판: [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254)).
 - English guide: [`README.md`](README.md)
 
 ## 한눈에 보는 4개 판본 연구 여정

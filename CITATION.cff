@@ -6,8 +6,8 @@ authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
 version: "4.0"
-# doi: DOI of Version 1.0 (paper1/, preserved unchanged); each GitHub release receives its own DOI
-doi: "10.5281/zenodo.23585254"
+# Version 4.0 DOI (Version 1.0 preserved at 10.5281/zenodo.23585254)
+doi: "10.5281/zenodo.25565289"
 date-released: "2026-12-23"
 license: CC-BY-NC-4.0
 repository-code: "https://github.com/isolesta-hue/paper-human-learning-lineages"

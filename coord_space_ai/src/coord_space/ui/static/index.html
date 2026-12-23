@@ -737,6 +737,10 @@
   body.popout-board .vb-body { flex: 1 1 auto; min-height: 0; }
   body.popout-board .vb-stage { flex: 1 1 auto; max-height: none; }
   body.popout-board #vbImg { max-height: calc(100vh - 130px); width: auto; }
+  /* 공개 웹 데모(Hugging Face Space `DAMI_PUBLIC_DEMO=1`)에서 호스트 전용 버튼 숨김 */
+  body.public-demo-mode .host-only-btn {
+    display: none !important;
+  }
 </style>
 </head>
 <body>
@@ -882,13 +886,13 @@
     </div>
 
     <!-- Step 6B + Step 11: Autonomous Study, Multi-Stratum Rule Overlay & World-Model, YouTube -->
-    <button class="tb-btn tb-dev-only" id="btnAutoStudyTop" onclick="openDrawer('autonomous')" title="통합 자율학습(내면 좌표계 자가놀이·다층 규칙 샌드박스 + 유튜브 학습 + 앵커 점검)">
+    <button class="tb-btn tb-dev-only host-only-btn" id="btnAutoStudyTop" onclick="openDrawer('autonomous')" title="통합 자율학습(내면 좌표계 자가놀이·다층 규칙 샌드박스 + 유튜브 학습 + 앵커 점검)">
       🧠 자율학습 <span class="alert-dot" id="autoRunDot" style="background:var(--ok);"></span>
     </button>
     <button class="tb-btn tb-dev-only" onclick="openDrawer('worldrules')" title="5계층 탈착식 규칙 오버레이(S0~S4) · 이중 층위 학습 · 충돌 중재기 · 범용 4계층 월드모델">
       🧩 규칙 · 월드모델
     </button>
-    <button class="tb-btn tb-dev-only" onclick="openDrawer('autonomous', 'yt')" title="유튜브 공개 영상 URL을 다미의 시각·청각 파동 좌표계로 직접 학습">
+    <button class="tb-btn tb-dev-only host-only-btn" onclick="openDrawer('autonomous', 'yt')" title="유튜브 공개 영상 URL을 다미의 시각·청각 파동 좌표계로 직접 학습">
       ▶ 유튜브 학습
     </button>
 
@@ -943,8 +947,8 @@
   <div class="tb-right">
     <button class="tb-btn" id="btnVisualBoardTop" onclick="toggleVisualBoard()" title="다미의 비언어 시각 출력 보조 창(칠판) 열기/닫기">🎨 출력 창</button>
     <button class="tb-btn" id="btnBroadcastMode" onclick="toggleBroadcastClean()" title="OBS 방송용 클린 모드 전환 (Alt+B) — 개발자 메뉴를 숨기고 담백한 다미 화면만 표시">📺 방송 모드</button>
-    <button class="tb-btn tb-dev-only" onclick="saveBrainNow()" title="현재 파동 기억(.helixmem) 및 질문 공책 즉시 저장">💾 저장</button>
-    <button class="tb-btn tb-dev-only" onclick="shutdownStudio()" title="기억·공책 자동 저장 후 안전 종료" style="color:var(--danger);border-color:rgba(224,108,101,0.4);">⏻ 종료</button>
+    <button class="tb-btn tb-dev-only host-only-btn" onclick="saveBrainNow()" title="현재 파동 기억(.helixmem) 및 질문 공책 즉시 저장">💾 저장</button>
+    <button class="tb-btn tb-dev-only host-only-btn" onclick="shutdownStudio()" title="기억·공책 자동 저장 후 안전 종료" style="color:var(--danger);border-color:rgba(224,108,101,0.4);">⏻ 종료</button>
   </div>
 </header>
 
@@ -1652,6 +1656,7 @@ async function bootStudio() {
 // ---- Status & Telemetry ----
 function applyStatus(st) {
   if (!st) return;
+  document.body.classList.toggle("public-demo-mode", Boolean(st.public_demo_mode));
   const snr = Number(st.mean_pilot_snr || 0).toFixed(3);
   const qCnt = (st.pending_quarantine || []).length;
   const cb = st.compute_backend || {};

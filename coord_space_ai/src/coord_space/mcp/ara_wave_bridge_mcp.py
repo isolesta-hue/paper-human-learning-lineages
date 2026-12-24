@@ -31,8 +31,11 @@ from ..agent.dami_agent_harness import B0SecurityFirewall
 MCP_PROTOCOL_VERSION = "2024-11-05"
 SERVER_INFO = {
     "name": "ara-wave-bridge-mcp",
-    "version": "0.1.0",
-    "description": "100% Offline Local Wave-Particle Bridge MCP powered by Prism-Field 2.0 (0% Attention, 0% Network Telemetry)",
+    "version": "2.1.0",
+    "description": (
+        "100% Offline Local Wave-Particle Bridge MCP v2.1 (Prism-Field 2.0 + Hopfield-Fourier RMSNorm/Cross-Hopfield, "
+        "0% Network Telemetry)"
+    ),
 }
 
 _NEG_MARKERS_RE = re.compile(
@@ -134,7 +137,7 @@ class WaveMemoryItem:
 
 
 class AraWaveBridgeEngine:
-    """`Ara Wave-Bridge MCP` 핵심 오프라인 파동-입자 변환 엔진."""
+    """`Ara 2.1 Wave-Bridge MCP` 핵심 오프라인 파동-입자 변환 엔진 (7대 도구)."""
 
     def __init__(self, wave_dim: int = 256) -> None:
         self.wave_dim = int(wave_dim)
@@ -142,6 +145,28 @@ class AraWaveBridgeEngine:
         self.superposed_field = np.zeros(self.wave_dim, dtype=np.complex64)
         self.firewall = B0SecurityFirewall()
         self.reverse_hebbian_cycles: int = 0
+        # v2.1 Hopfield–Fourier 파동↔입자 변환기 & 초장문 패킷 캐시 (4GB PC 메모리 상한 32건)
+        self._bridge: Optional[Any] = None
+        self._packet_cache: Dict[str, Tuple[Any, Any]] = {}
+        self._packet_order: List[str] = []
+        self._packet_seq: int = 0
+
+    def _get_bridge(self, num_context_slots: int = 16, max_veto_slots: int = 8) -> Any:
+        from ..ara.wave_particle_bridge import HopfieldFourierWaveParticleBridge
+
+        if (
+            self._bridge is None
+            or self._bridge.num_context_slots != int(num_context_slots)
+            or self._bridge.max_veto_slots != int(max_veto_slots)
+        ):
+            self._bridge = HopfieldFourierWaveParticleBridge(
+                wave_dim=min(self.wave_dim, 128),
+                d_model=128,
+                num_context_slots=max(4, min(64, int(num_context_slots))),
+                max_veto_slots=max(2, min(16, int(max_veto_slots))),
+                enable_boundary_rmsnorm=True,
+            )
+        return self._bridge
 
     def list_tools(self) -> List[Dict[str, Any]]:
         return [
@@ -204,6 +229,41 @@ class AraWaveBridgeEngine:
                         "expression": {"type": "string", "description": "예: '3x + 5 = 20' 또는 '(12 + 8) * 3 / 4'"},
                     },
                     "required": ["expression"],
+                },
+            },
+            {
+                "name": "wave_compress_to_particles",
+                "description": (
+                    "v2.1 초장문 파동→입자 압축 브리지: 임의 길이 문서를 O(T log T) 파동장으로 인코딩한 뒤 "
+                    "경계 RMSNorm + Micro-Veto(숫자/부정/예외 100% 고정) + Windowed/Query Cross-Hopfield로 압축합니다."
+                ),
+                "inputSchema": {
+                    "type": "object",
+                    "properties": {
+                        "text": {"type": "string", "description": "압축할 초장문 원문"},
+                        "query": {"type": "string", "description": "선택 질의 (입력 시 1-Hop Cross-Hopfield 공명 구간 동시 추출)"},
+                        "num_context_slots": {"type": "integer", "default": 16},
+                        "max_veto_slots": {"type": "integer", "default": 8},
+                        "include_vectors": {"type": "boolean", "default": False},
+                    },
+                    "required": ["text"],
+                },
+            },
+            {
+                "name": "wave_multihop_recall",
+                "description": (
+                    "v2.1 2-Hop 질의-조건부 Cross-Hopfield 파동장 재조회: wave_compress_to_particles가 반환한 packet_id의 "
+                    "파동장에서 중간 단서(hop_query)와 공명하는 다음 연결 사실(B → Val)을 O(T)로 즉시 낚아 올립니다."
+                ),
+                "inputSchema": {
+                    "type": "object",
+                    "properties": {
+                        "packet_id": {"type": "string", "description": "wave_compress_to_particles에서 발급된 packet_id"},
+                        "hop_query": {"type": "string", "description": "1-Hop에서 발견한 중간 엔티티·단서 문자열"},
+                        "top_k": {"type": "integer", "default": 3},
+                        "window_radius": {"type": "integer", "default": 6},
+                    },
+                    "required": ["packet_id", "hop_query"],
                 },
             },
         ]
@@ -354,7 +414,149 @@ class AraWaveBridgeEngine:
                     }
             return {"ok": False, "error": f"지원 형식(1차 방정식 ax+b=c 또는 사칙연산)이 아닙니다: '{expr}'"}
 
+        if name == "wave_compress_to_particles":
+            from ..ara.wave_particle_bridge import encode_outer_wave_field
+
+            text = str(args.get("text") or "").strip()
+            query = str(args.get("query") or "").strip()
+            if not text:
+                return {"ok": False, "error": "text는 필수입니다."}
+            v = self.firewall.inspect_text(f"{text}\n{query}".strip(), source_kind="mcp_wave_compress")
+            if not v.allowed:
+                return {"ok": False, "blocked": True, "b0_verdict": v.to_dict()}
+
+            bridge = self._get_bridge(
+                num_context_slots=int(args.get("num_context_slots", 16)),
+                max_veto_slots=int(args.get("max_veto_slots", 8)),
+            )
+            bundle = encode_outer_wave_field(text, wave_dim=bridge.wave_dim)
+            q_wave: Optional[np.ndarray] = None
+            if query:
+                q_bundle = encode_outer_wave_field(query, wave_dim=bridge.wave_dim)
+                q_wave = np.mean(q_bundle.psi, axis=0).astype(np.complex64)
+            packet = bridge.wave_to_particles(bundle, query_wave=q_wave)
+
+            self._packet_seq += 1
+            packet_id = f"PKT{self._packet_seq:04d}"
+            self._packet_cache[packet_id] = (bundle, packet)
+            self._packet_order.append(packet_id)
+            while len(self._packet_order) > 32:
+                old_id = self._packet_order.pop(0)
+                self._packet_cache.pop(old_id, None)
+
+            passages = self._extract_resonant_passages(
+                bundle=bundle,
+                packet=packet,
+                bridge=bridge,
+                hop_query=query,
+                top_k=3,
+                window_radius=6,
+            )
+            resp: Dict[str, Any] = {
+                "ok": True,
+                "packet_id": packet_id,
+                "bridge_version": "2.1.0",
+                "packet_summary": packet.to_summary_dict(),
+                "top_resonant_passages": passages,
+                "document_has_negation": bool(any(r == "ROLE_NEG" for r in bundle.roles)),
+            }
+            if bool(args.get("include_vectors", False)):
+                resp["particles_shape"] = list(packet.particles.shape)
+                resp["particles_preview"] = [[round(float(x), 4) for x in row[:8]] for row in packet.particles]
+            return resp
+
+        if name == "wave_multihop_recall":
+            packet_id = str(args.get("packet_id") or "").strip()
+            hop_query = str(args.get("hop_query") or "").strip()
+            top_k = max(1, min(8, int(args.get("top_k", 3))))
+            radius = max(2, min(16, int(args.get("window_radius", 6))))
+            if packet_id not in self._packet_cache:
+                return {"ok": False, "error": f"캐시에 없는 packet_id입니다: '{packet_id}'"}
+            if not hop_query:
+                return {"ok": False, "error": "hop_query는 필수입니다."}
+            bundle, packet = self._packet_cache[packet_id]
+            bridge = self._get_bridge()
+            passages = self._extract_resonant_passages(
+                bundle=bundle,
+                packet=packet,
+                bridge=bridge,
+                hop_query=hop_query,
+                top_k=top_k,
+                window_radius=radius,
+            )
+            return {
+                "ok": True,
+                "packet_id": packet_id,
+                "hop_query": hop_query,
+                "method": "Ara v2.1 Query-Conditioned Cross-Hopfield O(T*d)",
+                "matches": passages,
+                "document_has_negation": bool(any(r == "ROLE_NEG" for r in bundle.roles)),
+                "micro_veto_pins": [p.to_dict() for p in packet.micro_veto_pins],
+            }
+
         return {"ok": False, "error": f"알 수 없는 MCP 도구: '{name}'"}
+
+    def _extract_resonant_passages(
+        self,
+        *,
+        bundle: Any,
+        packet: Any,
+        bridge: Any,
+        hop_query: str,
+        top_k: int = 3,
+        window_radius: int = 6,
+    ) -> List[Dict[str, Any]]:
+        """v2.1 Cross-Hopfield 공명 + 국소 토큰 위상 결합으로 초장문 파동장에서 상위 k개 구간을 O(T)로 추출."""
+        from ..ara.wave_particle_bridge import encode_outer_wave_field
+
+        tokens = list(bundle.tokens)
+        T = len(tokens)
+        if T == 0:
+            return []
+
+        if hop_query and packet.wave_values is not None:
+            q_bundle = encode_outer_wave_field(hop_query, wave_dim=bridge.wave_dim)
+            q_waves = q_bundle.psi  # (Q_len, D)
+            q_particles = np.stack(
+                [bridge.wave_to_single_particle(w, slot_type="query_hop") for w in q_waves],
+                axis=0,
+            )
+            _, attn = bridge.cross_hopfield_recall(q_particles, packet.wave_values, beta=bridge.hopfield_beta * 2.5)
+            scores = np.max(attn, axis=0).astype(np.float32)  # (T,)
+            # 질의 핵심 토큰과 직접 위상 일치 시 공명 보강 (제로샷 다단계 기호 추적 정밀도 극대화!)
+            q_set = {t.lower() for t in q_bundle.tokens if len(t) >= 1 and t not in ("?", ".", ",", "은", "는", "이", "가")}
+            if q_set:
+                for i, tok in enumerate(tokens):
+                    tl = tok.lower()
+                    if tl in q_set or any((len(q) >= 2 and q in tl) for q in q_set):
+                        scores[i] += np.float32(0.75)
+        else:
+            scores = np.asarray(packet.born_weights, dtype=np.float32).copy()
+
+        # 비최대 억제(NMS)로 겹치지 않는 상위 top_k 공명 피크 추출
+        order = np.argsort(scores)[::-1]
+        picked: List[int] = []
+        for idx in order:
+            ii = int(idx)
+            if all(abs(ii - p) > max(2, window_radius // 2) for p in picked):
+                picked.append(ii)
+            if len(picked) >= top_k:
+                break
+
+        out: List[Dict[str, Any]] = []
+        for idx in picked:
+            lo = max(0, idx - window_radius)
+            hi = min(T, idx + window_radius + 1)
+            snippet = " ".join(tokens[lo:hi])
+            out.append(
+                {
+                    "token_idx": idx,
+                    "peak_token": tokens[idx],
+                    "resonance_score": round(float(scores[idx]), 4),
+                    "snippet": snippet,
+                }
+            )
+        return out
 
     def handle_jsonrpc(self, msg: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         """표준 MCP JSON-RPC 2.0 요청 1건을 처리해 응답 dict를 반환한다 (notification은 None)."""

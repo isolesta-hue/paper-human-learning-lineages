@@ -8,7 +8,7 @@ This repository publishes the research papers, verification records, **Edition 4
 
 - **Paper 2 (Version 4.0, 2026-12-23 — *Waves Embrace All*: Dami v1–v4 · `Prism-Field 2.0` · `5×` Scaling Law `320M` · 7-Benchmark Blind Baselines `7,429`Q · `Dami Studio 2.1` · `Ara Wave-Bridge MCP` & Three-Lineage Roadmap)**: [`paper2/PAPER.md`](paper2/PAPER.md) · Korean [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · Figures [`paper2/figures/`](paper2/figures/) (`fig1–fig12`)
 - **Open-Source Code & `Dami Studio 2.1` (`coord_space_ai/`)**: [`coord_space_ai/README.md`](coord_space_ai/README.md) · Pure Rust SIMD `ABI 8090` (`crates/helix_core_rs/`) · Verification suites (`28/28 PASS`)
-- **Offline `Ara Wave-Bridge MCP` (for any LLM/SLM)**: [`coord_space_ai/MCP_ARA_WAVE_BRIDGE.md`](coord_space_ai/MCP_ARA_WAVE_BRIDGE.md) — 100% local `stdio` JSON-RPC 2.0 (`5` wave tools, `0%` network telemetry)
+- **Offline `Ara Wave-Bridge MCP` (`v2.1.0`, for any LLM/SLM)**: [`coord_space_ai/MCP_ARA_WAVE_BRIDGE.md`](coord_space_ai/MCP_ARA_WAVE_BRIDGE.md) — 100% local `stdio` JSON-RPC 2.0 (`7` wave–particle tools incl. `RMSNorm` + `Micro-Veto` + `Cross-Hopfield` multi-hop recall, `0%` network telemetry)
 - **Base Checkpoints (`v16.0-320M` & `v15.0-63M`, Hugging Face)**: [isolesta/dami-prism-field-2.0](https://huggingface.co/isolesta/dami-prism-field-2.0)
 - **Interactive Live Demo (`Dami Studio 2.1`, Hugging Face Space)**: [isolesta/dami-studio-prism-field](https://huggingface.co/spaces/isolesta/dami-studio-prism-field)
 - **Support Independent Research**: [Ko-fi (`ko-fi.com/isolesta`)](https://ko-fi.com/isolesta)

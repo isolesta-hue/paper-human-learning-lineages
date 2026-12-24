@@ -8,7 +8,7 @@
 
 - **논문 2 (4.0판, 2026-12-23 — *파동이야말로 모든 것을 아우른다*: 다미 1~4판 · `Prism-Field 2.0` · `5×` 스케일링 법칙 `320M` · 7대 블라인드 벤치마크 `7,429`문항 · `Dami Studio 2.1` · `Ara Wave-Bridge MCP` & 3대 계보 로드맵)**: 한국어 [`paper2/PAPER_ko.md`](paper2/PAPER_ko.md) · 영어 원문 [`paper2/PAPER.md`](paper2/PAPER.md) · 검증 그림 [`paper2/figures/`](paper2/figures/) (`fig1~fig12`)
 - **오픈소스 코드 & `Dami Studio 2.1` (`coord_space_ai/`)**: [`coord_space_ai/README.md`](coord_space_ai/README.md) · 순수 Rust SIMD `ABI 8090` (`crates/helix_core_rs/`) · 재현 검증 스위트(`28/28 PASS`)
-- **오프라인 `Ara Wave-Bridge MCP` (기존 LLM/SLM 플러그인)**: [`coord_space_ai/MCP_ARA_WAVE_BRIDGE.md`](coord_space_ai/MCP_ARA_WAVE_BRIDGE.md) — 100% 로컬 `stdio` JSON-RPC 2.0 (`5`종 파동 도구 · 외부 전송 `0%`)
+- **오프라인 `Ara Wave-Bridge MCP` (`v2.1.0`, 기존 LLM/SLM 플러그인)**: [`coord_space_ai/MCP_ARA_WAVE_BRIDGE.md`](coord_space_ai/MCP_ARA_WAVE_BRIDGE.md) — 100% 로컬 `stdio` JSON-RPC 2.0 (`7`종 파동-입자 도구 · 경계 `RMSNorm` · `Micro-Veto` · 다단계 `Cross-Hopfield` 회상 · 외부 전송 `0%`)
 - **기초 사전학습 가중치 (`v16.0-320M` & `v15.0-63M`, Hugging Face)**: [isolesta/dami-prism-field-2.0](https://huggingface.co/isolesta/dami-prism-field-2.0)
 - **웹 브라우저 라이브 체험판 (`Dami Studio 2.1`, Hugging Face Space)**: [isolesta/dami-studio-prism-field](https://huggingface.co/spaces/isolesta/dami-studio-prism-field)
 - **독립 연구 후원**: [Ko-fi (`ko-fi.com/isolesta`)](https://ko-fi.com/isolesta)

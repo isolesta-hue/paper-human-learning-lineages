@@ -6,8 +6,12 @@ authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
 version: "5.0"
-# Prior archived Zenodo DOIs (Version 5.0 DOI mints automatically upon GitHub Release publication)
+# Permanent Zenodo Concept DOI (always resolves to the latest release automatically)
+doi: "10.5281/zenodo.23585253"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23585253"
+    description: "Permanent Concept DOI representing all versions (always resolves to latest)"
   - type: doi
     value: "10.5281/zenodo.25565289"
     description: "Version 4.0 archived Zenodo release"

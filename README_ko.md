@@ -1,6 +1,6 @@
 # 파동이야말로 모든 것을 아우른다 — 3대 포스트-어텐션 계보 AI (`Prism-Field 3.5` 다미 `v17.1` · 심플렉틱 아라 `v2.5` · 무역전파 `64K`뉴런 시아 `v2.2`), `DAS Studio 3.5` · `Ara Wave-Bridge MCP` (5.0판)
 
-[![DOI v4.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25565289.svg)](https://doi.org/10.5281/zenodo.25565289) [![Hugging Face Models](https://img.shields.io/badge/HuggingFace-Weights%20(320M%20%26%2063M)-yellow)](https://huggingface.co/isolesta/dami-prism-field-2.0) [![Live Demo Space](https://img.shields.io/badge/HuggingFace-Live%20Demo%20Space-blue)](https://huggingface.co/spaces/isolesta/dami-studio-prism-field) [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b)](https://ko-fi.com/isolesta)
+[![DOI (항상 최신판)](https://zenodo.org/badge/DOI/10.5281/zenodo.23585253.svg)](https://doi.org/10.5281/zenodo.23585253) [![Hugging Face Models](https://img.shields.io/badge/HuggingFace-Weights%20(320M%20%26%2063M)-yellow)](https://huggingface.co/isolesta/dami-prism-field-2.0) [![Live Demo Space](https://img.shields.io/badge/HuggingFace-Live%20Demo%20Space-blue)](https://huggingface.co/spaces/isolesta/dami-studio-prism-field) [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b)](https://ko-fi.com/isolesta)
 
 **isolesta-hue** (독립 연구자)
 
@@ -10,11 +10,11 @@
 - **3대 계보 오픈소스 코드 & `DAS Studio 3.5` (`coord_space_ai/`)**: [`coord_space_ai/README.md`](coord_space_ai/README.md) · 순수 Rust SIMD `ABI 8090` (`crates/helix_core_rs/`) · Colab GPU 노트북(`notebooks/`) · 재현 검증 스위트(**`55/55 ALL PASS`**)
 - **오프라인 `Ara Wave-Bridge MCP` (`v2.1.0`, 기존 LLM/SLM 플러그인)**: [`coord_space_ai/MCP_ARA_WAVE_BRIDGE.md`](coord_space_ai/MCP_ARA_WAVE_BRIDGE.md) — 100% 로컬 `stdio` JSON-RPC 2.0 (`7`종 파동-입자 도구 · 경계 `RMSNorm` · `Micro-Veto` · 다단계 `Cross-Hopfield` 회상 · 외부 전송 `0%`)
 - **기초 사전학습 가중치 (`v16.0-320M` & `v15.0-63M`, Hugging Face)**: [isolesta/dami-prism-field-2.0](https://huggingface.co/isolesta/dami-prism-field-2.0)
-- **웹 브라우저 라이브 체험판 (Hugging Face Space)**: [isolesta/dami-studio-prism-field](https://huggingface.co/spaces/isolesta/dami-studio-prism-field)
+- **경량 채팅 전용 데모 (Hugging Face Space)**: [isolesta/dami-studio-prism-field](https://huggingface.co/spaces/isolesta/dami-studio-prism-field)
 - **독립 연구 후원**: [Ko-fi (`ko-fi.com/isolesta`)](https://ko-fi.com/isolesta)
 - **논문 1 (1.0판, 2026-10-23 — 다미 1판 & 봉인 시험 v1, 원판 보존)**: 한국어 [`paper1/PAPER_ko.pdf`](paper1/PAPER_ko.pdf) ([마크다운](paper1/PAPER_ko.md)) · 영어 [`paper1/PAPER.pdf`](paper1/PAPER.pdf) ([마크다운](paper1/PAPER.md))
 - **세이브 포인트 v2 (1.1판, 2026-11-05 — 봉인 시험 v2 덧붙임)**: [`paper1/SAVEPOINT_v2_ko.md`](paper1/SAVEPOINT_v2_ko.md) (영어: [`paper1/SAVEPOINT_v2.md`](paper1/SAVEPOINT_v2.md))
-- **보관과 DOI**: Zenodo v4.0 [10.5281/zenodo.25565289](https://doi.org/10.5281/zenodo.25565289) · 1.0판 원판 [10.5281/zenodo.23585254](https://doi.org/10.5281/zenodo.23585254) *(5.0판 DOI는 GitHub Release 발행 시 자동 발급)*.
+- **영구 대표 Concept DOI (항상 최신판 자동 연결)**: Zenodo [10.5281/zenodo.23585253](https://doi.org/10.5281/zenodo.23585253) *(새 릴리스 발행 시 동일 주소가 항상 최신판으로 자동 갱신됨 · 과거 고정판: v4.0 `10.5281/zenodo.25565289`, v1.0 `10.5281/zenodo.23585254`)*.
 - English guide: [`README.md`](README.md)
 
 ## 5.0판 3대 계보 동일 출발선 최종 성적표 (`7,429`Q 맨몸 백본 · `D139_clean = True` · 외부 증류 `0%`)

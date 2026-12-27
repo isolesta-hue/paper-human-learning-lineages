@@ -1,37 +1,40 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: article
-title: "Waves Embrace All: Helix — A Zero-Attention, Zero-Softmax, Zero-Backpropagation Complex-Wave Architecture for Lifelong Autonomous Learning (Editions 1–4, v6.0 to Prism-Field 2.0 & 320M Scaling Law, Steps 1–32)"
+title: "Waves Embrace All: Three-Lineage Post-Attention AI — Prism-Field 3.5 (Dami v17.1), Symplectic Wave-Particle Hybrid (Ara v2.5), and Zero-Backpropagation 64K-Neuron Memristor Brain (Sia v2.2), Steps 1-36"
 authors:
   - alias: isolesta-hue
     affiliation: "Independent Researcher"
-version: "4.0"
-# Version 4.0 DOI (Version 1.0 preserved at 10.5281/zenodo.23585254)
-doi: "10.5281/zenodo.25565289"
-date-released: "2026-12-23"
+version: "5.0"
+# Prior archived Zenodo DOIs (Version 5.0 DOI mints automatically upon GitHub Release publication)
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25565289"
+    description: "Version 4.0 archived Zenodo release"
+  - type: doi
+    value: "10.5281/zenodo.23585254"
+    description: "Version 1.0 archived Zenodo release (Paper 1.0)"
+date-released: "2026-12-27"
 license: CC-BY-NC-4.0
 repository-code: "https://github.com/isolesta-hue/paper-human-learning-lineages"
 keywords:
   - non-attention architecture
+  - post-attention ai
+  - prism-field complex wave field
   - wave-physics memory
-  - self-improving learner
-  - wake-sleep program synthesis
-  - sealed exam
-  - developmental machine learning
-  - coordinate-space geometric reasoning
-  - multimodal sensory-wave cortex
-  - autonomous self-play thought experiments
-  - universal coordinate world model
-  - multi-stratum rule overlay
-  - dual-mode blind evaluation
-  - signal-wave jepa
-  - optical time reflection
-  - householder unitary reversible layers
-  - native rust simd wave core
-  - multi-logic and logical fallacy detection
-  - prism-field continuous complex wave field
-  - white-light wdm prism superposition
+  - symplectic spherical transformer
+  - wave-particle duality hybrid ai
+  - zero-backpropagation learning
+  - neuromorphic memristor lattice
+  - self-organized criticality
+  - wireless neuromodulation
+  - riemann sphere mobius transform
+  - orbital angular momentum phase vortex
+  - sheaf laplacian contradiction detection
+  - su2 non-abelian gauge fiber bundle
+  - yoneda endomorphism composition
+  - continual learning zero forgetting
   - matryoshka scaling law
-  - wave proprioception health gate
+  - native rust simd wave core
   - model context protocol wave bridge
   - non-verbal visual output board

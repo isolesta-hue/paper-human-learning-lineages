@@ -1,23 +1,23 @@
-# `coord-space-ai` (Edition 4 · Prism-Field 2.0 · Dami Studio 2.1 · Ara Wave-Bridge MCP)
+# `coord-space-ai` (Version 5.0 · Prism-Field 3.5 · Ara v2.5 · Sia v2.2 · DAS Studio 3.5 · Ara Wave-Bridge MCP v2.1.0)
 
 > **License**: Non-Commercial Research License & CC BY-NC 4.0 ([`LICENSE`](LICENSE)).  
 > Personal episodic memory files (`.helixmem`), offline encyclopedias (`.helixlib`/`.helixdb`), and personal notebooks are excluded from public releases.
 
-This directory contains the open-source implementation accompanying **Paper 2 (Version 4.0 — *Waves Embrace All*)**:
+This directory contains the complete three-lineage open-source implementation accompanying **Paper 2 (Version 5.0 — *Waves Embrace All: Prism-Field 3.5 & Three-Lineage Post-Attention AI*)**:
 
-- **Zero-Attention · Zero-Softmax · Zero-Backpropagation (`0-BP`) Complex-Wave Architecture (`Prism-Field 2.0`)**:
-  - Single continuous complex wave field $\Psi$ with variable-octave Parseval microscope (`src/coord_space/encoder/unified_wave_field.py`, `signal_wave_jepa.py`).
-  - 5-Tier Matryoshka power scaling (`Tier 1 4GB PC ~ Tier 5 1.0B`, `power_tiers.py`) and zero-drift GPU wave engine (`gpu_prism_engine.py`).
-  - 8-Band UV–IR White-Light Prism Bus with immutable `'Self'` `0°` pilot reference, Faraday optical isolator, and AC complex power-factor arbitration (`src/coord_space/agent/white_light_prism.py`).
-  - Built-in `WaveProprioceptionMonitor` & `WaveHealthGate` (`wave_proprioception.py`), `10`-fallacy Socratic counter-protocol engine (`logical_fallacy_engine.py`, `socratic_inquiry.py`), and `0% eval()` pure coordinate-space geometric math & physics (`src/coord_space/geomath/`).
-- **Native Rust SIMD Core (`crates/helix_core_rs`, `ABI 8090`)**:
-  - Pure Rust source (`Gauss 3M` complex multiply, Householder unitary kernel, Selective Optical Delta, multi-octave UWF). Falls back seamlessly to NumPy if not compiled.
-- **Dami Studio 2.1 (`src/coord_space/ui/`)**:
-  - 4GB-RAM local 3-pane studio (`5`-mode Thinking Space · Chat · Moving Keyframe Avatar & Pose-Aware Voice).
-  - Security-first `DamiAgentHarness` (`B0` prompt-injection firewall, `DENY_ALL_UNVERIFIED` 3rd-party skills policy, 6 self-authored local Allowlist tools, explicit approval gates, isolated Python AST verifier).
-  - Formal non-verbal **`VisualOutputBoard`** organ (`4` general primitives: `coord_scene`, `dot_anim`, `0% eval()` `math_plot`, `flow_diagram`) with OBS standalone popout (`/board`) and broadcast clean mode (`Alt+B` / `/?broadcast=1`).
-- **`Ara Wave-Bridge MCP` (`src/coord_space/mcp/ara_wave_bridge_mcp.py`)**:
-  - **100% offline local `stdio` JSON-RPC 2.0 MCP server** (`0%` network telemetry) exposing Dami's wave-memory (`Reverse-Hebbian`), `180° ANC` contradiction detector, `B0` security firewall, and `0% eval()` coordinate math verifier to any MCP-compatible LLM/SLM client. See [`MCP_ARA_WAVE_BRIDGE.md`](MCP_ARA_WAVE_BRIDGE.md).
+- **Lineage 1 — Dami `Prism-Field 3.5+` (`v17.0 / v17.1`, `0% Attention · 0% Softmax`)**:
+  - All 11 spatial, geometric, topological, optical, and category-theoretic operators (`P1–P11`): `spatial_geometry_operators.py`, `spatial_geometry_torch.py`, `spatial_geometry_track2_*.py`, `spatial_geometry_track3_*.py`, unified `prism_field_35.py`, plus `unified_wave_field.py`, `signal_wave_jepa.py`, `gpu_prism_engine.py`, `white_light_prism.py`, `wave_proprioception.py`, and `0% eval()` `geomath/`.
+- **Lineage 2 — Sia `v2.0 / v2.1 / v2.2` (`0% Attention · 0% Softmax · 0% Backprop`)**:
+  - 3D toroidal memristor lattice (`512 → 64,000` neurons), `2×2×2` Dale tiles, Honeybee `k-WTA`, 3 decoupled local rules, wireless 4-chemical bus (`DA · ACh · NE · 5-HT`), 2-channel retinal film → post-cycle dopamine terrain erosion (`src/coord_space/sia/`).
+- **Lineage 3 — Ara `v2.1 / v2.4 / v2.5` (Wave–Particle Symplectic Hybrid)**:
+  - Dami `PF 3.5` Stage-1 wave cortex + `Hopfield–Fourier` Wave-to-Particle Bridge (`Micro-Veto` + `2-Hop` Cross-Hopfield + `P10` optical lens) + Stage-3 `SymplecticSphericalGQABlock` (`1.000×` RMS) (`src/coord_space/ara/`).
+- **Cross-Lineage Mutual Fusion Core (`src/coord_space/cross_lineage_fusion.py`)**:
+  - Shared wireless `(ACh, NE)` controller, scale-invariant `z-score` head fusion, and `0-BP` Honeybee `k-WTA` continual episodic overlay (`100%/100%` zero forgetting across all 3 lineages!).
+- **Native Rust SIMD Core (`crates/helix_core_rs`, `ABI 8090`)** & **Free Google Colab GPU Notebooks (`notebooks/`)**.
+- **DAS Studio 3.5 (`src/coord_space/ui/`)**:
+  - 4-tab switcher (`Dami · Ara · Sia · 3-Model Simultaneous Trio`), 3-sister avatars & distinct voices, `B0` firewall, 6 self-authored Allowlist tools, isolated AST verifier, and formal 4-primitive **`VisualOutputBoard`** (`/board` OBS popout + broadcast clean mode).
+- **`Ara Wave-Bridge MCP v2.1.0` (`src/coord_space/mcp/ara_wave_bridge_mcp.py`)**:
+  - **100% offline local `stdio` JSON-RPC 2.0 MCP server** (`7` wave–particle tools, `0%` network telemetry). See [`MCP_ARA_WAVE_BRIDGE.md`](MCP_ARA_WAVE_BRIDGE.md).
 
 ---
 
@@ -48,9 +48,21 @@ python scripts/verify_option_c_dami_studio_and_mcp.py
 
 # 6) VisualOutputBoard 4 Primitives, /board OBS Popout & Broadcast Clean Mode (10/10 PASS)
 python scripts/verify_step32_visual_output_board.py
+
+# 7) Ara 2.1 Wave-Particle Hybrid & 3-Hop Routing (8/8 PASS)
+python scripts/verify_ara_2_hybrid.py
+
+# 8) Sia 2.0 0-BP 3D Neuromorphic Memristor Brain (7/7 PASS)
+python scripts/verify_sia_2_brain.py
+
+# 9) DAS Studio 3.5 Three-Lineage Orchestrator, Trio Mode & Colab Notebooks (8/8 PASS)
+python scripts/verify_studio_3_three_lineages.py
+
+# 10) Offline Ara Wave-Bridge MCP v2.1.0 (7 Tools, 6/6 PASS)
+python scripts/verify_ara_wave_bridge_mcp.py
 ```
 
-### 3. Launch Dami Studio 2.1 Locally
+### 3. Launch DAS Studio 3.5 Locally
 ```bash
 python scripts/launch_dami_studio.py --port 8765
 ```

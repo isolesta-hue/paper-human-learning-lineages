@@ -383,3 +383,267 @@ def list_tiers_for_cortex(
         d["is_active"] = bool(spec.tier_id == eff_act or (eff_act == spec.tier_id))
         out.append(d)
     return out
+
+
+# ==============================================================================
+# 3대 계보 통합 5단계 체급 스케일링 레지스트리 (Dami · Ara 2.1 · Sia 2.0)
+# ==============================================================================
+
+
+@dataclass(frozen=True)
+class AraPowerTierSpec:
+    """아라 2.1 (`Ara-Next`: 파동+트랜스포머 하이브리드) 5단계 체급 명세."""
+
+    tier_id: str
+    level: int
+    label_ko: str
+    short_ko: str
+    wave_dim: int
+    wave_layers: int
+    d_model: int
+    tf_layers: int
+    n_heads: int
+    n_kv_heads: int
+    d_ff: int
+    max_particles_m: int
+    approx_active_m: float
+    approx_fp16_mb: int
+    recommended_hw_ko: str
+
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "lineage": "ara",
+            "tier_id": self.tier_id,
+            "level": self.level,
+            "label_ko": self.label_ko,
+            "short_ko": self.short_ko,
+            "wave_dim": self.wave_dim,
+            "wave_layers": self.wave_layers,
+            "d_model": self.d_model,
+            "tf_layers": self.tf_layers,
+            "n_heads": self.n_heads,
+            "n_kv_heads": self.n_kv_heads,
+            "d_ff": self.d_ff,
+            "max_particles_m": self.max_particles_m,
+            "approx_active_m": self.approx_active_m,
+            "approx_fp16_mb": self.approx_fp16_mb,
+            "recommended_hw_ko": self.recommended_hw_ko,
+        }
+
+
+ARA_POWER_TIERS: Tuple[AraPowerTierSpec, ...] = (
+    AraPowerTierSpec(
+        tier_id="tier1_standard",
+        level=1,
+        label_ko="1단계 · 일반 모드 (6.3M)",
+        short_ko="1단계 6.3M",
+        wave_dim=256,
+        wave_layers=2,
+        d_model=256,
+        tf_layers=4,
+        n_heads=4,
+        n_kv_heads=2,
+        d_ff=688,
+        max_particles_m=32,
+        approx_active_m=6.3,
+        approx_fp16_mb=13,
+        recommended_hw_ko="4GB RAM 저사양 PC (CPU 초경량)",
+    ),
+    AraPowerTierSpec(
+        tier_id="tier2_max",
+        level=2,
+        label_ko="2단계 · 최대전력 (33.0M)",
+        short_ko="2단계 33M",
+        wave_dim=512,
+        wave_layers=3,
+        d_model=512,
+        tf_layers=8,
+        n_heads=8,
+        n_kv_heads=4,
+        d_ff=1376,
+        max_particles_m=48,
+        approx_active_m=33.0,
+        approx_fp16_mb=66,
+        recommended_hw_ko="4~8GB PC / 무료 Colab T4 GPU",
+    ),
+    AraPowerTierSpec(
+        tier_id="tier3_scale5x",
+        level=3,
+        label_ko="3단계 · 5배 확장 (165.6M)",
+        short_ko="3단계 166M",
+        wave_dim=1024,
+        wave_layers=4,
+        d_model=1024,
+        tf_layers=12,
+        n_heads=16,
+        n_kv_heads=4,
+        d_ff=2752,
+        max_particles_m=64,
+        approx_active_m=165.6,
+        approx_fp16_mb=331,
+        recommended_hw_ko="Colab T4 / L4 GPU (아라 2단계 대비 5.0×)",
+    ),
+    AraPowerTierSpec(
+        tier_id="tier4_scale10x",
+        level=4,
+        label_ko="4단계 · 10배 확장 (321.3M · 다미 v16.0 대조)",
+        short_ko="4단계 321M",
+        wave_dim=1280,
+        wave_layers=4,
+        d_model=1280,
+        tf_layers=16,
+        n_heads=20,
+        n_kv_heads=4,
+        d_ff=3456,
+        max_particles_m=80,
+        approx_active_m=321.3,
+        approx_fp16_mb=643,
+        recommended_hw_ko="T4 (GC) / L4 16GB+ GPU (다미 v16.0 317.7M 1:1 동급)",
+    ),
+    AraPowerTierSpec(
+        tier_id="tier5_scale16x",
+        level=5,
+        label_ko="5단계 · 16배 울트라 (572.1M)",
+        short_ko="5단계 572M",
+        wave_dim=1536,
+        wave_layers=6,
+        d_model=1536,
+        tf_layers=20,
+        n_heads=24,
+        n_kv_heads=6,
+        d_ff=4096,
+        max_particles_m=96,
+        approx_active_m=572.1,
+        approx_fp16_mb=1144,
+        recommended_hw_ko="24GB+ 연구 워크스테이션 GPU",
+    ),
+)
+
+
+@dataclass(frozen=True)
+class SiaPowerTierSpec:
+    """시아 2.0 (`Sia-Next`: 0% Attention · 0% Backprop 3D 뉴로모픽 가변 반도체) 5단계 체급 명세."""
+
+    tier_id: str
+    level: int
+    label_ko: str
+    short_ko: str
+    grid_shape: Tuple[int, int, int]
+    sensory_dim: int
+    n_walkers: int
+    num_columns: int
+    approx_npz_kb: int
+    recommended_hw_ko: str
+
+    @property
+    def neurons(self) -> int:
+        gx, gy, gz = self.grid_shape
+        return int(gx * gy * gz * self.num_columns)
+
+    @property
+    def memristor_synapses(self) -> int:
+        # 6방향 국소 멤리스터 시냅스 + 감각·판독 투영
+        return int(self.neurons * 6)
+
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "lineage": "sia",
+            "tier_id": self.tier_id,
+            "level": self.level,
+            "label_ko": self.label_ko,
+            "short_ko": self.short_ko,
+            "grid_shape": list(self.grid_shape),
+            "num_columns": self.num_columns,
+            "neurons": self.neurons,
+            "memristor_synapses": self.memristor_synapses,
+            "sensory_dim": self.sensory_dim,
+            "n_walkers": self.n_walkers,
+            "approx_npz_kb": self.approx_npz_kb,
+            "recommended_hw_ko": self.recommended_hw_ko,
+        }
+
+
+SIA_POWER_TIERS: Tuple[SiaPowerTierSpec, ...] = (
+    SiaPowerTierSpec(
+        tier_id="tier1_standard",
+        level=1,
+        label_ko="1단계 · 일반 격자 (512 뉴런)",
+        short_ko="1단계 512N",
+        grid_shape=(8, 8, 8),
+        sensory_dim=32,
+        n_walkers=24,
+        num_columns=1,
+        approx_npz_kb=17,
+        recommended_hw_ko="4GB RAM 저사양 PC (CPU 실시간)",
+    ),
+    SiaPowerTierSpec(
+        tier_id="tier2_max",
+        level=2,
+        label_ko="2단계 · 최대전력 격자 (4,096 뉴런)",
+        short_ko="2단계 4K-N",
+        grid_shape=(16, 16, 16),
+        sensory_dim=128,
+        n_walkers=128,
+        num_columns=1,
+        approx_npz_kb=140,
+        recommended_hw_ko="4~8GB PC / 무료 Colab T4 GPU",
+    ),
+    SiaPowerTierSpec(
+        tier_id="tier3_scale5x",
+        level=3,
+        label_ko="3단계 · 5배 피질 핵 (21,952 뉴런)",
+        short_ko="3단계 22K-N",
+        grid_shape=(28, 28, 28),
+        sensory_dim=256,
+        n_walkers=512,
+        num_columns=1,
+        approx_npz_kb=760,
+        recommended_hw_ko="무료 Colab T4 GPU (~2.6 ms/틱)",
+    ),
+    SiaPowerTierSpec(
+        tier_id="tier4_scale10x",
+        level=4,
+        label_ko="4단계 · 10배 다엽 피질 (64,000 뉴런)",
+        short_ko="4단계 64K-N",
+        grid_shape=(40, 40, 40),
+        sensory_dim=512,
+        n_walkers=1024,
+        num_columns=1,
+        approx_npz_kb=2200,
+        recommended_hw_ko="Colab T4 / L4 GPU (16GB VRAM)",
+    ),
+    SiaPowerTierSpec(
+        tier_id="tier5_scale16x",
+        level=5,
+        label_ko="5단계 · 16배 군집 대뇌 (221,184 뉴런)",
+        short_ko="5단계 221K-N",
+        grid_shape=(48, 48, 48),
+        sensory_dim=1024,
+        n_walkers=2048,
+        num_columns=2,
+        approx_npz_kb=7600,
+        recommended_hw_ko="24GB+ 연구 워크스테이션 GPU",
+    ),
+)
+
+ARA_POWER_TIER_MAP: Dict[str, AraPowerTierSpec] = {t.tier_id: t for t in ARA_POWER_TIERS}
+SIA_POWER_TIER_MAP: Dict[str, SiaPowerTierSpec] = {t.tier_id: t for t in SIA_POWER_TIERS}
+
+
+def get_lineage_power_tiers(lineage: str) -> List[Dict[str, Any]]:
+    """지정 계보(`dami` | `ara` | `sia`)의 5단계 체급 명세 목록을 반환한다."""
+    key = str(lineage or "dami").strip().lower()
+    if key == "ara":
+        return [t.to_dict() for t in ARA_POWER_TIERS]
+    if key == "sia":
+        return [t.to_dict() for t in SIA_POWER_TIERS]
+    return [t.to_dict() for t in POWER_TIERS]
+
+
+def summarize_three_lineage_tiers() -> Dict[str, List[Dict[str, Any]]]:
+    """다미 · 아라 · 시아 3계보 통합 5단계 체급 대조표를 반환한다."""
+    return {
+        "dami": get_lineage_power_tiers("dami"),
+        "ara": get_lineage_power_tiers("ara"),
+        "sia": get_lineage_power_tiers("sia"),
+    }

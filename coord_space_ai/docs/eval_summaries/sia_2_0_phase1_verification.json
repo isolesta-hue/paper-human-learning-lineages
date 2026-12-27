@@ -1,0 +1,108 @@
+{
+  "sia_version": "2.0.0-alpha",
+  "tests": {
+    "T1_edge_of_chaos_criticality": {
+      "pass": true,
+      "n_ticks": 200,
+      "extinction_ticks": 0,
+      "explosion_ticks_gt45pct": 0,
+      "mean_active_ratio": 0.1587,
+      "min_active_ratio": 0.1113,
+      "max_active_ratio": 0.2031,
+      "mean_branching_sigma": 1.0076,
+      "final_mean_threshold": 1.0862,
+      "elapsed_ms": 285.11
+    },
+    "T2_wireless_chemical_mode_switch": {
+      "pass": true,
+      "wire_mutation_max_diff": 0.0,
+      "ach_mode": "STRICT_AND",
+      "ne_mode": "XOR_NOVELTY",
+      "ach_active_ratio": 0.0145,
+      "ne_active_ratio": 0.2883,
+      "ach_unique_walker_nodes": 281,
+      "ne_unique_walker_nodes": 310,
+      "cross_mode_fingerprint_cos": 0.2189,
+      "elapsed_ms": 55.32
+    },
+    "T3_dual_channel_fingerprint_separability": {
+      "pass": true,
+      "same_stimulus_cos": 1.0,
+      "different_stimuli_mean_cos": 0.2162,
+      "separability_gap": 0.7838,
+      "ch_a_active_nodes_per_stimulus": [
+        244,
+        229,
+        229,
+        205
+      ],
+      "ch_b_walker_nodes_per_stimulus": [
+        130,
+        128,
+        123,
+        124
+      ],
+      "elapsed_ms": 169.94
+    },
+    "T4_zero_bp_xor_and_multiclass_learning": {
+      "pass": true,
+      "xor_pre_acc": 0.5,
+      "xor_post_acc": 1.0,
+      "xor_terrain_mean_l1_sculpt": 0.00986,
+      "multiclass_unseen_pre_acc": 0.25,
+      "multiclass_unseen_post_acc": 1.0,
+      "elapsed_ms": 3876.47
+    },
+    "T5_shared_terrain_superposition_and_sleep": {
+      "pass": true,
+      "group_A_initial_acc": 1.0,
+      "group_A_retained_after_B": 1.0,
+      "group_B_learned_acc": 1.0,
+      "sleep_mean_conductance": 1.0056,
+      "npz_ckpt_kb": 16.6,
+      "npz_max_diff": 0.0,
+      "elapsed_ms": 552.01
+    },
+    "T6_attractor_thought_chain": {
+      "pass": true,
+      "chain": [
+        {
+          "step": 0,
+          "predicted_class": 0,
+          "evoked_next_label": "B_RED",
+          "attractor_cosine": 1.0,
+          "mean_active_ratio": 0.1292
+        },
+        {
+          "step": 1,
+          "predicted_class": 0,
+          "evoked_next_label": "C_FRUIT",
+          "attractor_cosine": 1.0,
+          "mean_active_ratio": 0.1285
+        },
+        {
+          "step": 2,
+          "predicted_class": 0,
+          "evoked_next_label": "C_FRUIT_ATTRACTOR",
+          "attractor_cosine": 1.0,
+          "mean_active_ratio": 0.1165
+        }
+      ],
+      "elapsed_ms": 104.91
+    },
+    "T7_three_lineage_fusion_dami_ara_sia": {
+      "pass": true,
+      "b0_pre_blocked": true,
+      "pass0_sia_mode": "STRICT_AND",
+      "pass1_sia_mode_on_anc_reflection": "XOR_NOVELTY",
+      "pass1_ne_level": 0.915,
+      "total_ms": 44.75760000059381,
+      "elapsed_ms": 103.16
+    }
+  },
+  "summary": {
+    "passed": 7,
+    "total": 7,
+    "all_pass": true
+  }
+}

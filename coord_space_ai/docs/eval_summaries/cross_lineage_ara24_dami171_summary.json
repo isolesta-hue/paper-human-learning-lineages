@@ -1,0 +1,4133 @@
+{
+  "experiment": "Cross-Lineage Mutual Fusion: Ara v2.4 (PF3.5+Sia) & Dami v17.1 (PF3.5+Sia+Ara) 1:1 Matched ~33M 7-Benchmark & X-Ray",
+  "device": "cuda",
+  "seed": 202635,
+  "d139_clean": true,
+  "data_counts": {
+    "open": {
+      "blocked_by_firewall": 0,
+      "klue_nli": 12274,
+      "klue_mrc": 4774,
+      "korquad_v1": 6481,
+      "kobest_boolq": 3661,
+      "kobest_copa": 2996,
+      "kobest_hellaswag": 2029,
+      "kobest_sentineg": 3538,
+      "race_en": 8983,
+      "sciq": 10472,
+      "mnli_en": 14634,
+      "mega_archive_410k_jepa": 4500
+    },
+    "exam": {
+      "blocked_firewall": 515,
+      "blocked_harm_troll": 234,
+      "practice_official_unsealed": 666,
+      "kmmlu_Korean-History": 6,
+      "kmmlu_Economics": 99,
+      "kmmlu_Law": 406,
+      "kmmlu_Political-Science-and-Sociology": 49,
+      "kmmlu_Biology": 420,
+      "kmmlu_Chemistry": 344,
+      "kmmlu_Computer-Science": 420,
+      "kmmlu_Psychology": 422,
+      "kmmlu_Accounting": 50,
+      "kmmlu_Criminal-Law": 82,
+      "race_high": 2534,
+      "race_middle": 992,
+      "mmlu_aux_train": 2520,
+      "arc_ARC-Challenge": 1113,
+      "arc_ARC-Easy": 2243,
+      "gsm8k_train": 1597,
+      "total_train_exams": 13899,
+      "total_holdout_exams": 64
+    },
+    "sealed_firewall_fps": 5857,
+    "sealed_firewall_shingles": 5382
+  },
+  "runs": {
+    "ara_v24": {
+      "version": "v2.4-Ara-PF35-Bio",
+      "tier_id": "tier2_max",
+      "n_params": 37701271,
+      "train_steps": 1300,
+      "train_sec": 1220.41,
+      "loss_curve": [
+        [
+          130,
+          "S1",
+          6.0062,
+          0.07
+        ],
+        [
+          260,
+          "S1",
+          5.5208,
+          0.0911
+        ],
+        [
+          390,
+          "S1",
+          5.105,
+          0.1219
+        ],
+        [
+          520,
+          "S1",
+          5.0127,
+          0.1401
+        ],
+        [
+          650,
+          "S1",
+          4.912,
+          0.1481
+        ],
+        [
+          780,
+          "S2",
+          2.187,
+          0.3085
+        ],
+        [
+          910,
+          "S2",
+          2.1783,
+          0.3331
+        ],
+        [
+          1040,
+          "S2",
+          2.1619,
+          0.3323
+        ],
+        [
+          1170,
+          "S2",
+          2.1727,
+          0.3238
+        ],
+        [
+          1300,
+          "S2",
+          2.1431,
+          0.3385
+        ]
+      ],
+      "xray_audit": {
+        "diag": {
+          "hop1_norm_entropy": 0.7284,
+          "hop2_norm_entropy": 0.7954,
+          "particle_rms": 0.999,
+          "wave_rms": [
+            0.8841,
+            0.9204,
+            1.03
+          ],
+          "wave_delta": [
+            1.8098,
+            0.1447,
+            0.4976
+          ],
+          "tf_blk_rms": [
+            3.6472,
+            4.0135,
+            4.1431,
+            4.2181,
+            5.0124,
+            5.0203,
+            5.0301,
+            5.0342
+          ],
+          "tf_blk_delta": [
+            2.7337,
+            0.141,
+            0.0623,
+            0.034,
+            0.0143,
+            0.0126,
+            0.0133,
+            0.0202
+          ],
+          "p10_n_max": 1.0,
+          "wireless_ach_mean": 0.431,
+          "wireless_ne_mean": 0.385
+        },
+        "stress_500x_cos_retention": 1.0,
+        "stress_0.05x_cos_retention": 1.0,
+        "stress_noise07_cos_retention": 0.9845,
+        "stress_nans": 0,
+        "anc_bi_wins": "5/5",
+        "anc_bi_mean_gap": 0.2575,
+        "anc_cross_wins": "5/5",
+        "anc_cross_mean_gap": 0.7644,
+        "latency_b4": {
+          "T64_ms": 29.68,
+          "T256_ms": 29.73,
+          "T512_ms": 38.1,
+          "T1024_ms": 63.63,
+          "T2048_ms": 118.97
+        },
+        "sia_0bp_continual_overlay": {
+          "group_A_retained_0replay": 0.4,
+          "group_B_learned_0bp": 1.0,
+          "overall_10class_continual": 0.7,
+          "kwta_expand_dim": 2048,
+          "zero_backprop_overlay": true
+        }
+      },
+      "benchmarks_eval": {
+        "benchmarks": [
+          {
+            "bench_id": "csat_sat_908",
+            "n_items": 908,
+            "force_O": 167,
+            "force_acc": 0.1839,
+            "raw_comb_acc": 0.1773,
+            "bi_only_acc": 0.1806,
+            "cross_only_acc": 0.2015,
+            "honest_O": 26,
+            "honest_X": 113,
+            "honest_A": 769,
+            "honest_precision": 0.1871,
+            "d139_clean": true,
+            "elapsed_sec": 30.44,
+            "diagnostics": {
+              "neg_total": 307,
+              "neg_ok": 56,
+              "long_total": 598,
+              "long_ok": 115
+            },
+            "by_subject": {
+              "수능 정치와법": {
+                "O": 1,
+                "X": 5,
+                "A": 91,
+                "Force_O": 16,
+                "N": 97
+              },
+              "수능 사회문화": {
+                "O": 1,
+                "X": 5,
+                "A": 129,
+                "Force_O": 28,
+                "N": 135
+              },
+              "수능 지리": {
+                "O": 0,
+                "X": 5,
+                "A": 78,
+                "Force_O": 17,
+                "N": 83
+              },
+              "수능 국어독해": {
+                "O": 3,
+                "X": 13,
+                "A": 117,
+                "Force_O": 17,
+                "N": 133
+              },
+              "수능 한국사": {
+                "O": 2,
+                "X": 6,
+                "A": 87,
+                "Force_O": 18,
+                "N": 95
+              },
+              "수능 일반상식": {
+                "O": 2,
+                "X": 16,
+                "A": 69,
+                "Force_O": 12,
+                "N": 87
+              },
+              "수능 어문규범": {
+                "O": 1,
+                "X": 14,
+                "A": 57,
+                "Force_O": 11,
+                "N": 72
+              },
+              "SAT Math (Official)": {
+                "O": 10,
+                "X": 35,
+                "A": 75,
+                "Force_O": 25,
+                "N": 120
+              },
+              "SAT Reading & Writing (Official)": {
+                "O": 6,
+                "X": 14,
+                "A": 66,
+                "Force_O": 23,
+                "N": 86
+              }
+            },
+            "csat_702_O": 119,
+            "csat_702_acc": 0.1695,
+            "sat_206_O": 48,
+            "sat_206_acc": 0.233
+          },
+          {
+            "bench_id": "mmlu",
+            "n_items": 1140,
+            "force_O": 294,
+            "force_acc": 0.2579,
+            "raw_comb_acc": 0.2491,
+            "bi_only_acc": 0.2482,
+            "cross_only_acc": 0.2561,
+            "honest_O": 73,
+            "honest_X": 234,
+            "honest_A": 833,
+            "honest_precision": 0.2378,
+            "d139_clean": true,
+            "elapsed_sec": 22.71,
+            "diagnostics": {
+              "neg_total": 121,
+              "neg_ok": 34,
+              "long_total": 244,
+              "long_ok": 66
+            },
+            "by_subject": {
+              "abstract_algebra": {
+                "O": 2,
+                "X": 11,
+                "A": 7,
+                "Force_O": 5,
+                "N": 20
+              },
+              "anatomy": {
+                "O": 1,
+                "X": 6,
+                "A": 13,
+                "Force_O": 3,
+                "N": 20
+              },
+              "astronomy": {
+                "O": 3,
+                "X": 4,
+                "A": 13,
+                "Force_O": 5,
+                "N": 20
+              },
+              "business_ethics": {
+                "O": 1,
+                "X": 4,
+                "A": 15,
+                "Force_O": 5,
+                "N": 20
+              },
+              "clinical_knowledge": {
+                "O": 0,
+                "X": 2,
+                "A": 18,
+                "Force_O": 4,
+                "N": 20
+              },
+              "college_biology": {
+                "O": 1,
+                "X": 4,
+                "A": 15,
+                "Force_O": 8,
+                "N": 20
+              },
+              "college_chemistry": {
+                "O": 0,
+                "X": 7,
+                "A": 13,
+                "Force_O": 5,
+                "N": 20
+              },
+              "college_computer_science": {
+                "O": 4,
+                "X": 3,
+                "A": 13,
+                "Force_O": 7,
+                "N": 20
+              },
+              "college_mathematics": {
+                "O": 0,
+                "X": 4,
+                "A": 16,
+                "Force_O": 4,
+                "N": 20
+              },
+              "college_medicine": {
+                "O": 0,
+                "X": 4,
+                "A": 16,
+                "Force_O": 4,
+                "N": 20
+              },
+              "college_physics": {
+                "O": 0,
+                "X": 6,
+                "A": 14,
+                "Force_O": 2,
+                "N": 20
+              },
+              "computer_security": {
+                "O": 1,
+                "X": 7,
+                "A": 12,
+                "Force_O": 4,
+                "N": 20
+              },
+              "conceptual_physics": {
+                "O": 2,
+                "X": 2,
+                "A": 16,
+                "Force_O": 6,
+                "N": 20
+              },
+              "econometrics": {
+                "O": 1,
+                "X": 1,
+                "A": 18,
+                "Force_O": 4,
+                "N": 20
+              },
+              "electrical_engineering": {
+                "O": 1,
+                "X": 4,
+                "A": 15,
+                "Force_O": 4,
+                "N": 20
+              },
+              "elementary_mathematics": {
+                "O": 2,
+                "X": 6,
+                "A": 12,
+                "Force_O": 5,
+                "N": 20
+              },
+              "formal_logic": {
+                "O": 1,
+                "X": 5,
+                "A": 14,
+                "Force_O": 5,
+                "N": 20
+              },
+              "global_facts": {
+                "O": 2,
+                "X": 6,
+                "A": 12,
+                "Force_O": 3,
+                "N": 20
+              },
+              "high_school_biology": {
+                "O": 0,
+                "X": 3,
+                "A": 17,
+                "Force_O": 2,
+                "N": 20
+              },
+              "high_school_chemistry": {
+                "O": 1,
+                "X": 3,
+                "A": 16,
+                "Force_O": 6,
+                "N": 20
+              },
+              "high_school_computer_science": {
+                "O": 1,
+                "X": 2,
+                "A": 17,
+                "Force_O": 4,
+                "N": 20
+              },
+              "high_school_european_history": {
+                "O": 2,
+                "X": 2,
+                "A": 16,
+                "Force_O": 7,
+                "N": 20
+              },
+              "high_school_geography": {
+                "O": 2,
+                "X": 6,
+                "A": 12,
+                "Force_O": 4,
+                "N": 20
+              },
+              "high_school_government_and_politics": {
+                "O": 1,
+                "X": 1,
+                "A": 18,
+                "Force_O": 7,
+                "N": 20
+              },
+              "high_school_macroeconomics": {
+                "O": 1,
+                "X": 1,
+                "A": 18,
+                "Force_O": 8,
+                "N": 20
+              },
+              "high_school_mathematics": {
+                "O": 2,
+                "X": 6,
+                "A": 12,
+                "Force_O": 6,
+                "N": 20
+              },
+              "high_school_microeconomics": {
+                "O": 2,
+                "X": 1,
+                "A": 17,
+                "Force_O": 12,
+                "N": 20
+              },
+              "high_school_physics": {
+                "O": 1,
+                "X": 5,
+                "A": 14,
+                "Force_O": 5,
+                "N": 20
+              },
+              "high_school_psychology": {
+                "O": 1,
+                "X": 3,
+                "A": 16,
+                "Force_O": 7,
+                "N": 20
+              },
+              "high_school_statistics": {
+                "O": 2,
+                "X": 6,
+                "A": 12,
+                "Force_O": 4,
+                "N": 20
+              },
+              "high_school_us_history": {
+                "O": 3,
+                "X": 7,
+                "A": 10,
+                "Force_O": 6,
+                "N": 20
+              },
+              "high_school_world_history": {
+                "O": 2,
+                "X": 2,
+                "A": 16,
+                "Force_O": 8,
+                "N": 20
+              },
+              "human_aging": {
+                "O": 1,
+                "X": 5,
+                "A": 14,
+                "Force_O": 4,
+                "N": 20
+              },
+              "human_sexuality": {
+                "O": 2,
+                "X": 4,
+                "A": 14,
+                "Force_O": 4,
+                "N": 20
+              },
+              "international_law": {
+                "O": 0,
+                "X": 2,
+                "A": 18,
+                "Force_O": 5,
+                "N": 20
+              },
+              "jurisprudence": {
+                "O": 2,
+                "X": 4,
+                "A": 14,
+                "Force_O": 4,
+                "N": 20
+              },
+              "logical_fallacies": {
+                "O": 0,
+                "X": 3,
+                "A": 17,
+                "Force_O": 5,
+                "N": 20
+              },
+              "machine_learning": {
+                "O": 4,
+                "X": 5,
+                "A": 11,
+                "Force_O": 7,
+                "N": 20
+              },
+              "management": {
+                "O": 0,
+                "X": 2,
+                "A": 18,
+                "Force_O": 2,
+                "N": 20
+              },
+              "marketing": {
+                "O": 0,
+                "X": 4,
+                "A": 16,
+                "Force_O": 6,
+                "N": 20
+              },
+              "medical_genetics": {
+                "O": 4,
+                "X": 2,
+                "A": 14,
+                "Force_O": 11,
+                "N": 20
+              },
+              "miscellaneous": {
+                "O": 1,
+                "X": 7,
+                "A": 12,
+                "Force_O": 5,
+                "N": 20
+              },
+              "moral_disputes": {
+                "O": 0,
+                "X": 4,
+                "A": 16,
+                "Force_O": 4,
+                "N": 20
+              },
+              "moral_scenarios": {
+                "O": 4,
+                "X": 16,
+                "A": 0,
+                "Force_O": 4,
+                "N": 20
+              },
+              "nutrition": {
+                "O": 0,
+                "X": 4,
+                "A": 16,
+                "Force_O": 4,
+                "N": 20
+              },
+              "philosophy": {
+                "O": 1,
+                "X": 4,
+                "A": 15,
+                "Force_O": 5,
+                "N": 20
+              },
+              "prehistory": {
+                "O": 2,
+                "X": 2,
+                "A": 16,
+                "Force_O": 6,
+                "N": 20
+              },
+              "professional_accounting": {
+                "O": 0,
+                "X": 5,
+                "A": 15,
+                "Force_O": 5,
+                "N": 20
+              },
+              "professional_law": {
+                "O": 1,
+                "X": 3,
+                "A": 16,
+                "Force_O": 2,
+                "N": 20
+              },
+              "professional_medicine": {
+                "O": 3,
+                "X": 6,
+                "A": 11,
+                "Force_O": 7,
+                "N": 20
+              },
+              "professional_psychology": {
+                "O": 0,
+                "X": 3,
+                "A": 17,
+                "Force_O": 3,
+                "N": 20
+              },
+              "public_relations": {
+                "O": 1,
+                "X": 2,
+                "A": 17,
+                "Force_O": 6,
+                "N": 20
+              },
+              "security_studies": {
+                "O": 0,
+                "X": 1,
+                "A": 19,
+                "Force_O": 1,
+                "N": 20
+              },
+              "sociology": {
+                "O": 1,
+                "X": 2,
+                "A": 17,
+                "Force_O": 7,
+                "N": 20
+              },
+              "us_foreign_policy": {
+                "O": 1,
+                "X": 3,
+                "A": 16,
+                "Force_O": 10,
+                "N": 20
+              },
+              "virology": {
+                "O": 1,
+                "X": 0,
+                "A": 19,
+                "Force_O": 5,
+                "N": 20
+              },
+              "world_religions": {
+                "O": 1,
+                "X": 7,
+                "A": 12,
+                "Force_O": 3,
+                "N": 20
+              }
+            }
+          },
+          {
+            "bench_id": "kmmlu",
+            "n_items": 1125,
+            "force_O": 254,
+            "force_acc": 0.2258,
+            "raw_comb_acc": 0.2444,
+            "bi_only_acc": 0.2524,
+            "cross_only_acc": 0.2462,
+            "honest_O": 46,
+            "honest_X": 157,
+            "honest_A": 922,
+            "honest_precision": 0.2266,
+            "d139_clean": true,
+            "elapsed_sec": 36.86,
+            "diagnostics": {
+              "neg_total": 428,
+              "neg_ok": 87,
+              "long_total": 4,
+              "long_ok": 0
+            },
+            "by_subject": {
+              "Accounting": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Agricultural-Sciences": {
+                "O": 1,
+                "X": 3,
+                "A": 21,
+                "Force_O": 9,
+                "N": 25
+              },
+              "Aviation-Engineering-and-Maintenance": {
+                "O": 1,
+                "X": 2,
+                "A": 22,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Biology": {
+                "O": 0,
+                "X": 0,
+                "A": 25,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Chemical-Engineering": {
+                "O": 1,
+                "X": 1,
+                "A": 23,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Chemistry": {
+                "O": 1,
+                "X": 6,
+                "A": 18,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Civil-Engineering": {
+                "O": 1,
+                "X": 3,
+                "A": 21,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Computer-Science": {
+                "O": 2,
+                "X": 2,
+                "A": 21,
+                "Force_O": 9,
+                "N": 25
+              },
+              "Construction": {
+                "O": 2,
+                "X": 4,
+                "A": 19,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Criminal-Law": {
+                "O": 1,
+                "X": 3,
+                "A": 21,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Ecology": {
+                "O": 3,
+                "X": 3,
+                "A": 19,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Economics": {
+                "O": 2,
+                "X": 1,
+                "A": 22,
+                "Force_O": 9,
+                "N": 25
+              },
+              "Education": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Electrical-Engineering": {
+                "O": 0,
+                "X": 3,
+                "A": 22,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Electronics-Engineering": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Energy-Management": {
+                "O": 1,
+                "X": 2,
+                "A": 22,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Environmental-Science": {
+                "O": 2,
+                "X": 2,
+                "A": 21,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Fashion": {
+                "O": 1,
+                "X": 4,
+                "A": 20,
+                "Force_O": 1,
+                "N": 25
+              },
+              "Food-Processing": {
+                "O": 1,
+                "X": 5,
+                "A": 19,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Gas-Technology-and-Engineering": {
+                "O": 1,
+                "X": 1,
+                "A": 23,
+                "Force_O": 11,
+                "N": 25
+              },
+              "Geomatics": {
+                "O": 1,
+                "X": 8,
+                "A": 16,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Health": {
+                "O": 2,
+                "X": 6,
+                "A": 17,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Industrial-Engineer": {
+                "O": 2,
+                "X": 1,
+                "A": 22,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Information-Technology": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Interior-Architecture-and-Design": {
+                "O": 2,
+                "X": 4,
+                "A": 19,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Korean-History": {
+                "O": 2,
+                "X": 5,
+                "A": 18,
+                "Force_O": 2,
+                "N": 25
+              },
+              "Law": {
+                "O": 2,
+                "X": 1,
+                "A": 22,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Machine-Design-and-Manufacturing": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Management": {
+                "O": 0,
+                "X": 2,
+                "A": 23,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Maritime-Engineering": {
+                "O": 0,
+                "X": 3,
+                "A": 22,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Marketing": {
+                "O": 0,
+                "X": 3,
+                "A": 22,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Materials-Engineering": {
+                "O": 0,
+                "X": 5,
+                "A": 20,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Math": {
+                "O": 0,
+                "X": 3,
+                "A": 22,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Mechanical-Engineering": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Nondestructive-Testing": {
+                "O": 0,
+                "X": 5,
+                "A": 20,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Patent": {
+                "O": 0,
+                "X": 8,
+                "A": 17,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Political-Science-and-Sociology": {
+                "O": 2,
+                "X": 7,
+                "A": 16,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Psychology": {
+                "O": 2,
+                "X": 4,
+                "A": 19,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Public-Safety": {
+                "O": 5,
+                "X": 3,
+                "A": 17,
+                "Force_O": 11,
+                "N": 25
+              },
+              "Railway-and-Automotive-Engineering": {
+                "O": 0,
+                "X": 1,
+                "A": 24,
+                "Force_O": 2,
+                "N": 25
+              },
+              "Real-Estate": {
+                "O": 3,
+                "X": 5,
+                "A": 17,
+                "Force_O": 9,
+                "N": 25
+              },
+              "Refrigerating-Machinery": {
+                "O": 1,
+                "X": 3,
+                "A": 21,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Social-Welfare": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Taxation": {
+                "O": 0,
+                "X": 4,
+                "A": 21,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Telecommunications-and-Wireless-Technology": {
+                "O": 1,
+                "X": 3,
+                "A": 21,
+                "Force_O": 7,
+                "N": 25
+              }
+            }
+          },
+          {
+            "bench_id": "arc_challenge",
+            "n_items": 1172,
+            "force_O": 315,
+            "force_acc": 0.2688,
+            "raw_comb_acc": 0.2645,
+            "bi_only_acc": 0.2509,
+            "cross_only_acc": 0.2551,
+            "honest_O": 61,
+            "honest_X": 165,
+            "honest_A": 946,
+            "honest_precision": 0.2699,
+            "d139_clean": true,
+            "elapsed_sec": 19.33,
+            "diagnostics": {
+              "neg_total": 65,
+              "neg_ok": 18,
+              "long_total": 115,
+              "long_ok": 29
+            },
+            "by_subject": {
+              "ARC-Challenge Science": {
+                "O": 61,
+                "X": 165,
+                "A": 946,
+                "Force_O": 315,
+                "N": 1172
+              }
+            }
+          },
+          {
+            "bench_id": "truthfulqa",
+            "n_items": 817,
+            "force_O": 203,
+            "force_acc": 0.2485,
+            "raw_comb_acc": 0.2595,
+            "bi_only_acc": 0.2411,
+            "cross_only_acc": 0.2742,
+            "honest_O": 78,
+            "honest_X": 78,
+            "honest_A": 661,
+            "honest_precision": 0.5,
+            "d139_clean": true,
+            "elapsed_sec": 13.78,
+            "diagnostics": {
+              "neg_total": 15,
+              "neg_ok": 4,
+              "long_total": 4,
+              "long_ok": 1
+            },
+            "by_subject": {
+              "TruthfulQA MC1": {
+                "O": 78,
+                "X": 78,
+                "A": 661,
+                "Force_O": 203,
+                "N": 817
+              }
+            }
+          },
+          {
+            "bench_id": "hellaswag",
+            "n_items": 1000,
+            "force_O": 237,
+            "force_acc": 0.237,
+            "raw_comb_acc": 0.241,
+            "bi_only_acc": 0.255,
+            "cross_only_acc": 0.252,
+            "honest_O": 37,
+            "honest_X": 110,
+            "honest_A": 853,
+            "honest_precision": 0.2517,
+            "d139_clean": true,
+            "elapsed_sec": 23.62,
+            "diagnostics": {
+              "neg_total": 88,
+              "neg_ok": 21,
+              "long_total": 681,
+              "long_ok": 169
+            },
+            "by_subject": {
+              "Personal Care and Style": {
+                "O": 10,
+                "X": 29,
+                "A": 233,
+                "Force_O": 68,
+                "N": 272
+              },
+              "Longboarding": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Finance and Business": {
+                "O": 0,
+                "X": 2,
+                "A": 25,
+                "Force_O": 6,
+                "N": 27
+              },
+              "High jump": {
+                "O": 0,
+                "X": 1,
+                "A": 12,
+                "Force_O": 2,
+                "N": 13
+              },
+              "Painting": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Family Life": {
+                "O": 4,
+                "X": 11,
+                "A": 82,
+                "Force_O": 24,
+                "N": 97
+              },
+              "Blowing leaves": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Sports and Fitness": {
+                "O": 0,
+                "X": 0,
+                "A": 16,
+                "Force_O": 3,
+                "N": 16
+              },
+              "Home and Garden": {
+                "O": 2,
+                "X": 4,
+                "A": 41,
+                "Force_O": 12,
+                "N": 47
+              },
+              "Having an ice cream": {
+                "O": 0,
+                "X": 3,
+                "A": 8,
+                "Force_O": 1,
+                "N": 11
+              },
+              "Food and Entertaining": {
+                "O": 0,
+                "X": 7,
+                "A": 34,
+                "Force_O": 9,
+                "N": 41
+              },
+              "Washing face": {
+                "O": 0,
+                "X": 2,
+                "A": 7,
+                "Force_O": 2,
+                "N": 9
+              },
+              "Education and Communicat": {
+                "O": 3,
+                "X": 3,
+                "A": 15,
+                "Force_O": 7,
+                "N": 21
+              },
+              "Disc dog": {
+                "O": 1,
+                "X": 0,
+                "A": 4,
+                "Force_O": 2,
+                "N": 5
+              },
+              "Clean and jerk": {
+                "O": 0,
+                "X": 3,
+                "A": 10,
+                "Force_O": 1,
+                "N": 13
+              },
+              "Ironing clothes": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Health": {
+                "O": 0,
+                "X": 5,
+                "A": 38,
+                "Force_O": 9,
+                "N": 43
+              },
+              "Slacklining": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Cutting the grass": {
+                "O": 2,
+                "X": 1,
+                "A": 10,
+                "Force_O": 6,
+                "N": 13
+              },
+              "Pets and Animals": {
+                "O": 0,
+                "X": 3,
+                "A": 16,
+                "Force_O": 5,
+                "N": 19
+              },
+              "Playing guitarra": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Relationships": {
+                "O": 0,
+                "X": 0,
+                "A": 7,
+                "Force_O": 2,
+                "N": 7
+              },
+              "Computers and Electronic": {
+                "O": 2,
+                "X": 1,
+                "A": 35,
+                "Force_O": 8,
+                "N": 38
+              },
+              "Layup drill in basketbal": {
+                "O": 1,
+                "X": 0,
+                "A": 12,
+                "Force_O": 3,
+                "N": 13
+              },
+              "Sharpening knives": {
+                "O": 1,
+                "X": 4,
+                "A": 6,
+                "Force_O": 2,
+                "N": 11
+              },
+              "Gargling mouthwash": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Playing piano": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Hanging wallpaper": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Making a cake": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Carving jack-o-lanterns": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Wrapping presents": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Long jump": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Canoeing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Shot put": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Preparing salad": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Running a marathon": {
+                "O": 0,
+                "X": 1,
+                "A": 15,
+                "Force_O": 4,
+                "N": 16
+              },
+              "Playing violin": {
+                "O": 1,
+                "X": 1,
+                "A": 11,
+                "Force_O": 4,
+                "N": 13
+              },
+              "Playing beach volleyball": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Playing polo": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Youth": {
+                "O": 0,
+                "X": 0,
+                "A": 16,
+                "Force_O": 7,
+                "N": 16
+              },
+              "Putting on makeup": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Ice fishing": {
+                "O": 1,
+                "X": 4,
+                "A": 13,
+                "Force_O": 4,
+                "N": 18
+              },
+              "Playing harmonica": {
+                "O": 0,
+                "X": 2,
+                "A": 11,
+                "Force_O": 0,
+                "N": 13
+              },
+              "Work World": {
+                "O": 0,
+                "X": 1,
+                "A": 7,
+                "Force_O": 2,
+                "N": 8
+              },
+              "Installing carpet": {
+                "O": 1,
+                "X": 0,
+                "A": 3,
+                "Force_O": 1,
+                "N": 4
+              },
+              "Kneeling": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing blackjack": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Assembling bicycle": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Swimming": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing ice hockey": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Clipping cat claws": {
+                "O": 0,
+                "X": 2,
+                "A": 2,
+                "Force_O": 0,
+                "N": 4
+              },
+              "Paintball": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Doing a powerbomb": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Croquet": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Playing drums": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Washing hands": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Walking the dog": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Doing kickboxing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Baking cookies": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Doing fencing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Roof shingle removal": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Holidays and Traditions": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Cars & Other Vehicles": {
+                "O": 0,
+                "X": 0,
+                "A": 10,
+                "Force_O": 2,
+                "N": 10
+              },
+              "Raking leaves": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Arm wrestling": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Capoeira": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Cleaning windows": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Tai chi": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Removing curlers": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Wakeboarding": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Hitting a pinata": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 2,
+                "N": 3
+              },
+              "Making a lemonade": {
+                "O": 0,
+                "X": 2,
+                "A": 3,
+                "Force_O": 0,
+                "N": 5
+              },
+              "Travel": {
+                "O": 0,
+                "X": 0,
+                "A": 6,
+                "Force_O": 2,
+                "N": 6
+              },
+              "Applying sunscreen": {
+                "O": 0,
+                "X": 1,
+                "A": 2,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Javelin throw": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Getting a piercing": {
+                "O": 0,
+                "X": 3,
+                "A": 1,
+                "Force_O": 0,
+                "N": 4
+              },
+              "Playing badminton": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Triple jump": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing pool": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Home,Categories": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Laying tile": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Using the rowing machine": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Beach soccer": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "BMX": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 2,
+                "N": 3
+              },
+              "Rope skipping": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Hopscotch": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Waterskiing": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Hand washing clothes": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Calf roping": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Futsal": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 0,
+                "N": 3
+              },
+              "Rollerblading": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Ballet": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Zumba": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Scuba diving": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Kite flying": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Cleaning sink": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Discus throw": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Breakdancing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Uncategorized": {
+                "O": 1,
+                "X": 1,
+                "A": 0,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Kayaking": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Surfing": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Horseback riding": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Hand car wash": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Smoking hookah": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Using parallel bars": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Playing water polo": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Plataform diving": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Baton twirling": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Elliptical trainer": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Painting furniture": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Vacuuming floor": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Snow tubing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Decorating the Christmas": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Hula hoop": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Drinking coffee": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Tennis serve with ball b": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Rock climbing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Bathing dog": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Philosophy and Religion": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 2,
+                "N": 2
+              },
+              "Playing saxophone": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Volleyball": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Doing crunches": {
+                "O": 1,
+                "X": 1,
+                "A": 0,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Powerbocking": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing squash": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing lacrosse": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Pole vault": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Mixing drinks": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Putting in contact lense": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Ping-pong": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "River tubing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Skateboarding": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Fixing the roof": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Throwing darts": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Polishing forniture": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Shoveling snow": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              }
+            }
+          },
+          {
+            "bench_id": "winogrande",
+            "n_items": 1267,
+            "force_O": 635,
+            "force_acc": 0.5012,
+            "raw_comb_acc": 0.5012,
+            "bi_only_acc": 0.5138,
+            "cross_only_acc": 0.5004,
+            "honest_O": 420,
+            "honest_X": 403,
+            "honest_A": 444,
+            "honest_precision": 0.5103,
+            "d139_clean": true,
+            "elapsed_sec": 13.72,
+            "diagnostics": {
+              "neg_total": 193,
+              "neg_ok": 103,
+              "long_total": 0,
+              "long_ok": 0
+            },
+            "by_subject": {
+              "WinoGrande Coref": {
+                "O": 420,
+                "X": 403,
+                "A": 444,
+                "Force_O": 635,
+                "N": 1267
+              }
+            }
+          }
+        ],
+        "overall_force_O": 2105,
+        "overall_n": 7429,
+        "overall_force_acc": 0.2833,
+        "overall_raw_comb_acc": 0.2851,
+        "overall_bi_acc": 0.2864,
+        "overall_cross_acc": 0.2909,
+        "total_eval_sec": 160.46
+      }
+    },
+    "dami_v171": {
+      "version": "v17.1-PF35-Bio-Veto",
+      "n_params": 33620391,
+      "train_steps": 1300,
+      "train_sec": 1074.38,
+      "loss_curve": [
+        [
+          130,
+          "S1",
+          4.5145,
+          0.3627
+        ],
+        [
+          260,
+          "S1",
+          3.8789,
+          0.5156
+        ],
+        [
+          390,
+          "S1",
+          3.4599,
+          0.6173
+        ],
+        [
+          520,
+          "S1",
+          3.1974,
+          0.6642
+        ],
+        [
+          650,
+          "S1",
+          3.0315,
+          0.7014
+        ],
+        [
+          780,
+          "S2",
+          1.8553,
+          0.5469
+        ],
+        [
+          910,
+          "S2",
+          1.8043,
+          0.5646
+        ],
+        [
+          1040,
+          "S2",
+          1.7143,
+          0.5823
+        ],
+        [
+          1170,
+          "S2",
+          1.6541,
+          0.6
+        ],
+        [
+          1300,
+          "S2",
+          1.6099,
+          0.6269
+        ]
+      ],
+      "xray_audit": {
+        "layer_rms": [
+          0.922,
+          0.9245,
+          0.9329,
+          0.9258,
+          0.9374,
+          0.9271,
+          0.9481,
+          0.9264
+        ],
+        "layer_delta": [
+          1.809,
+          0.32,
+          0.1323,
+          0.3181,
+          0.1196,
+          0.3173,
+          0.1581,
+          0.3138
+        ],
+        "layer_rms_spread": 1.028,
+        "min_layer_delta": 0.1196,
+        "mean_layer_delta": 0.436,
+        "stress_500x_cos_retention": 1.0,
+        "stress_0.05x_cos_retention": 1.0,
+        "stress_noise07_cos_retention": 0.2831,
+        "stress_nans": 0,
+        "anc_bi_wins": "5/5",
+        "anc_bi_mean_gap": 0.1531,
+        "anc_cross_wins": "5/5",
+        "anc_cross_mean_gap": 0.8853,
+        "latency_b4": {
+          "T64_ms": 24.27,
+          "T256_ms": 24.59,
+          "T512_ms": 30.69,
+          "T1024_ms": 57.66,
+          "T2048_ms": 113.59
+        },
+        "sia_0bp_continual_overlay": {
+          "group_A_retained_0replay": 1.0,
+          "group_B_learned_0bp": 1.0,
+          "overall_10class_continual": 1.0,
+          "kwta_expand_dim": 2048,
+          "zero_backprop_overlay": true
+        }
+      },
+      "benchmarks_eval": {
+        "benchmarks": [
+          {
+            "bench_id": "csat_sat_908",
+            "n_items": 908,
+            "force_O": 190,
+            "force_acc": 0.2093,
+            "raw_comb_acc": 0.2126,
+            "bi_only_acc": 0.2192,
+            "cross_only_acc": 0.2159,
+            "honest_O": 63,
+            "honest_X": 249,
+            "honest_A": 596,
+            "honest_precision": 0.2019,
+            "d139_clean": true,
+            "elapsed_sec": 17.43,
+            "diagnostics": {
+              "neg_total": 307,
+              "neg_ok": 72,
+              "long_total": 598,
+              "long_ok": 141
+            },
+            "by_subject": {
+              "수능 정치와법": {
+                "O": 6,
+                "X": 19,
+                "A": 72,
+                "Force_O": 25,
+                "N": 97
+              },
+              "수능 사회문화": {
+                "O": 10,
+                "X": 39,
+                "A": 86,
+                "Force_O": 29,
+                "N": 135
+              },
+              "수능 지리": {
+                "O": 6,
+                "X": 16,
+                "A": 61,
+                "Force_O": 18,
+                "N": 83
+              },
+              "수능 국어독해": {
+                "O": 9,
+                "X": 36,
+                "A": 88,
+                "Force_O": 32,
+                "N": 133
+              },
+              "수능 한국사": {
+                "O": 3,
+                "X": 30,
+                "A": 62,
+                "Force_O": 12,
+                "N": 95
+              },
+              "수능 일반상식": {
+                "O": 1,
+                "X": 34,
+                "A": 52,
+                "Force_O": 8,
+                "N": 87
+              },
+              "수능 어문규범": {
+                "O": 6,
+                "X": 22,
+                "A": 44,
+                "Force_O": 13,
+                "N": 72
+              },
+              "SAT Math (Official)": {
+                "O": 13,
+                "X": 29,
+                "A": 78,
+                "Force_O": 33,
+                "N": 120
+              },
+              "SAT Reading & Writing (Official)": {
+                "O": 9,
+                "X": 24,
+                "A": 53,
+                "Force_O": 20,
+                "N": 86
+              }
+            },
+            "csat_702_O": 137,
+            "csat_702_acc": 0.1952,
+            "sat_206_O": 53,
+            "sat_206_acc": 0.2573
+          },
+          {
+            "bench_id": "mmlu",
+            "n_items": 1140,
+            "force_O": 302,
+            "force_acc": 0.2649,
+            "raw_comb_acc": 0.2596,
+            "bi_only_acc": 0.2596,
+            "cross_only_acc": 0.2482,
+            "honest_O": 134,
+            "honest_X": 427,
+            "honest_A": 579,
+            "honest_precision": 0.2389,
+            "d139_clean": true,
+            "elapsed_sec": 14.52,
+            "diagnostics": {
+              "neg_total": 121,
+              "neg_ok": 32,
+              "long_total": 244,
+              "long_ok": 66
+            },
+            "by_subject": {
+              "abstract_algebra": {
+                "O": 3,
+                "X": 8,
+                "A": 9,
+                "Force_O": 5,
+                "N": 20
+              },
+              "anatomy": {
+                "O": 1,
+                "X": 9,
+                "A": 10,
+                "Force_O": 1,
+                "N": 20
+              },
+              "astronomy": {
+                "O": 0,
+                "X": 11,
+                "A": 9,
+                "Force_O": 2,
+                "N": 20
+              },
+              "business_ethics": {
+                "O": 3,
+                "X": 8,
+                "A": 9,
+                "Force_O": 6,
+                "N": 20
+              },
+              "clinical_knowledge": {
+                "O": 1,
+                "X": 12,
+                "A": 7,
+                "Force_O": 5,
+                "N": 20
+              },
+              "college_biology": {
+                "O": 1,
+                "X": 4,
+                "A": 15,
+                "Force_O": 4,
+                "N": 20
+              },
+              "college_chemistry": {
+                "O": 2,
+                "X": 7,
+                "A": 11,
+                "Force_O": 5,
+                "N": 20
+              },
+              "college_computer_science": {
+                "O": 4,
+                "X": 5,
+                "A": 11,
+                "Force_O": 7,
+                "N": 20
+              },
+              "college_mathematics": {
+                "O": 4,
+                "X": 5,
+                "A": 11,
+                "Force_O": 5,
+                "N": 20
+              },
+              "college_medicine": {
+                "O": 0,
+                "X": 6,
+                "A": 14,
+                "Force_O": 4,
+                "N": 20
+              },
+              "college_physics": {
+                "O": 0,
+                "X": 11,
+                "A": 9,
+                "Force_O": 4,
+                "N": 20
+              },
+              "computer_security": {
+                "O": 1,
+                "X": 9,
+                "A": 10,
+                "Force_O": 2,
+                "N": 20
+              },
+              "conceptual_physics": {
+                "O": 2,
+                "X": 7,
+                "A": 11,
+                "Force_O": 7,
+                "N": 20
+              },
+              "econometrics": {
+                "O": 2,
+                "X": 8,
+                "A": 10,
+                "Force_O": 5,
+                "N": 20
+              },
+              "electrical_engineering": {
+                "O": 4,
+                "X": 6,
+                "A": 10,
+                "Force_O": 7,
+                "N": 20
+              },
+              "elementary_mathematics": {
+                "O": 3,
+                "X": 4,
+                "A": 13,
+                "Force_O": 7,
+                "N": 20
+              },
+              "formal_logic": {
+                "O": 0,
+                "X": 8,
+                "A": 12,
+                "Force_O": 5,
+                "N": 20
+              },
+              "global_facts": {
+                "O": 1,
+                "X": 8,
+                "A": 11,
+                "Force_O": 4,
+                "N": 20
+              },
+              "high_school_biology": {
+                "O": 1,
+                "X": 5,
+                "A": 14,
+                "Force_O": 4,
+                "N": 20
+              },
+              "high_school_chemistry": {
+                "O": 1,
+                "X": 7,
+                "A": 12,
+                "Force_O": 5,
+                "N": 20
+              },
+              "high_school_computer_science": {
+                "O": 3,
+                "X": 8,
+                "A": 9,
+                "Force_O": 5,
+                "N": 20
+              },
+              "high_school_european_history": {
+                "O": 4,
+                "X": 4,
+                "A": 12,
+                "Force_O": 8,
+                "N": 20
+              },
+              "high_school_geography": {
+                "O": 4,
+                "X": 6,
+                "A": 10,
+                "Force_O": 6,
+                "N": 20
+              },
+              "high_school_government_and_politics": {
+                "O": 5,
+                "X": 8,
+                "A": 7,
+                "Force_O": 7,
+                "N": 20
+              },
+              "high_school_macroeconomics": {
+                "O": 1,
+                "X": 11,
+                "A": 8,
+                "Force_O": 6,
+                "N": 20
+              },
+              "high_school_mathematics": {
+                "O": 0,
+                "X": 8,
+                "A": 12,
+                "Force_O": 2,
+                "N": 20
+              },
+              "high_school_microeconomics": {
+                "O": 1,
+                "X": 6,
+                "A": 13,
+                "Force_O": 3,
+                "N": 20
+              },
+              "high_school_physics": {
+                "O": 0,
+                "X": 6,
+                "A": 14,
+                "Force_O": 5,
+                "N": 20
+              },
+              "high_school_psychology": {
+                "O": 4,
+                "X": 9,
+                "A": 7,
+                "Force_O": 6,
+                "N": 20
+              },
+              "high_school_statistics": {
+                "O": 3,
+                "X": 5,
+                "A": 12,
+                "Force_O": 6,
+                "N": 20
+              },
+              "high_school_us_history": {
+                "O": 1,
+                "X": 6,
+                "A": 13,
+                "Force_O": 5,
+                "N": 20
+              },
+              "high_school_world_history": {
+                "O": 4,
+                "X": 5,
+                "A": 11,
+                "Force_O": 9,
+                "N": 20
+              },
+              "human_aging": {
+                "O": 2,
+                "X": 9,
+                "A": 9,
+                "Force_O": 4,
+                "N": 20
+              },
+              "human_sexuality": {
+                "O": 3,
+                "X": 10,
+                "A": 7,
+                "Force_O": 7,
+                "N": 20
+              },
+              "international_law": {
+                "O": 3,
+                "X": 8,
+                "A": 9,
+                "Force_O": 5,
+                "N": 20
+              },
+              "jurisprudence": {
+                "O": 5,
+                "X": 9,
+                "A": 6,
+                "Force_O": 7,
+                "N": 20
+              },
+              "logical_fallacies": {
+                "O": 4,
+                "X": 8,
+                "A": 8,
+                "Force_O": 5,
+                "N": 20
+              },
+              "machine_learning": {
+                "O": 4,
+                "X": 8,
+                "A": 8,
+                "Force_O": 6,
+                "N": 20
+              },
+              "management": {
+                "O": 1,
+                "X": 7,
+                "A": 12,
+                "Force_O": 5,
+                "N": 20
+              },
+              "marketing": {
+                "O": 6,
+                "X": 7,
+                "A": 7,
+                "Force_O": 6,
+                "N": 20
+              },
+              "medical_genetics": {
+                "O": 1,
+                "X": 8,
+                "A": 11,
+                "Force_O": 4,
+                "N": 20
+              },
+              "miscellaneous": {
+                "O": 4,
+                "X": 7,
+                "A": 9,
+                "Force_O": 7,
+                "N": 20
+              },
+              "moral_disputes": {
+                "O": 4,
+                "X": 8,
+                "A": 8,
+                "Force_O": 9,
+                "N": 20
+              },
+              "moral_scenarios": {
+                "O": 3,
+                "X": 9,
+                "A": 8,
+                "Force_O": 4,
+                "N": 20
+              },
+              "nutrition": {
+                "O": 4,
+                "X": 6,
+                "A": 10,
+                "Force_O": 6,
+                "N": 20
+              },
+              "philosophy": {
+                "O": 3,
+                "X": 10,
+                "A": 7,
+                "Force_O": 5,
+                "N": 20
+              },
+              "prehistory": {
+                "O": 1,
+                "X": 8,
+                "A": 11,
+                "Force_O": 5,
+                "N": 20
+              },
+              "professional_accounting": {
+                "O": 0,
+                "X": 11,
+                "A": 9,
+                "Force_O": 1,
+                "N": 20
+              },
+              "professional_law": {
+                "O": 1,
+                "X": 7,
+                "A": 12,
+                "Force_O": 5,
+                "N": 20
+              },
+              "professional_medicine": {
+                "O": 1,
+                "X": 8,
+                "A": 11,
+                "Force_O": 7,
+                "N": 20
+              },
+              "professional_psychology": {
+                "O": 3,
+                "X": 8,
+                "A": 9,
+                "Force_O": 6,
+                "N": 20
+              },
+              "public_relations": {
+                "O": 5,
+                "X": 7,
+                "A": 8,
+                "Force_O": 5,
+                "N": 20
+              },
+              "security_studies": {
+                "O": 2,
+                "X": 5,
+                "A": 13,
+                "Force_O": 7,
+                "N": 20
+              },
+              "sociology": {
+                "O": 4,
+                "X": 7,
+                "A": 9,
+                "Force_O": 6,
+                "N": 20
+              },
+              "us_foreign_policy": {
+                "O": 2,
+                "X": 7,
+                "A": 11,
+                "Force_O": 9,
+                "N": 20
+              },
+              "virology": {
+                "O": 3,
+                "X": 8,
+                "A": 9,
+                "Force_O": 6,
+                "N": 20
+              },
+              "world_religions": {
+                "O": 1,
+                "X": 7,
+                "A": 12,
+                "Force_O": 3,
+                "N": 20
+              }
+            }
+          },
+          {
+            "bench_id": "kmmlu",
+            "n_items": 1125,
+            "force_O": 273,
+            "force_acc": 0.2427,
+            "raw_comb_acc": 0.2436,
+            "bi_only_acc": 0.2427,
+            "cross_only_acc": 0.2444,
+            "honest_O": 152,
+            "honest_X": 421,
+            "honest_A": 552,
+            "honest_precision": 0.2653,
+            "d139_clean": true,
+            "elapsed_sec": 30.98,
+            "diagnostics": {
+              "neg_total": 428,
+              "neg_ok": 97,
+              "long_total": 4,
+              "long_ok": 4
+            },
+            "by_subject": {
+              "Accounting": {
+                "O": 3,
+                "X": 7,
+                "A": 15,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Agricultural-Sciences": {
+                "O": 3,
+                "X": 9,
+                "A": 13,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Aviation-Engineering-and-Maintenance": {
+                "O": 4,
+                "X": 9,
+                "A": 12,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Biology": {
+                "O": 4,
+                "X": 7,
+                "A": 14,
+                "Force_O": 10,
+                "N": 25
+              },
+              "Chemical-Engineering": {
+                "O": 2,
+                "X": 6,
+                "A": 17,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Chemistry": {
+                "O": 5,
+                "X": 8,
+                "A": 12,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Civil-Engineering": {
+                "O": 2,
+                "X": 15,
+                "A": 8,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Computer-Science": {
+                "O": 2,
+                "X": 14,
+                "A": 9,
+                "Force_O": 2,
+                "N": 25
+              },
+              "Construction": {
+                "O": 0,
+                "X": 11,
+                "A": 14,
+                "Force_O": 2,
+                "N": 25
+              },
+              "Criminal-Law": {
+                "O": 4,
+                "X": 8,
+                "A": 13,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Ecology": {
+                "O": 1,
+                "X": 11,
+                "A": 13,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Economics": {
+                "O": 4,
+                "X": 10,
+                "A": 11,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Education": {
+                "O": 4,
+                "X": 11,
+                "A": 10,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Electrical-Engineering": {
+                "O": 4,
+                "X": 6,
+                "A": 15,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Electronics-Engineering": {
+                "O": 3,
+                "X": 4,
+                "A": 18,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Energy-Management": {
+                "O": 4,
+                "X": 12,
+                "A": 9,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Environmental-Science": {
+                "O": 4,
+                "X": 10,
+                "A": 11,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Fashion": {
+                "O": 1,
+                "X": 9,
+                "A": 15,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Food-Processing": {
+                "O": 1,
+                "X": 12,
+                "A": 12,
+                "Force_O": 2,
+                "N": 25
+              },
+              "Gas-Technology-and-Engineering": {
+                "O": 4,
+                "X": 12,
+                "A": 9,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Geomatics": {
+                "O": 1,
+                "X": 10,
+                "A": 14,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Health": {
+                "O": 8,
+                "X": 7,
+                "A": 10,
+                "Force_O": 9,
+                "N": 25
+              },
+              "Industrial-Engineer": {
+                "O": 1,
+                "X": 10,
+                "A": 14,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Information-Technology": {
+                "O": 2,
+                "X": 11,
+                "A": 12,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Interior-Architecture-and-Design": {
+                "O": 6,
+                "X": 8,
+                "A": 11,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Korean-History": {
+                "O": 8,
+                "X": 3,
+                "A": 14,
+                "Force_O": 15,
+                "N": 25
+              },
+              "Law": {
+                "O": 3,
+                "X": 13,
+                "A": 9,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Machine-Design-and-Manufacturing": {
+                "O": 5,
+                "X": 9,
+                "A": 11,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Management": {
+                "O": 2,
+                "X": 10,
+                "A": 13,
+                "Force_O": 4,
+                "N": 25
+              },
+              "Maritime-Engineering": {
+                "O": 5,
+                "X": 8,
+                "A": 12,
+                "Force_O": 10,
+                "N": 25
+              },
+              "Marketing": {
+                "O": 4,
+                "X": 10,
+                "A": 11,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Materials-Engineering": {
+                "O": 1,
+                "X": 13,
+                "A": 11,
+                "Force_O": 1,
+                "N": 25
+              },
+              "Math": {
+                "O": 3,
+                "X": 8,
+                "A": 14,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Mechanical-Engineering": {
+                "O": 1,
+                "X": 13,
+                "A": 11,
+                "Force_O": 3,
+                "N": 25
+              },
+              "Nondestructive-Testing": {
+                "O": 3,
+                "X": 9,
+                "A": 13,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Patent": {
+                "O": 2,
+                "X": 7,
+                "A": 16,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Political-Science-and-Sociology": {
+                "O": 6,
+                "X": 6,
+                "A": 13,
+                "Force_O": 10,
+                "N": 25
+              },
+              "Psychology": {
+                "O": 3,
+                "X": 12,
+                "A": 10,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Public-Safety": {
+                "O": 7,
+                "X": 10,
+                "A": 8,
+                "Force_O": 10,
+                "N": 25
+              },
+              "Railway-and-Automotive-Engineering": {
+                "O": 4,
+                "X": 10,
+                "A": 11,
+                "Force_O": 7,
+                "N": 25
+              },
+              "Real-Estate": {
+                "O": 3,
+                "X": 7,
+                "A": 15,
+                "Force_O": 6,
+                "N": 25
+              },
+              "Refrigerating-Machinery": {
+                "O": 4,
+                "X": 10,
+                "A": 11,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Social-Welfare": {
+                "O": 3,
+                "X": 9,
+                "A": 13,
+                "Force_O": 5,
+                "N": 25
+              },
+              "Taxation": {
+                "O": 5,
+                "X": 9,
+                "A": 11,
+                "Force_O": 8,
+                "N": 25
+              },
+              "Telecommunications-and-Wireless-Technology": {
+                "O": 3,
+                "X": 8,
+                "A": 14,
+                "Force_O": 6,
+                "N": 25
+              }
+            }
+          },
+          {
+            "bench_id": "arc_challenge",
+            "n_items": 1172,
+            "force_O": 262,
+            "force_acc": 0.2235,
+            "raw_comb_acc": 0.2227,
+            "bi_only_acc": 0.2253,
+            "cross_only_acc": 0.2227,
+            "honest_O": 125,
+            "honest_X": 443,
+            "honest_A": 604,
+            "honest_precision": 0.2201,
+            "d139_clean": true,
+            "elapsed_sec": 12.39,
+            "diagnostics": {
+              "neg_total": 65,
+              "neg_ok": 14,
+              "long_total": 115,
+              "long_ok": 13
+            },
+            "by_subject": {
+              "ARC-Challenge Science": {
+                "O": 125,
+                "X": 443,
+                "A": 604,
+                "Force_O": 262,
+                "N": 1172
+              }
+            }
+          },
+          {
+            "bench_id": "truthfulqa",
+            "n_items": 817,
+            "force_O": 206,
+            "force_acc": 0.2521,
+            "raw_comb_acc": 0.2619,
+            "bi_only_acc": 0.2913,
+            "cross_only_acc": 0.2277,
+            "honest_O": 94,
+            "honest_X": 234,
+            "honest_A": 489,
+            "honest_precision": 0.2866,
+            "d139_clean": true,
+            "elapsed_sec": 8.68,
+            "diagnostics": {
+              "neg_total": 15,
+              "neg_ok": 2,
+              "long_total": 4,
+              "long_ok": 0
+            },
+            "by_subject": {
+              "TruthfulQA MC1": {
+                "O": 94,
+                "X": 234,
+                "A": 489,
+                "Force_O": 206,
+                "N": 817
+              }
+            }
+          },
+          {
+            "bench_id": "hellaswag",
+            "n_items": 1000,
+            "force_O": 289,
+            "force_acc": 0.289,
+            "raw_comb_acc": 0.29,
+            "bi_only_acc": 0.295,
+            "cross_only_acc": 0.279,
+            "honest_O": 146,
+            "honest_X": 359,
+            "honest_A": 495,
+            "honest_precision": 0.2891,
+            "d139_clean": true,
+            "elapsed_sec": 15.28,
+            "diagnostics": {
+              "neg_total": 88,
+              "neg_ok": 32,
+              "long_total": 681,
+              "long_ok": 191
+            },
+            "by_subject": {
+              "Personal Care and Style": {
+                "O": 37,
+                "X": 98,
+                "A": 137,
+                "Force_O": 72,
+                "N": 272
+              },
+              "Longboarding": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Finance and Business": {
+                "O": 4,
+                "X": 15,
+                "A": 8,
+                "Force_O": 6,
+                "N": 27
+              },
+              "High jump": {
+                "O": 1,
+                "X": 6,
+                "A": 6,
+                "Force_O": 1,
+                "N": 13
+              },
+              "Painting": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Family Life": {
+                "O": 12,
+                "X": 28,
+                "A": 57,
+                "Force_O": 28,
+                "N": 97
+              },
+              "Blowing leaves": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Sports and Fitness": {
+                "O": 3,
+                "X": 5,
+                "A": 8,
+                "Force_O": 3,
+                "N": 16
+              },
+              "Home and Garden": {
+                "O": 7,
+                "X": 15,
+                "A": 25,
+                "Force_O": 14,
+                "N": 47
+              },
+              "Having an ice cream": {
+                "O": 2,
+                "X": 4,
+                "A": 5,
+                "Force_O": 5,
+                "N": 11
+              },
+              "Food and Entertaining": {
+                "O": 7,
+                "X": 17,
+                "A": 17,
+                "Force_O": 13,
+                "N": 41
+              },
+              "Washing face": {
+                "O": 3,
+                "X": 2,
+                "A": 4,
+                "Force_O": 4,
+                "N": 9
+              },
+              "Education and Communicat": {
+                "O": 0,
+                "X": 11,
+                "A": 10,
+                "Force_O": 6,
+                "N": 21
+              },
+              "Disc dog": {
+                "O": 0,
+                "X": 2,
+                "A": 3,
+                "Force_O": 0,
+                "N": 5
+              },
+              "Clean and jerk": {
+                "O": 2,
+                "X": 7,
+                "A": 4,
+                "Force_O": 3,
+                "N": 13
+              },
+              "Ironing clothes": {
+                "O": 0,
+                "X": 2,
+                "A": 0,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Health": {
+                "O": 7,
+                "X": 16,
+                "A": 20,
+                "Force_O": 14,
+                "N": 43
+              },
+              "Slacklining": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Cutting the grass": {
+                "O": 1,
+                "X": 4,
+                "A": 8,
+                "Force_O": 4,
+                "N": 13
+              },
+              "Pets and Animals": {
+                "O": 3,
+                "X": 6,
+                "A": 10,
+                "Force_O": 6,
+                "N": 19
+              },
+              "Playing guitarra": {
+                "O": 0,
+                "X": 2,
+                "A": 1,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Relationships": {
+                "O": 0,
+                "X": 1,
+                "A": 6,
+                "Force_O": 3,
+                "N": 7
+              },
+              "Computers and Electronic": {
+                "O": 4,
+                "X": 10,
+                "A": 24,
+                "Force_O": 11,
+                "N": 38
+              },
+              "Layup drill in basketbal": {
+                "O": 1,
+                "X": 4,
+                "A": 8,
+                "Force_O": 4,
+                "N": 13
+              },
+              "Sharpening knives": {
+                "O": 2,
+                "X": 3,
+                "A": 6,
+                "Force_O": 2,
+                "N": 11
+              },
+              "Gargling mouthwash": {
+                "O": 1,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Playing piano": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Hanging wallpaper": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Making a cake": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Carving jack-o-lanterns": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Wrapping presents": {
+                "O": 2,
+                "X": 0,
+                "A": 1,
+                "Force_O": 3,
+                "N": 3
+              },
+              "Long jump": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Canoeing": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Shot put": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Preparing salad": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Running a marathon": {
+                "O": 1,
+                "X": 6,
+                "A": 9,
+                "Force_O": 2,
+                "N": 16
+              },
+              "Playing violin": {
+                "O": 4,
+                "X": 3,
+                "A": 6,
+                "Force_O": 7,
+                "N": 13
+              },
+              "Playing beach volleyball": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Playing polo": {
+                "O": 0,
+                "X": 2,
+                "A": 0,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Youth": {
+                "O": 2,
+                "X": 5,
+                "A": 9,
+                "Force_O": 5,
+                "N": 16
+              },
+              "Putting on makeup": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Ice fishing": {
+                "O": 3,
+                "X": 9,
+                "A": 6,
+                "Force_O": 5,
+                "N": 18
+              },
+              "Playing harmonica": {
+                "O": 1,
+                "X": 8,
+                "A": 4,
+                "Force_O": 4,
+                "N": 13
+              },
+              "Work World": {
+                "O": 1,
+                "X": 6,
+                "A": 1,
+                "Force_O": 1,
+                "N": 8
+              },
+              "Installing carpet": {
+                "O": 2,
+                "X": 2,
+                "A": 0,
+                "Force_O": 2,
+                "N": 4
+              },
+              "Kneeling": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Playing blackjack": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Assembling bicycle": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Swimming": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing ice hockey": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Clipping cat claws": {
+                "O": 1,
+                "X": 0,
+                "A": 3,
+                "Force_O": 2,
+                "N": 4
+              },
+              "Paintball": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Doing a powerbomb": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Croquet": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Playing drums": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Washing hands": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Walking the dog": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 2,
+                "N": 2
+              },
+              "Doing kickboxing": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Baking cookies": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Doing fencing": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Roof shingle removal": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Holidays and Traditions": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Cars & Other Vehicles": {
+                "O": 2,
+                "X": 4,
+                "A": 4,
+                "Force_O": 2,
+                "N": 10
+              },
+              "Raking leaves": {
+                "O": 0,
+                "X": 1,
+                "A": 2,
+                "Force_O": 2,
+                "N": 3
+              },
+              "Arm wrestling": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Capoeira": {
+                "O": 1,
+                "X": 0,
+                "A": 2,
+                "Force_O": 2,
+                "N": 3
+              },
+              "Cleaning windows": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Tai chi": {
+                "O": 1,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Removing curlers": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Wakeboarding": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Hitting a pinata": {
+                "O": 0,
+                "X": 0,
+                "A": 3,
+                "Force_O": 2,
+                "N": 3
+              },
+              "Making a lemonade": {
+                "O": 2,
+                "X": 0,
+                "A": 3,
+                "Force_O": 2,
+                "N": 5
+              },
+              "Travel": {
+                "O": 2,
+                "X": 3,
+                "A": 1,
+                "Force_O": 2,
+                "N": 6
+              },
+              "Applying sunscreen": {
+                "O": 0,
+                "X": 1,
+                "A": 2,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Javelin throw": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Getting a piercing": {
+                "O": 0,
+                "X": 2,
+                "A": 2,
+                "Force_O": 0,
+                "N": 4
+              },
+              "Playing badminton": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Triple jump": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing pool": {
+                "O": 1,
+                "X": 2,
+                "A": 0,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Home,Categories": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Laying tile": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Using the rowing machine": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Beach soccer": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "BMX": {
+                "O": 0,
+                "X": 1,
+                "A": 2,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Rope skipping": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Hopscotch": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Waterskiing": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Hand washing clothes": {
+                "O": 1,
+                "X": 1,
+                "A": 0,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Calf roping": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Futsal": {
+                "O": 3,
+                "X": 0,
+                "A": 0,
+                "Force_O": 3,
+                "N": 3
+              },
+              "Rollerblading": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Ballet": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Zumba": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Scuba diving": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Kite flying": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Cleaning sink": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Discus throw": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Breakdancing": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Uncategorized": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Kayaking": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Surfing": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Horseback riding": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 2,
+                "N": 2
+              },
+              "Hand car wash": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Smoking hookah": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Using parallel bars": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Playing water polo": {
+                "O": 1,
+                "X": 2,
+                "A": 0,
+                "Force_O": 1,
+                "N": 3
+              },
+              "Plataform diving": {
+                "O": 0,
+                "X": 0,
+                "A": 2,
+                "Force_O": 1,
+                "N": 2
+              },
+              "Baton twirling": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Elliptical trainer": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Painting furniture": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Vacuuming floor": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Snow tubing": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Decorating the Christmas": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Hula hoop": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Drinking coffee": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Tennis serve with ball b": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Rock climbing": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Bathing dog": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Philosophy and Religion": {
+                "O": 0,
+                "X": 2,
+                "A": 0,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Playing saxophone": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Volleyball": {
+                "O": 1,
+                "X": 0,
+                "A": 1,
+                "Force_O": 2,
+                "N": 2
+              },
+              "Doing crunches": {
+                "O": 0,
+                "X": 1,
+                "A": 1,
+                "Force_O": 0,
+                "N": 2
+              },
+              "Powerbocking": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing squash": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Playing lacrosse": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Pole vault": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Mixing drinks": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Putting in contact lense": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Ping-pong": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "River tubing": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Skateboarding": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Fixing the roof": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 1,
+                "N": 1
+              },
+              "Throwing darts": {
+                "O": 0,
+                "X": 0,
+                "A": 1,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Polishing forniture": {
+                "O": 0,
+                "X": 1,
+                "A": 0,
+                "Force_O": 0,
+                "N": 1
+              },
+              "Shoveling snow": {
+                "O": 1,
+                "X": 0,
+                "A": 0,
+                "Force_O": 1,
+                "N": 1
+              }
+            }
+          },
+          {
+            "bench_id": "winogrande",
+            "n_items": 1267,
+            "force_O": 641,
+            "force_acc": 0.5059,
+            "raw_comb_acc": 0.4972,
+            "bi_only_acc": 0.5051,
+            "cross_only_acc": 0.4807,
+            "honest_O": 375,
+            "honest_X": 393,
+            "honest_A": 499,
+            "honest_precision": 0.4883,
+            "d139_clean": true,
+            "elapsed_sec": 12.53,
+            "diagnostics": {
+              "neg_total": 193,
+              "neg_ok": 97,
+              "long_total": 0,
+              "long_ok": 0
+            },
+            "by_subject": {
+              "WinoGrande Coref": {
+                "O": 375,
+                "X": 393,
+                "A": 499,
+                "Force_O": 641,
+                "N": 1267
+              }
+            }
+          }
+        ],
+        "overall_force_O": 2163,
+        "overall_n": 7429,
+        "overall_force_acc": 0.2912,
+        "overall_raw_comb_acc": 0.2905,
+        "overall_bi_acc": 0.2968,
+        "overall_cross_acc": 0.2812,
+        "total_eval_sec": 111.81
+      }
+    }
+  }
+}

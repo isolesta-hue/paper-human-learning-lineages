@@ -1,0 +1,153 @@
+{
+  "ara_version": "2.1.0-phase2-verified",
+  "tests": {
+    "T1_long_context_scaling": {
+      "pass": true,
+      "rows": [
+        {
+          "T": 64,
+          "M": 22,
+          "std_transformer_ms": 53.12,
+          "ara_hybrid_ms": 75.58,
+          "speedup_x": 0.7,
+          "std_attn_entries": 16384,
+          "ara_attn_entries": 1936,
+          "attn_mem_reduction_x": 8.5
+        },
+        {
+          "T": 256,
+          "M": 24,
+          "std_transformer_ms": 93.39,
+          "ara_hybrid_ms": 86.26,
+          "speedup_x": 1.08,
+          "std_attn_entries": 262144,
+          "ara_attn_entries": 2304,
+          "attn_mem_reduction_x": 113.8
+        },
+        {
+          "T": 512,
+          "M": 25,
+          "std_transformer_ms": 212.91,
+          "ara_hybrid_ms": 96.11,
+          "speedup_x": 2.22,
+          "std_attn_entries": 1048576,
+          "ara_attn_entries": 2500,
+          "attn_mem_reduction_x": 419.4
+        },
+        {
+          "T": 1024,
+          "M": 25,
+          "std_transformer_ms": 778.3,
+          "ara_hybrid_ms": 225.3,
+          "speedup_x": 3.45,
+          "std_attn_entries": 4194304,
+          "ara_attn_entries": 2500,
+          "attn_mem_reduction_x": 1677.7
+        }
+      ],
+      "elapsed_ms": 1697.49
+    },
+    "T2_micro_veto_and_bridge_fidelity": {
+      "pass": true,
+      "haystack_tokens_T": 925,
+      "compressed_M": 25,
+      "compression_ratio": 37.0,
+      "pinned_tokens": [
+        "1",
+        "12",
+        "37.5",
+        "4",
+        "6",
+        "금지한다",
+        "단",
+        "예외적으로"
+      ],
+      "packet_roundtrip_fidelity": 0.683,
+      "single_wave_d128_cos": 0.68,
+      "lossless_d2D_cos": 1.0,
+      "elapsed_ms": 274.15
+    },
+    "T3_transformer_core_integrity": {
+      "pass": true,
+      "param_count": 857216,
+      "ckpt_size_kb": 3115.0,
+      "rope_norm_diff": 4.8e-07,
+      "causal_future_leak": 0.0,
+      "npz_roundtrip_diff": 0.0,
+      "generated_tokens_sample": [
+        506,
+        137,
+        243,
+        55,
+        15,
+        304,
+        247,
+        349
+      ],
+      "elapsed_ms": 785.47
+    },
+    "T4_multihop_chain_routing": {
+      "pass": true,
+      "hop_attended_slots": [
+        0,
+        1,
+        2
+      ],
+      "expected_hops": [
+        0,
+        1,
+        2
+      ],
+      "final_query_R3_readout": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.794
+      },
+      "elapsed_ms": 53.77
+    },
+    "T5_stage4_b0_anc_geomath_memory": {
+      "pass": true,
+      "b0_blocked_before_transformer": true,
+      "memory_top1_recalled": "Ara-Hybrid",
+      "memory_slots_injected": 1,
+      "anc_pass0_verdict": "CONTRADICTION_180_ANC",
+      "anc_pass0_cos": -0.635,
+      "reflection_triggered": true,
+      "geomath_solution": 7.0,
+      "elapsed_ms": 133.98
+    },
+    "T6_pluggable_derivative_hotswap": {
+      "pass": true,
+      "swapped_core": "sia_bio_derivative_mock_v1",
+      "b0_inherited": true,
+      "memory_passed_to_adapter": true,
+      "pass0_anc": "CONTRADICTION_180_ANC",
+      "pass1_anc_after_reflection": "CONSISTENT_0_CONSTRUCTIVE",
+      "elapsed_ms": 77.66
+    },
+    "T7_dami_real_cortex_interop": {
+      "pass": true,
+      "dami_cortex_wave_dim": 64,
+      "source_T": 24,
+      "compressed_M": 20,
+      "generated_tokens": 6,
+      "total_ms": 59.35799999861047,
+      "elapsed_ms": 157.7
+    },
+    "T8_v21_rmsnorm_and_2hop_cross_hopfield": {
+      "pass": true,
+      "surge_1000x_particle_rms": 1.0149,
+      "hop1_peak_idx": 7,
+      "hop2_peak_idx": 21,
+      "hop2_target_cosine": 1.0,
+      "engine_query_hop_slots": 1,
+      "elapsed_ms": 29.04
+    }
+  },
+  "summary": {
+    "passed": 8,
+    "total": 8,
+    "all_pass": true
+  }
+}

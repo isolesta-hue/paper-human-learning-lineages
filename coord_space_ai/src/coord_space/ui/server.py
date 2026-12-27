@@ -136,6 +136,20 @@ class TtsRequest(BaseModel):
     rate: str = Field(default="-8%")
     pitch: str = Field(default="-6Hz")
     pose: str = Field(default="")
+    lineage: str = Field(default="dami")
+
+
+class LineageChatRequest(BaseModel):
+    text: str = Field(..., min_length=1, max_length=20000)
+    target: str = Field(default="dami", max_length=16)  # "dami" | "ara" | "sia" | "trio"
+    mode: str = Field(default="auto")
+    allow_wiki_live: bool = Field(default=True)
+    sia_chemical_mode: Optional[str] = Field(default=None)
+
+
+class SiaChemicalRequest(BaseModel):
+    preset: str = Field(default="balanced", max_length=32)
+    dopamine: Optional[float] = Field(default=None)
 
 
 class AgentToolRunRequest(BaseModel):
@@ -3074,6 +3088,7 @@ def create_app(
             rate=req.rate,
             pitch=req.pitch,
             pose=req.pose or controller.current_pose,
+            lineage=req.lineage,
         )
 
     @app.get("/api/exam/state")
@@ -3957,6 +3972,53 @@ def create_app(
             "result": parsed,
             "jsonrpc_response": rpc,
         }
+
+    def _get_three_lineage_orch() -> Any:
+        from .three_lineage_orchestrator import ThreeLineageOrchestrator
+
+        if not hasattr(controller, "_three_lineage_orch") or controller._three_lineage_orch is None:
+            controller._three_lineage_orch = ThreeLineageOrchestrator()
+        return controller._three_lineage_orch
+
+    @app.get("/api/lineages/status")
+    def api_lineages_status() -> Dict[str, Any]:
+        return _get_three_lineage_orch().get_status()
+
+    @app.post("/api/lineages/chat")
+    def api_lineages_chat(req: LineageChatRequest) -> Dict[str, Any]:
+        target = str(req.target or "dami").strip().lower()
+        orch = _get_three_lineage_orch()
+        if target == "dami":
+            d_res = controller.handle_chat(
+                ChatRequest(message=req.text, mode=req.mode, allow_wiki_live=req.allow_wiki_live)
+            )
+            orch.shared_history.append({"speaker": "사용자", "text": req.text})
+            orch.shared_history.append({"speaker": "다미", "text": str(d_res.get("reply") or "")})
+            return {"ok": True, "mode": "dami", "dami_payload": d_res}
+        if target == "ara":
+            orch.shared_history.append({"speaker": "사용자", "text": req.text})
+            a_turn = orch.run_ara_turn(req.text)
+            return {"ok": True, "mode": "ara", "turn": a_turn, "ara_telemetry": a_turn["ara_telemetry"]}
+        if target == "sia":
+            orch.shared_history.append({"speaker": "사용자", "text": req.text})
+            s_turn = orch.run_sia_turn(req.text, chemical_mode=req.sia_chemical_mode)
+            return {"ok": True, "mode": "sia", "turn": s_turn, "sia_telemetry": s_turn["sia_telemetry"]}
+        if target == "trio":
+            return orch.run_trio_turn(
+                req.text,
+                lambda txt: controller.handle_chat(
+                    ChatRequest(message=txt, mode=req.mode, allow_wiki_live=req.allow_wiki_live)
+                ),
+            )
+        raise HTTPException(status_code=400, detail=f"Unknown lineage target: {target}")
+
+    @app.post("/api/lineages/sia/chemical")
+    def api_lineages_sia_chemical(req: SiaChemicalRequest) -> Dict[str, Any]:
+        return _get_three_lineage_orch().trigger_sia_chemical(preset=req.preset, dopamine=req.dopamine)
+
+    @app.post("/api/lineages/sia/autonomous_pulse")
+    def api_lineages_sia_pulse() -> Dict[str, Any]:
+        return _get_three_lineage_orch().run_sia_autonomous_pulse(n_ticks=36)
 
     @app.get("/api/replay_export")
     def api_replay_export() -> JSONResponse:

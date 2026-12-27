@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dami Studio — Helix 0% Attention 파동 AI</title>
+<title>DAS Studio 3.5 — Dami v17.1 · Ara v2.5 · Sia v2.2 (Prism-Field 3.5 / Symplectic Hybrid / 0-BP Neuromorphic)</title>
 <style>
   /* ==================== DARK STUDIO THEME (DEFAULT) ==================== */
   :root, [data-theme="dark"] {
@@ -195,11 +195,11 @@
   }
   .pane-body { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
 
-  /* ---- LEFT PANE: 3D Thinking Space ---- */
+  /* ---- LEFT PANE: Full-Height Intuitive Thinking Space ---- */
   .space-stage {
-    background: #0b1017; margin: 10px 10px 6px 10px;
+    background: #0b1017; margin: 10px;
     border-radius: 8px; border: 1px solid var(--border);
-    flex: 0 0 268px; display: flex; flex-direction: column; overflow: hidden;
+    flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; overflow: hidden;
   }
   .space-content {
     flex: 1; position: relative; display: flex; align-items: center; justify-content: center;
@@ -304,7 +304,7 @@
   .left-5mode-btn.active { background: rgba(78, 197, 184, 0.22); border-color: var(--accent); color: #9bf3e5; }
   .left-5mode-btn[data-sm="spectrum"].active { background: rgba(179, 136, 255, 0.22); border-color: #b388ff; color: #e2d1ff; }
   #dotMechanicImg {
-    width: 196px; height: 196px; object-fit: contain;
+    width: 100%; max-width: 280px; height: auto; aspect-ratio: 1 / 1; object-fit: contain;
     image-rendering: pixelated; image-rendering: crisp-edges;
     border: 1px solid rgba(126, 231, 135, 0.35); border-radius: 5px;
     background: #0c1018; box-shadow: 0 0 18px rgba(126, 231, 135, 0.08);
@@ -325,9 +325,9 @@
   .dot-metric-cell b { color: #9bf6a2; font-family: var(--mono); font-size: 10px; }
   .rust-pill-ok { color: #7ee787 !important; }
 
+  /* 하단 과밀 텔레메트리 카드(양방향 인코더·가지치기 등) 숨김 -> 단일 사고 공간에 집중 */
   .left-scroll {
-    flex: 1; overflow-y: auto; padding: 4px 10px 10px 10px;
-    display: flex; flex-direction: column; gap: 8px;
+    display: none !important;
   }
   .info-card {
     background: var(--surface); border: 1px solid var(--border);
@@ -741,6 +741,120 @@
   body.public-demo-mode .host-only-btn {
     display: none !important;
   }
+
+  /* ==================== STUDIO 3.0: 3-LINEAGE (DAMI · ARA · SIA) & 3-SPLIT TRIO ==================== */
+  .lineage-switcher {
+    display: inline-flex; align-items: center; gap: 3px;
+    padding: 2px; border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border);
+  }
+  .lin-btn {
+    height: 26px; padding: 0 9px; border-radius: 6px; border: 1px solid transparent;
+    background: transparent; color: #b6c6d8; font-size: 11.5px; font-weight: 600;
+    cursor: pointer; white-space: nowrap; font-family: var(--sans);
+    transition: all 0.14s ease;
+  }
+  .lin-btn:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+  .lin-btn.active[data-lin="dami"] { background: rgba(78, 197, 184, 0.22); border-color: #4ec5b8; color: #8af3e6; }
+  .lin-btn.active[data-lin="ara"]  { background: rgba(130, 177, 255, 0.22); border-color: #82b1ff; color: #bdd7ff; }
+  .lin-btn.active[data-lin="sia"]  { background: rgba(105, 240, 174, 0.22); border-color: #69f0ae; color: #a7ffcf; }
+  .lin-btn.active[data-lin="trio"] { background: rgba(213, 170, 96, 0.24); border-color: #d5aa60; color: #ffe0a3; }
+
+  .msg.ara .bubble {
+    background: #161d31; border: 1px solid rgba(130, 177, 255, 0.42);
+    color: var(--ink); border-bottom-left-radius: 4px;
+  }
+  .msg.sia .bubble {
+    background: #13221d; border: 1px solid rgba(105, 240, 174, 0.42);
+    color: var(--ink); border-bottom-left-radius: 4px;
+  }
+  .msg.ara .msg-meta { color: #82b1ff; }
+  .msg.sia .msg-meta { color: #69f0ae; }
+
+  /* Standalone Ara & Sia Monitors inside Left Pane */
+  .lin-monitor {
+    display: none; flex: 1; min-height: 0; flex-direction: column;
+    gap: 8px; padding: 10px; overflow-y: auto;
+  }
+  .lin-monitor.show { display: flex; }
+  .lin-card {
+    background: #0d131d; border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px;
+  }
+  .lin-card-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    font-size: 11.5px; font-weight: 700; margin-bottom: 6px;
+  }
+  .lin-kpi-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px; margin-bottom: 6px;
+  }
+  .lin-kpi {
+    background: #121a27; border: 1px solid #1f2d40; border-radius: 6px;
+    padding: 5px 7px; font-size: 10.5px;
+  }
+  .lin-kpi span { display: block; color: var(--muted); font-size: 9.5px; }
+  .lin-kpi b { color: var(--ink); font-family: var(--mono); font-size: 11.5px; }
+
+  .chem-bar-row {
+    display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 4px;
+  }
+  .chem-bar-row .clbl { width: 58px; color: #b8c8da; font-weight: 600; font-size: 10px; }
+  .chem-bar-track {
+    flex: 1; height: 7px; background: #141e2c; border-radius: 99px; overflow: hidden;
+  }
+  .chem-bar-fill { height: 100%; border-radius: 99px; transition: width 0.25s ease; }
+  .chem-bar-val { width: 34px; text-align: right; font-family: var(--mono); font-size: 10px; color: #cfe0f2; }
+  .chem-btn-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .chem-btn {
+    border: 1px solid #26364c; background: #162132; color: #cfe0f2;
+    border-radius: 5px; padding: 4px 7px; font-size: 10px; cursor: pointer;
+  }
+  .chem-btn:hover { border-color: #69f0ae; color: #fff; }
+
+  /* 3-Split Simultaneous Trio Mode (Left Thinking & Right Avatars) */
+  .trio-split-col {
+    display: none; flex: 1; min-height: 0; flex-direction: column;
+    gap: 6px; padding: 8px; overflow: hidden;
+  }
+  .trio-split-col.show { display: flex; }
+
+  .trio-slot {
+    flex: 1 1 0; min-height: 0; display: flex; flex-direction: column;
+    background: #0d131d; border: 1px solid var(--border);
+    border-radius: 8px; padding: 6px 8px; overflow: hidden;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .trio-slot.speaking-now {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 1px rgba(213, 170, 96, 0.55), 0 0 14px rgba(213, 170, 96, 0.22);
+  }
+  .trio-slot-head {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 11px; font-weight: 700; margin-bottom: 4px; flex: 0 0 auto;
+  }
+  .trio-slot-body {
+    flex: 1; min-height: 0; display: flex; align-items: center; gap: 8px; overflow: hidden;
+  }
+  .trio-avatar-thumb {
+    width: 92px; height: 100%; max-height: 128px; object-fit: cover; object-position: top center;
+    border-radius: 7px; border: 1px solid var(--border-strong); flex: 0 0 auto;
+    transition: transform 0.25s ease;
+  }
+  .trio-slot.speaking-now .trio-avatar-thumb { transform: scale(1.03); border-color: var(--gold); }
+  .trio-speech-box {
+    flex: 1; min-width: 0; height: 100%; overflow-y: auto;
+    font-size: 11px; line-height: 1.42; color: #dbe6f3;
+    background: rgba(255, 255, 255, 0.03); border-radius: 6px; padding: 5px 7px;
+  }
+  .trio-mini-canvas {
+    width: 92px; height: 92px; border-radius: 6px; background: #070b12;
+    border: 1px solid #1f2e42; flex: 0 0 auto; image-rendering: pixelated;
+  }
+  .trio-mini-metrics {
+    flex: 1; min-width: 0; font-size: 10.5px; line-height: 1.45; color: #b7c9dc;
+    overflow-y: auto; max-height: 100%;
+  }
+  .trio-mini-metrics b { color: #eef5fc; font-family: var(--mono); }
 </style>
 </head>
 <body>
@@ -748,7 +862,13 @@
 <!-- ==================== UNIFIED CLEAN TOP TOOLBAR ==================== -->
 <header class="toolbar">
   <div class="tb-left">
-    <div class="brand"><span class="star">✦</span><span>DAMI STUDIO</span></div>
+    <div class="brand"><span class="star">✦</span><span>DAS STUDIO</span></div>
+    <div class="lineage-switcher" id="lineageSwitcher" title="다미 · 아라 · 시아 단독 전환 및 3모델 동시 대화">
+      <button class="lin-btn active" data-lin="dami" onclick="setActiveLineage('dami')">🌊 다미</button>
+      <button class="lin-btn" data-lin="ara" onclick="setActiveLineage('ara')">⚡ 아라</button>
+      <button class="lin-btn" data-lin="sia" onclick="setActiveLineage('sia')">🧬 시아</button>
+      <button class="lin-btn" data-lin="trio" onclick="setActiveLineage('trio')">👥 3모델 동시</button>
+    </div>
 
     <!-- System Status Popover -->
     <div class="menu-wrap tb-dev-only">
@@ -837,13 +957,12 @@
     <div class="menu-wrap">
       <button class="tb-btn" onclick="toggleMenu('menuView', this)">보기 · 아바타 ▾</button>
       <div class="dropdown" id="menuView">
-        <div class="dd-sec">좌측 단일 사고 창 · 5대 뷰어 모드</div>
+        <div class="dd-sec">사고 공간 · 4대 직관 시각 뷰어</div>
         <div class="dd-grid" id="ddSpaceGrid">
           <button class="dd-chip" data-sm="points" onclick="setSpaceMode('points')">🔵 점 (L0 좌표)</button>
           <button class="dd-chip" data-sm="diorama" onclick="setSpaceMode('diorama')">📜 아스키 아트</button>
           <button class="dd-chip" data-sm="dot6" onclick="setSpaceMode('dot6')">🔧 적층 도트 (6F)</button>
-          <button class="dd-chip" data-sm="engine3d" onclick="setSpaceMode('engine3d')">🧊 3D 엔진</button>
-          <button class="dd-chip active" data-sm="spectrum" onclick="setSpaceMode('spectrum')">🌈 백색광 스펙트럼</button>
+          <button class="dd-chip active" data-sm="engine3d" onclick="setSpaceMode('engine3d')">🧊 3D 좌표 공간</button>
           <button class="dd-chip" data-sm="world4" onclick="setSpaceMode('world4')">🎬 4F 텍스트 월드</button>
           <button class="dd-chip" data-sm="ascii3d" onclick="setSpaceMode('ascii3d')">3D 와이어 아스키</button>
           <button class="dd-chip" data-sm="triplane" onclick="setSpaceMode('triplane')">3면도</button>
@@ -958,18 +1077,79 @@
   <!-- ========== LEFT PANE: UNIFIED 5-MODE THINKING VIEWPORT (점 · 아스키 · 적층도트 · 3D엔진 · 백색광) ========== -->
   <section class="pane">
     <div class="pane-head" style="gap:6px;flex-wrap:wrap;">
-      <span class="pane-title">사고 공간</span>
+      <span class="pane-title" id="leftPaneTitle">사고 공간</span>
       <div class="left-5mode-bar" id="left5ModeBar">
         <button class="left-5mode-btn" data-sm="points" onclick="setSpaceMode('points')" title="L0 3D 점 좌표계 + 불변 '나' 원점">점</button>
         <button class="left-5mode-btn" data-sm="diorama" onclick="setSpaceMode('diorama')" title="고해상도 아스키 아트 디오라마">아스키</button>
-        <button class="left-5mode-btn" id="btnQuickDot6" data-sm="dot6" onclick="setSpaceMode('dot6')" title="4층 적층 128×128 6프레임 도트 정비">적층도트</button>
-        <button class="left-5mode-btn" data-sm="engine3d" onclick="setSpaceMode('engine3d')" title="초경량 원근 3D 엔진 (드래그 회전)">3D엔진</button>
-        <button class="left-5mode-btn active" data-sm="spectrum" onclick="setSpaceMode('spectrum')" title="UV~IR 8대역 백색광 스펙트럼 & AC 역률계">백색광</button>
+        <button class="left-5mode-btn" id="btnQuickDot6" data-sm="dot6" onclick="setSpaceMode('dot6')" title="4층 적층 128×128 6프레임 도트 영상">적층도트</button>
+        <button class="left-5mode-btn active" data-sm="engine3d" onclick="setSpaceMode('engine3d')" title="3D 좌표계 공간 (드래그 회전)">3D공간</button>
       </div>
-      <span class="pane-tag" id="leftModeTag" style="display:none;">백색광 스펙트럼</span>
+      <span class="pane-tag" id="leftModeTag" style="display:none;">3D 좌표 공간</span>
     </div>
 
-    <div class="pane-body">
+    <div class="pane-body" id="leftPaneBody">
+      <!-- Ara 2.0 Single Full-Height Thinking Viewport -->
+      <div class="lin-monitor" id="araMonitorView" style="overflow:hidden;">
+        <div class="lin-card" style="flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;">
+          <div class="lin-card-head" style="color:#82b1ff;margin-bottom:0;">
+            <span>⚡ 아라 · 파동-입자 사고 공간</span>
+            <span class="badge surv" id="araAncBadge">READY</span>
+          </div>
+          <canvas id="araAttnCanvas" width="320" height="320" style="flex:1;min-height:0;width:100%;border-radius:6px;background:#070b12;border:1px solid #1f2e42;display:block;image-rendering:pixelated;"></canvas>
+          <div style="display:flex;justify-content:space-between;font-size:10px;color:#8fa6bf;font-family:var(--mono);">
+            <span>압축 <b id="araKpiComp" style="color:#cfe0f2;">—</b></span>
+            <span>ANC <b id="araKpiAnc" style="color:#cfe0f2;">—</b></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sia 2.0 Single Full-Height 3D Lattice Thinking Viewport -->
+      <div class="lin-monitor" id="siaMonitorView" style="overflow:hidden;">
+        <div class="lin-card" style="flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;">
+          <div class="lin-card-head" style="color:#69f0ae;margin-bottom:0;">
+            <span>🧬 시아 · 3D 뉴런 격자 사고 공간</span>
+            <div style="display:flex;align-items:center;gap:5px;">
+              <b id="siaSigmaLbl" style="color:#69f0ae;font-family:var(--mono);font-size:10.5px;">σ=1.00</b>
+              <span class="badge win" id="siaModeBadge">BALANCED</span>
+            </div>
+          </div>
+          <canvas id="siaLatticeCanvas" width="320" height="320" style="flex:1;min-height:0;width:100%;border-radius:6px;background:#070b12;border:1px solid #1f2e42;display:block;image-rendering:pixelated;"></canvas>
+          <div class="chem-btn-row" style="margin-top:0;justify-content:space-between;">
+            <button class="chem-btn" onclick="triggerSiaChemicalUI('focus')" title="아세틸콜린 집중 AND 모드">ACh 집중</button>
+            <button class="chem-btn" onclick="triggerSiaChemicalUI('explore')" title="노르에피네프린 탐색 XOR 모드">NE 탐색</button>
+            <button class="chem-btn" onclick="triggerSiaChemicalUI('sleep')" title="세로토닌 수면 정리">5-HT 수면</button>
+            <button class="chem-btn" onclick="triggerSiaChemicalUI('balanced', 1.0)" title="도파민 보상 지형 침식">DA +1</button>
+            <button class="chem-btn" onclick="pulseSiaAutonomousUI()" title="외부 입력 0 자율 임계 호흡">⚡ 호흡</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Split Simultaneous Trio Left Thinking Monitor -->
+      <div class="trio-split-col" id="trioLeftSplit">
+        <div class="trio-slot" id="trioLeftDami">
+          <div class="trio-slot-head" style="color:#4ec5b8;"><span>1. 다미 · Prism-Field 2.0</span><span class="badge surv" id="trioDamiBadge">대기</span></div>
+          <div class="trio-slot-body">
+            <canvas class="trio-mini-canvas" id="trioDamiCanvas" width="96" height="96"></canvas>
+            <div class="trio-mini-metrics" id="trioDamiMetrics">질문을 보내면 다미가 먼저 3D 좌표 공간에서 답변합니다.</div>
+          </div>
+        </div>
+        <div class="trio-slot" id="trioLeftAra">
+          <div class="trio-slot-head" style="color:#82b1ff;"><span>2. 아라 · Ara 2.0 (파동-입자 + Transformer)</span><span class="badge surv" id="trioAraBadge">대기</span></div>
+          <div class="trio-slot-body">
+            <canvas class="trio-mini-canvas" id="trioAraCanvas" width="96" height="96"></canvas>
+            <div class="trio-mini-metrics" id="trioAraMetrics">다미의 답변을 파동-입자 브리지로 압축·180° ANC 교차 검증 후 이어서 답변합니다.</div>
+          </div>
+        </div>
+        <div class="trio-slot" id="trioLeftSia">
+          <div class="trio-slot-head" style="color:#69f0ae;"><span>3. 시아 · Sia 2.0 (3D 멤리스터 격자 · 화학물질)</span><span class="badge win" id="trioSiaBadge">대기</span></div>
+          <div class="trio-slot-body">
+            <canvas class="trio-mini-canvas" id="trioSiaCanvas" width="96" height="96"></canvas>
+            <div class="trio-mini-metrics" id="trioSiaMetrics">다미와 아라의 답변을 512개 입체 뉴런 격자와 랭턴 개미 경로로 통합해 마무리합니다.</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="damiLeftWrap" style="display:flex;flex:1;min-height:0;flex-direction:column;overflow:hidden;">
       <div class="space-stage">
         <div class="space-content">
           <pre id="coordAsciiPre" class="world4" style="display:none;">로딩 중…</pre>
@@ -977,8 +1157,8 @@
             <img id="dotMechanicImg" alt="128x128 6프레임 적층 도트 청사진" />
             <div id="dotStageNote">F0 원문 적층 도면 대기 중…</div>
           </div>
-          <canvas id="coordCanvas" width="340" height="248"></canvas>
-          <div id="whiteLightSpectrumWrap" style="display:flex;">
+          <canvas id="coordCanvas" width="340" height="520" style="display:block;"></canvas>
+          <div id="whiteLightSpectrumWrap" style="display:none;">
             <div class="wl-head-row">
               <span id="wlHeadTitle">🌈 UV~IR 백색광 버스 · '나' 0° 참조광</span>
               <span id="wlLockBadge" class="badge surv">PFC · COMBO</span>
@@ -1080,13 +1260,14 @@
           </div>
         </div>
       </div>
+      </div>
     </div>
   </section>
 
   <!-- ========== CENTER PANE: VISUAL OUTPUT BOARD DOCK + CLEAN DARK CHAT ========== -->
   <section class="pane">
     <div class="pane-head" id="centerPaneHead">
-      <span class="pane-title">다미 대화창</span>
+      <span class="pane-title" id="centerPaneTitle">다미 대화창</span>
       <span class="pane-tag" id="centerModeTag">자동 · Wiki ON</span>
     </div>
 
@@ -1152,7 +1333,32 @@
     </div>
 
     <div class="pane-body">
-      <div class="avatar-stage-wrap">
+      <!-- 3-Split Simultaneous Trio Right Avatars (Top: Dami, Mid: Ara, Bot: Sia) -->
+      <div class="trio-split-col" id="trioRightSplit">
+        <div class="trio-slot" id="trioRightDami">
+          <div class="trio-slot-head" style="color:#4ec5b8;"><span>🌊 다미 (단발 · Prism-Field 2.0)</span><span class="pane-tag" id="trioDamiPoseTag">대기</span></div>
+          <div class="trio-slot-body">
+            <img class="trio-avatar-thumb" id="trioImgDami" src="/static/avatars/human_idle.jpg" alt="Dami" />
+            <div class="trio-speech-box" id="trioSpeechDami">안녕하세요. 다미입니다. 먼저 파동장으로 살펴볼게요.</div>
+          </div>
+        </div>
+        <div class="trio-slot" id="trioRightAra">
+          <div class="trio-slot-head" style="color:#82b1ff;"><span>⚡ 아라 (장발 · Ara 2.0)</span><span class="pane-tag" id="trioAraPoseTag">대기</span></div>
+          <div class="trio-slot-body">
+            <img class="trio-avatar-thumb" id="trioImgAra" src="/static/avatars/ara_idle.jpg" alt="Ara" />
+            <div class="trio-speech-box" id="trioSpeechAra">흐음… 다미 다음으로 내가 이어서 확인해 볼게.</div>
+          </div>
+        </div>
+        <div class="trio-slot" id="trioRightSia">
+          <div class="trio-slot-head" style="color:#69f0ae;"><span>🧬 시아 (포니테일 · Sia 2.0)</span><span class="pane-tag" id="trioSiaPoseTag">대기</span></div>
+          <div class="trio-slot-body">
+            <img class="trio-avatar-thumb" id="trioImgSia" src="/static/avatars/sia_idle.jpg" alt="Sia" />
+            <div class="trio-speech-box" id="trioSpeechSia">좋아, 마지막엔 내가 3D 뉴런 격자로 정리해 줄게!</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="avatar-stage-wrap" id="singleAvatarWrap">
         <div class="speech-bubble">
           <div class="speaker-tag">
             <span id="speakerName">다미 (인간 기준점)</span>
@@ -1517,7 +1723,7 @@
 // ====================================================================
 const state = {
   avatars: {},
-  spaceMode: "spectrum",    // "points" | "diorama" | "dot6" | "engine3d" | "spectrum" | "world4" | "ascii3d" | "triplane"
+  spaceMode: "engine3d",    // "points" | "diorama" | "dot6" | "engine3d" | "world4" | "ascii3d" | "triplane"
   lastWhiteLight: null,
   worldFrame: 0,
   worldAnimPlay: true,
@@ -1636,7 +1842,7 @@ async function bootStudio() {
     startDioramaAnimLoop();
     startWorldAnimLoop();
     startDotAnimLoop();
-    setSpaceMode("spectrum");
+    setSpaceMode("engine3d");
     syncModeLabels();
     refreshExamState();
     pollAutonomousStatus();
@@ -1962,7 +2168,7 @@ function setAvatarRenderer(mode) {
 
 // ---- Left Pane: Unified 5-Mode Single-Pane Viewer (점 · 아스키 · 적층도트 · 3D엔진 · 백색광 스펙트럼) ----
 function setSpaceMode(mode) {
-  if (mode === "canvas3d") mode = "engine3d";
+  if (mode === "canvas3d" || mode === "spectrum") mode = "engine3d";
   state.spaceMode = mode;
   document.querySelectorAll("#ddSpaceGrid button").forEach(b => b.classList.toggle("active", b.dataset.sm === mode));
   document.querySelectorAll("#left5ModeBar button").forEach(b => b.classList.toggle("active", b.dataset.sm === mode));
@@ -1973,7 +2179,7 @@ function setSpaceMode(mode) {
   const dotWrap = document.getElementById("dotMechanicWrap");
   if (dotWrap) dotWrap.style.display = mode === "dot6" ? "flex" : "none";
   const wlWrap = document.getElementById("whiteLightSpectrumWrap");
-  if (wlWrap) wlWrap.style.display = mode === "spectrum" ? "flex" : "none";
+  if (wlWrap) wlWrap.style.display = "none";
   document.getElementById("coordCanvas").style.display = (mode === "engine3d" || mode === "points") ? "block" : "none";
   document.getElementById("triplaneWrap").style.display = mode === "triplane" ? "grid" : "none";
   const wmBar = document.getElementById("wmBar");
@@ -2583,7 +2789,8 @@ function appendChatMessage(role, text, opts = {}) {
   const stream = document.getElementById("chatStream");
   const div = document.createElement("div");
   div.className = `msg ${role}`;
-  const who = role === "user" ? "나" : "다미";
+  const whoMap = { user: "나", dami: "다미", ara: "아라", sia: "시아" };
+  const who = opts.speakerLabel || whoMap[role] || "다미";
   const meta = opts.meta ? `${who} · ${opts.meta}` : who;
 
   let actions = "";
@@ -2639,6 +2846,10 @@ async function sendChat(overrideMsg, overrideMode) {
   if (!msg) return;
   if (overrideMsg === undefined) inp.value = "";
   const mode = overrideMode || state.chatMode;
+
+  if (lineageState.active !== "dami") {
+    return await sendLineageChat(msg, lineageState.active, mode);
+  }
 
   appendChatMessage("user", msg, { meta: mode === "auto" ? "자동" : mode });
   const btn = document.getElementById("btnSend");
@@ -3332,10 +3543,12 @@ function onVoiceTune() {
   document.getElementById("rateLbl").textContent = `${state.voiceRatePct >= 0 ? "+" : ""}${state.voiceRatePct}%`;
 }
 
-async function speakText(text, axis) {
+async function speakText(text, axis, lineage = "dami") {
   if (!document.getElementById("chkVoice").checked) return;
-  const pitchStr = `${state.voicePitchHz >= 0 ? "+" : ""}${state.voicePitchHz}Hz`;
-  const rateStr = `${state.voiceRatePct >= 0 ? "+" : ""}${state.voiceRatePct}%`;
+  const lin = String(lineage || "dami").toLowerCase();
+  const pitchStr = (lin === "dami") ? `${state.voicePitchHz >= 0 ? "+" : ""}${state.voicePitchHz}Hz` : "";
+  const rateStr = (lin === "dami") ? `${state.voiceRatePct >= 0 ? "+" : ""}${state.voiceRatePct}%` : "";
+  const effPose = (lin === "dami") ? (state.currentPose || "human_idle") : `${lin}_idle`;
   try {
     const res = await fetch("/api/tts", {
       method: "POST",
@@ -3345,32 +3558,46 @@ async function speakText(text, axis) {
         axis: axis || "human",
         pitch: pitchStr,
         rate: rateStr,
-        pose: state.currentPose || "human_idle",
+        pose: effPose,
+        lineage: lin,
       }),
     }).then(r => r.json());
     if (res.ok && res.audio_b64) {
-      state.audioPlayer.pause();
-      state.audioPlayer.src = `data:${res.mime || "audio/mpeg"};base64,${res.audio_b64}`;
-      state.audioPlayer.play().catch(() => browserWebSpeechFallback(text));
+      await new Promise((resolve) => {
+        state.audioPlayer.pause();
+        state.audioPlayer.onended = () => resolve();
+        state.audioPlayer.onerror = () => resolve();
+        state.audioPlayer.src = `data:${res.mime || "audio/mpeg"};base64,${res.audio_b64}`;
+        state.audioPlayer.play().catch(() => {
+          browserWebSpeechFallback(text, lin, res.web_pitch, res.web_rate).then(resolve);
+        });
+      });
       return;
     }
+    await browserWebSpeechFallback(text, lin, res.web_pitch, res.web_rate);
+    return;
   } catch (_) {}
-  browserWebSpeechFallback(text);
+  await browserWebSpeechFallback(text, lin);
 }
 
-function browserWebSpeechFallback(text) {
-  if (!("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(String(text || "").slice(0, 260));
-  u.lang = "ko-KR";
-  // 단일 저음·차분한 여성 톤(나가토 유키 스타일)
-  u.pitch = Math.max(0.65, Math.min(1.0, 0.80 + (state.voicePitchHz + 10) * 0.015));
-  u.rate = Math.max(0.75, Math.min(1.05, 0.90 + (state.voiceRatePct + 8) * 0.01));
-  const voices = window.speechSynthesis.getVoices();
-  const koFemale = voices.find(v => v.lang.startsWith("ko") && /heami|sunhi|yuna|female|google/i.test(v.name))
-    || voices.find(v => v.lang.startsWith("ko"));
-  if (koFemale) u.voice = koFemale;
-  window.speechSynthesis.speak(u);
+function browserWebSpeechFallback(text, lineage = "dami", webPitch = null, webRate = null) {
+  return new Promise((resolve) => {
+    if (!("speechSynthesis" in window)) { resolve(); return; }
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(String(text || "").slice(0, 260));
+    u.lang = "ko-KR";
+    const defMap = { dami: [0.92, 0.92], ara: [0.84, 0.84], sia: [1.04, 1.02] };
+    const pair = defMap[lineage] || defMap.dami;
+    u.pitch = (webPitch !== null && webPitch !== undefined) ? Number(webPitch) : pair[0];
+    u.rate = (webRate !== null && webRate !== undefined) ? Number(webRate) : pair[1];
+    const voices = window.speechSynthesis.getVoices();
+    const koFemale = voices.find(v => v.lang.startsWith("ko") && /heami|sunhi|yuna|female|google/i.test(v.name))
+      || voices.find(v => v.lang.startsWith("ko"));
+    if (koFemale) u.voice = koFemale;
+    u.onend = () => resolve();
+    u.onerror = () => resolve();
+    window.speechSynthesis.speak(u);
+  });
 }
 
 function replayLastVoice() {
@@ -3968,6 +4195,366 @@ window.addEventListener("keydown", (e) => {
     toggleBroadcastClean();
   }
 });
+
+// ==================== STUDIO 3.0: 3-LINEAGE (DAMI · ARA · SIA) & 3-SPLIT TRIO ====================
+const lineageState = {
+  active: "dami",
+  loadedStatus: false,
+  lastAra: null,
+  lastSia: null,
+};
+
+async function setActiveLineage(lin) {
+  const key = ["dami", "ara", "sia", "trio"].includes(lin) ? lin : "dami";
+  lineageState.active = key;
+  document.querySelectorAll("#lineageSwitcher .lin-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.lin === key);
+  });
+
+  const damiLeft = document.getElementById("damiLeftWrap");
+  const left5Bar = document.getElementById("left5ModeBar");
+  const araMon = document.getElementById("araMonitorView");
+  const siaMon = document.getElementById("siaMonitorView");
+  const trioLeft = document.getElementById("trioLeftSplit");
+  const trioRight = document.getElementById("trioRightSplit");
+  const singleRight = document.getElementById("singleAvatarWrap");
+  const leftTitle = document.getElementById("leftPaneTitle");
+  const centerTitle = document.getElementById("centerPaneTitle");
+  const chatInput = document.getElementById("chatInput");
+  const poseLbl = document.getElementById("poseLabel");
+  const rightTag = document.getElementById("rightAxisTag");
+
+  damiLeft.style.display = (key === "dami") ? "flex" : "none";
+  left5Bar.style.display = (key === "dami") ? "inline-flex" : "none";
+  araMon.classList.toggle("show", key === "ara");
+  siaMon.classList.toggle("show", key === "sia");
+  trioLeft.classList.toggle("show", key === "trio");
+  trioRight.classList.toggle("show", key === "trio");
+  singleRight.style.display = (key === "trio") ? "none" : "flex";
+
+  if (key === "dami") {
+    leftTitle.textContent = "사고 공간 (다미)";
+    centerTitle.textContent = "다미 대화창";
+    chatInput.placeholder = "다미에게 말을 걸어 보세요… (Enter 전송)";
+    setPoseVisual("human_idle", "human", "안녕하세요. 다미입니다.");
+  } else if (key === "ara") {
+    leftTitle.textContent = "아라 2.0 · 파동-입자 관측";
+    centerTitle.textContent = "아라 대화창 (Ara 2.0)";
+    chatInput.placeholder = "아라에게 말을 걸어 보세요… (장문 압축 · 수식 검산 · 180° ANC 모순 검증)";
+    setAvatarRenderer("image");
+    setPoseVisual("ara_idle", "human", "흐음… 파동-입자 브리지 켜뒀어. 편하게 물어봐.");
+    if (poseLbl) poseLbl.textContent = "대기 · 장발 아라 (Ara 2.0)";
+    if (rightTag) rightTag.textContent = "장발 · G11 톤";
+  } else if (key === "sia") {
+    leftTitle.textContent = "시아 2.0 · 3D 격자 관측";
+    centerTitle.textContent = "시아 대화창 (Sia 2.0)";
+    chatInput.placeholder = "시아에게 말을 걸어 보세요… (3D 뉴런 격자 · 랭턴 개미 · 4대 화학물질)";
+    setAvatarRenderer("image");
+    setPoseVisual("sia_idle", "human", "안녕! 512개 입체 뉴런 격자랑 개미 신호 준비 끝났어.");
+    if (poseLbl) poseLbl.textContent = "대기 · 포니테일 시아 (Sia 2.0)";
+    if (rightTag) rightTag.textContent = "포니테일 · 키타카미 톤";
+  } else if (key === "trio") {
+    leftTitle.textContent = "3계보 동시 사고 관측 (다미 · 아라 · 시아)";
+    centerTitle.textContent = "3모델 동시 대화창 (다미 → 아라 → 시아)";
+    chatInput.placeholder = "질문을 보내면 다미 → 아라 → 시아 순서대로 서로의 답변을 인식하며 대답합니다!";
+    if (poseLbl) poseLbl.textContent = "3모델 동시 참여 (다미 · 아라 · 시아)";
+    if (rightTag) rightTag.textContent = "3분할 · 순차 발화";
+  }
+
+  if (key !== "dami" && !lineageState.loadedStatus) {
+    try {
+      const st = await fetch("/api/lineages/status").then(r => r.json());
+      lineageState.loadedStatus = true;
+      if (st.last_ara_telemetry && Object.keys(st.last_ara_telemetry).length) renderAraMonitor(st.last_ara_telemetry);
+      if (st.last_sia_telemetry) renderSiaMonitor(st.last_sia_telemetry);
+      drawTrioDamiWave(null);
+    } catch (_) {}
+  } else {
+    if (lineageState.lastAra) renderAraMonitor(lineageState.lastAra);
+    if (lineageState.lastSia) renderSiaMonitor(lineageState.lastSia);
+    if (key === "trio") drawTrioDamiWave(null);
+  }
+}
+
+function drawHeatmap8x8(canvasId, mat, mode) {
+  const cv = document.getElementById(canvasId);
+  if (!cv || !mat || !mat.length) return;
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.fillStyle = "#070b12";
+  ctx.fillRect(0, 0, W, H);
+  const rows = mat.length, cols = mat[0].length || 8;
+  const cw = W / cols, ch = H / rows;
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const v = Math.max(0, Math.min(1, Number(mat[r][c] || 0)));
+      if (mode === "ara") {
+        const rr = Math.round(28 + 115 * v);
+        const gg = Math.round(45 + 140 * v);
+        const bb = Math.round(95 + 160 * v);
+        ctx.fillStyle = `rgb(${rr},${gg},${bb})`;
+      } else {
+        const rr = Math.round(20 + 70 * v);
+        const gg = Math.round(60 + 185 * v);
+        const bb = Math.round(45 + 115 * v);
+        ctx.fillStyle = `rgb(${rr},${gg},${bb})`;
+      }
+      ctx.fillRect(c * cw + 1, r * ch + 1, Math.max(1, cw - 2), Math.max(1, ch - 2));
+    }
+  }
+}
+
+function drawSiaLatticeCanvas(canvasId, tel) {
+  const cv = document.getElementById(canvasId);
+  if (!cv || !tel || !tel.slice_ch_a) return;
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.fillStyle = "#060b11";
+  ctx.fillRect(0, 0, W, H);
+  const A = tel.slice_ch_a, B = tel.slice_ch_b || A, T = tel.slice_terrain || A;
+  const rows = A.length, cols = A[0].length || 8;
+  const cw = W / cols, ch = H / rows;
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const va = Math.max(0, Math.min(1, Number(A[r][c] || 0)));
+      const vb = Math.max(0, Math.min(1, Number(B[r][c] || 0)));
+      const vt = Math.max(0, Math.min(1, (Number(T[r][c] || 1.0) - 0.5) / 1.5));
+      // RGB 합성: R=개미 경로(금색), G=멤리스터 지형+활성(민트), B=뉴런 활성(시안)
+      const rr = Math.min(255, Math.round(14 + 230 * vb + 25 * vt));
+      const gg = Math.min(255, Math.round(22 + 165 * va + 95 * vb + 55 * vt));
+      const bb = Math.min(255, Math.round(28 + 215 * va + 20 * vt));
+      ctx.fillStyle = `rgb(${rr},${gg},${bb})`;
+      ctx.fillRect(c * cw + 1.5, r * ch + 1.5, Math.max(1, cw - 3), Math.max(1, ch - 3));
+      if (vb > 0.35) {
+        ctx.fillStyle = "#ffe57f";
+        ctx.beginPath();
+        ctx.arc((c + 0.5) * cw, (r + 0.5) * ch, Math.max(1.8, cw * 0.14), 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+}
+
+function drawTrioDamiWave(damiPayload) {
+  // 직관적 3D 좌표계 점·궤도 뷰 (백색광 막대 대신 공간 속 움직이는 점 표시!)
+  const cv = document.getElementById("trioDamiCanvas");
+  if (!cv) return;
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.fillStyle = "#060b11";
+  ctx.fillRect(0, 0, W, H);
+  // 3D 축 격자
+  const cx = W * 0.5, cy = H * 0.5;
+  ctx.strokeStyle = "rgba(78,197,184,0.22)";
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(8, cy); ctx.lineTo(W - 8, cy);
+  ctx.moveTo(cx, 8); ctx.lineTo(cx, H - 8);
+  ctx.moveTo(18, H - 18); ctx.lineTo(W - 18, 18);
+  ctx.stroke();
+  // 실제 좌표계 점들 투영 (없으면 기준 궤도 점 표시)
+  const pts = (damiPayload && damiPayload.scene && damiPayload.scene.points) || [];
+  const count = pts.length ? Math.min(28, pts.length) : 14;
+  for (let i = 0; i < count; i++) {
+    let px, py, col;
+    if (pts[i]) {
+      const x = Number(pts[i].x ?? 10) - 10, y = Number(pts[i].y ?? 10) - 10, z = Number(pts[i].z ?? 10) - 10;
+      px = cx + (x * 0.8 + z * 0.45) * 3.1;
+      py = cy - (y * 0.85 - z * 0.35) * 3.1;
+      col = i === 0 ? "#ffd740" : "#6fead7";
+    } else {
+      const ang = (i / count) * Math.PI * 2;
+      const rad = 16 + (i % 3) * 10;
+      px = cx + Math.cos(ang) * rad;
+      py = cy + Math.sin(ang) * rad * 0.72;
+      col = i === 0 ? "#ffd740" : "#6fead7";
+    }
+    ctx.fillStyle = col;
+    ctx.beginPath();
+    ctx.arc(Math.max(5, Math.min(W - 5, px)), Math.max(5, Math.min(H - 5, py)), i === 0 ? 3.2 : 2.1, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+function renderAraMonitor(tel) {
+  if (!tel) return;
+  lineageState.lastAra = tel;
+  const pkt = tel.packet || {};
+  const core = tel.pass0_core || {};
+  const ver = tel.verification || {};
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+
+  setTxt("araKpiComp", pkt.source_seq_len_T ? `${pkt.source_seq_len_T} → ${pkt.num_particles_M} (${pkt.compression_ratio}x)` : "—");
+  setTxt("araKpiFid", pkt.roundtrip_fidelity !== undefined ? Number(pkt.roundtrip_fidelity).toFixed(3) : "—");
+  setTxt("araKpiEnt", core.attention_entropy !== undefined ? Number(core.attention_entropy).toFixed(3) : "—");
+  setTxt("araKpiAnc", ver.anc_phase_diff_deg !== undefined ? `${ver.anc_phase_diff_deg}° (${ver.anc_cosine_real})` : "—");
+  setTxt("araAncBadge", tel.blocked_by_b0 ? "B0 BLOCKED" : (tel.reflection_triggered ? "1-PASS 반성" : (ver.anc_verdict || "OK")));
+
+  if (tel.attn_heatmap_8x8 && tel.attn_heatmap_8x8.length) {
+    drawHeatmap8x8("araAttnCanvas", tel.attn_heatmap_8x8, "ara");
+    drawHeatmap8x8("trioAraCanvas", tel.attn_heatmap_8x8, "ara");
+  }
+  const pins = (pkt.micro_veto_pins || []).map(p => `[${p.token}:${p.role.replace("ROLE_", "")}]`).join(" ");
+  const mems = (tel.recalled_memories || []).map(m => `${m.key}(${m.resonance_cos})`).join(", ");
+  const pinsBox = document.getElementById("araPinsBox");
+  if (pinsBox) {
+    pinsBox.innerHTML = `<div><b>Micro-Veto 핀:</b> ${escapeHtml(pins || "없음")}</div>
+      <div style="margin-top:4px;"><b>공명 파동 기억:</b> ${escapeHtml(mems || "없음")}</div>`;
+  }
+  const trioM = document.getElementById("trioAraMetrics");
+  if (trioM) {
+    trioM.innerHTML = `압축 <b>${pkt.source_seq_len_T || 0}→${pkt.num_particles_M || 0}</b> · ANC <b>${ver.anc_phase_diff_deg || 0}°</b><br/>핀: ${escapeHtml(pins || "일반")}<br/>기억: ${escapeHtml(mems || "—")}`;
+  }
+  setTxt("trioAraBadge", tel.reflection_triggered ? "1-PASS 반성" : (ver.anc_verdict === "CONSISTENT_0_CONSTRUCTIVE" ? "0° 합의" : "검증 완료"));
+}
+
+function renderSiaMonitor(tel) {
+  if (!tel) return;
+  lineageState.lastSia = tel;
+  const nm = tel.neuromodulators || {};
+  const cyc = tel.cycle_summary || tel.criticality_pulse || {};
+  const ts = tel.terrain_stats || {};
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+
+  setTxt("siaModeBadge", tel.dominant_mode || "BALANCED");
+  setTxt("trioSiaBadge", tel.dominant_mode || "BALANCED");
+  const sig = cyc.branching_ratio_sigma !== undefined ? cyc.branching_ratio_sigma : (cyc.mean_branching_sigma || 1.0);
+  setTxt("siaSigmaLbl", `σ=${Number(sig).toFixed(3)}`);
+  setTxt("siaKpiAct", cyc.mean_active_ratio !== undefined ? `${(Number(cyc.mean_active_ratio) * 100).toFixed(1)}%` : "—");
+  setTxt("siaKpiWalk", cyc.unique_walker_nodes !== undefined ? `${cyc.unique_walker_nodes} / 512` : "—");
+  setTxt("siaKpiCond", ts.mean_conductance !== undefined ? `${Number(ts.mean_conductance).toFixed(3)} (±${Number(ts.std_conductance || 0).toFixed(3)})` : "—");
+  setTxt("siaKpiSculpt", `${ts.total_sculpt_steps || 0}회`);
+
+  const setChem = (barId, valId, val, isSigned) => {
+    const b = document.getElementById(barId), vEl = document.getElementById(valId);
+    const num = Number(val || 0);
+    const pct = isSigned ? Math.round(((num + 1) / 2) * 100) : Math.round(num * 100);
+    if (b) b.style.width = `${Math.max(0, Math.min(100, pct))}%`;
+    if (vEl) vEl.textContent = num.toFixed(2);
+  };
+  setChem("barChemACh", "valChemACh", nm.acetylcholine, false);
+  setChem("barChemNE", "valChemNE", nm.norepinephrine, false);
+  setChem("barChemDA", "valChemDA", nm.dopamine, true);
+  setChem("barChem5HT", "valChem5HT", nm.serotonin, false);
+
+  drawSiaLatticeCanvas("siaLatticeCanvas", tel);
+  drawSiaLatticeCanvas("trioSiaCanvas", tel);
+
+  const trioM = document.getElementById("trioSiaMetrics");
+  if (trioM) {
+    trioM.innerHTML = `모드 <b>${escapeHtml(tel.dominant_mode || "BALANCED")}</b> · <b>σ=${Number(sig).toFixed(2)}</b><br/>활성 <b>${(Number(cyc.mean_active_ratio || 0) * 100).toFixed(1)}%</b> · 개미 <b>${cyc.unique_walker_nodes || 0}칸</b><br/>ACh ${Number(nm.acetylcholine || 0).toFixed(2)} · NE ${Number(nm.norepinephrine || 0).toFixed(2)} · 지형 ${Number(ts.mean_conductance || 1).toFixed(3)}`;
+  }
+}
+
+async function triggerSiaChemicalUI(preset, dopamine = null) {
+  try {
+    const res = await fetch("/api/lineages/sia/chemical", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ preset, dopamine }),
+    }).then(r => r.json());
+    if (res.sia_telemetry) renderSiaMonitor(res.sia_telemetry);
+  } catch (_) {}
+}
+
+async function pulseSiaAutonomousUI() {
+  try {
+    const res = await fetch("/api/lineages/sia/autonomous_pulse", { method: "POST" }).then(r => r.json());
+    if (res.sia_telemetry) renderSiaMonitor(res.sia_telemetry);
+  } catch (_) {}
+}
+
+function setTrioSpeakerHighlight(activeLin) {
+  ["Dami", "Ara", "Sia"].forEach(cap => {
+    const isMe = (cap.toLowerCase() === activeLin);
+    const lEl = document.getElementById(`trioLeft${cap}`);
+    const rEl = document.getElementById(`trioRight${cap}`);
+    if (lEl) lEl.classList.toggle("speaking-now", isMe);
+    if (rEl) rEl.classList.toggle("speaking-now", isMe);
+  });
+}
+
+async function sendLineageChat(msg, target, mode) {
+  const lblMap = { ara: "아라에게", sia: "시아에게", trio: "3모델 동시 질문" };
+  appendChatMessage("user", msg, { meta: lblMap[target] || target });
+  const btn = document.getElementById("btnSend");
+  btn.disabled = true; btn.textContent = "…";
+
+  try {
+    const res = await fetch("/api/lineages/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        text: msg,
+        target,
+        mode,
+        allow_wiki_live: document.getElementById("chkWikiLive").checked,
+      }),
+    }).then(r => r.json());
+
+    if (target === "ara" && res.turn) {
+      renderAraMonitor(res.ara_telemetry);
+      setPoseVisual(res.turn.pose || "ara_idle", "human", res.turn.reply);
+      appendChatMessage("ara", res.turn.reply, {
+        speakerLabel: "아라 (Ara 2.0)",
+        meta: `${res.ara_telemetry.elapsed_ms || 0}ms`,
+      });
+      await speakText(res.turn.reply, "human", "ara");
+    } else if (target === "sia" && res.turn) {
+      renderSiaMonitor(res.sia_telemetry);
+      setPoseVisual(res.turn.pose || "sia_idle", "human", res.turn.reply);
+      appendChatMessage("sia", res.turn.reply, {
+        speakerLabel: "시아 (Sia 2.0)",
+        meta: `${res.sia_telemetry.dominant_mode || ""} · ${res.sia_telemetry.elapsed_ms || 0}ms`,
+      });
+      await speakText(res.turn.reply, "human", "sia");
+    } else if (target === "trio" && Array.isArray(res.turns)) {
+      // 3모델 순차 발표: 1. 다미 → 2. 아라 → 3. 시아 (각 모델의 답변·시각화·목소리를 순서대로!)
+      for (const turn of res.turns) {
+        const lin = turn.lineage;
+        setTrioSpeakerHighlight(lin);
+        if (lin === "dami") {
+          const dp = turn.dami_payload || {};
+          if (dp.scene) applyScene(dp.scene);
+          if (dp.visual_board) applyVisualBoard(dp.visual_board, true);
+          if (dp.status) applyStatus(dp.status);
+          drawTrioDamiWave(dp);
+          const dm = document.getElementById("trioDamiMetrics");
+          if (dm) dm.innerHTML = `종류 <b>${escapeHtml(dp.kind || "reply")}</b> · <b>${dp.elapsed_ms || 0}ms</b><br/>${escapeHtml((turn.reply || "").slice(0, 75))}`;
+          const db = document.getElementById("trioDamiBadge");
+          if (db) db.textContent = dp.kind || "완료";
+          const imgD = document.getElementById("trioImgDami");
+          if (imgD) imgD.src = `/static/avatars/${turn.pose || "human_idle"}.jpg`;
+          const spD = document.getElementById("trioSpeechDami");
+          if (spD) spD.textContent = turn.reply;
+          appendChatMessage("dami", turn.reply, { speakerLabel: "1. 다미 (Prism-Field 2.0)", meta: "순차 1/3" });
+          await speakText(dp.speech_text || turn.reply, turn.axis || "human", "dami");
+        } else if (lin === "ara") {
+          renderAraMonitor(turn.ara_telemetry);
+          const imgA = document.getElementById("trioImgAra");
+          if (imgA) imgA.src = `/static/avatars/${turn.pose || "ara_idle"}.jpg`;
+          const spA = document.getElementById("trioSpeechAra");
+          if (spA) spA.textContent = turn.reply;
+          appendChatMessage("ara", turn.reply, { speakerLabel: "2. 아라 (Ara 2.0 · 다미 인식)", meta: "순차 2/3" });
+          await speakText(turn.reply, "human", "ara");
+        } else if (lin === "sia") {
+          renderSiaMonitor(turn.sia_telemetry);
+          const imgS = document.getElementById("trioImgSia");
+          if (imgS) imgS.src = `/static/avatars/${turn.pose || "sia_idle"}.jpg`;
+          const spS = document.getElementById("trioSpeechSia");
+          if (spS) spS.textContent = turn.reply;
+          appendChatMessage("sia", turn.reply, { speakerLabel: "3. 시아 (Sia 2.0 · 다미·아라 인식)", meta: "순차 3/3" });
+          await speakText(turn.reply, "human", "sia");
+        }
+      }
+      setTrioSpeakerHighlight("");
+    }
+  } catch (err) {
+    appendChatMessage("dami", "3계보 통신 오류: " + err.message, { meta: "ERROR" });
+  } finally {
+    btn.disabled = false; btn.textContent = "전송";
+  }
+}
 
 window.addEventListener("DOMContentLoaded", bootStudio);
 </script>

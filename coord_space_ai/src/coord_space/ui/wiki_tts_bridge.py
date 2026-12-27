@@ -138,22 +138,93 @@ POSE_PROSODY_MAP: Dict[str, Dict[str, str]] = {
     "ai_book_open": {"pitch": "-5Hz", "rate": "-7%", "volume": "-3%", "tone_ko": "명료한 기록관 파동 공명 톤"},
 }
 
+# 3대 계보 (다미 · 아라 · 시아) 자매 음색 차별화 프로필 (다미 베이스 + G11 / 키타카미 추상 운율 첨가)
+LINEAGE_VOICE_PROFILES: Dict[str, Dict[str, Any]] = {
+    "dami": {
+        "name_ko": "다미",
+        "voice": "ko-KR-SunHiNeural",
+        "pitch": "-6Hz",
+        "rate": "-8%",
+        "volume": "-4%",
+        "web_pitch": 0.92,
+        "web_rate": 0.92,
+        "tone_ko": "다미 베이스 (나가토·프라나·이오나 차분 중저음)",
+    },
+    "ara": {
+        "name_ko": "아라",
+        "voice": "ko-KR-SunHiNeural",
+        "pitch": "-9Hz",
+        "rate": "-14%",
+        "volume": "-5%",
+        "web_pitch": 0.84,
+        "web_rate": 0.84,
+        "tone_ko": "아라 (다미 베이스 + G11 나른·느긋·시크한 저음 호흡)",
+    },
+    "sia": {
+        "name_ko": "시아",
+        "voice": "ko-KR-SunHiNeural",
+        "pitch": "-1Hz",
+        "rate": "-2%",
+        "volume": "-3%",
+        "web_pitch": 1.04,
+        "web_rate": 1.02,
+        "tone_ko": "시아 (다미 베이스 + 키타카미 담백·쿨·가볍게 살아나는 리듬)",
+    },
+}
 
-def resolve_pose_prosody(pose: str = "", axis: str = "human", rate: str = "", pitch: str = "", volume: str = "") -> Dict[str, str]:
-    """포즈·축에 맞는 다미 오리지널 운율 프로필을 산출하되, 사용자 수동 조정값이 기본과 다르면 존중한다."""
+
+def resolve_pose_prosody(
+    pose: str = "",
+    axis: str = "human",
+    rate: str = "",
+    pitch: str = "",
+    volume: str = "",
+    lineage: str = "dami",
+) -> Dict[str, Any]:
+    """포즈·축·계보(`dami|ara|sia`)에 맞는 오리지널 운율 프로필을 산출한다."""
+    lin = str(lineage or "dami").strip().lower()
+    if lin not in LINEAGE_VOICE_PROFILES:
+        lin = "dami"
+    lprof = LINEAGE_VOICE_PROFILES[lin]
+
     p_key = str(pose or "").strip().lower()
     if p_key not in POSE_PROSODY_MAP:
         p_key = "ai_book_open" if axis == "ai_book" else "human_idle"
     preset = POSE_PROSODY_MAP[p_key]
-    eff_pitch = preset["pitch"] if (not pitch or pitch == DEFAULT_DAMI_PITCH) else pitch
-    eff_rate = preset["rate"] if (not rate or rate == DEFAULT_DAMI_RATE) else rate
-    eff_vol = preset["volume"] if (not volume or volume == DEFAULT_DAMI_VOLUME) else volume
+
+    if lin == "dami":
+        base_pitch = preset["pitch"]
+        base_rate = preset["rate"]
+        base_vol = preset["volume"]
+        tone_ko = preset["tone_ko"]
+    else:
+        # 아라·시아는 각 계보 고유 음색을 중심에 두고 포즈별 미세 변조만 적용
+        p_hz = int(lprof["pitch"].replace("Hz", ""))
+        r_pct = int(lprof["rate"].replace("%", ""))
+        if "eureka" in p_key:
+            p_hz += 1
+            r_pct += 2
+        elif "thinking" in p_key:
+            p_hz -= 1
+            r_pct -= 2
+        base_pitch = f"{p_hz:+d}Hz"
+        base_rate = f"{r_pct:+d}%"
+        base_vol = lprof["volume"]
+        tone_ko = lprof["tone_ko"]
+
+    eff_pitch = base_pitch if (not pitch or pitch == DEFAULT_DAMI_PITCH) else pitch
+    eff_rate = base_rate if (not rate or rate == DEFAULT_DAMI_RATE) else rate
+    eff_vol = base_vol if (not volume or volume == DEFAULT_DAMI_VOLUME) else volume
     return {
+        "lineage": lin,
+        "voice": lprof["voice"],
         "pose_key": p_key,
-        "pitch": _sanitize_prosody(eff_pitch, r"[+-]?\d{1,2}Hz", DEFAULT_DAMI_PITCH),
-        "rate": _sanitize_prosody(eff_rate, r"[+-]?\d{1,2}%", DEFAULT_DAMI_RATE),
-        "volume": _sanitize_prosody(eff_vol, r"[+-]?\d{1,2}%", DEFAULT_DAMI_VOLUME),
-        "tone_ko": preset["tone_ko"],
+        "pitch": _sanitize_prosody(eff_pitch, r"[+-]?\d{1,2}Hz", lprof["pitch"]),
+        "rate": _sanitize_prosody(eff_rate, r"[+-]?\d{1,2}%", lprof["rate"]),
+        "volume": _sanitize_prosody(eff_vol, r"[+-]?\d{1,2}%", lprof["volume"]),
+        "web_pitch": lprof["web_pitch"],
+        "web_rate": lprof["web_rate"],
+        "tone_ko": tone_ko,
     }
 
 
@@ -202,18 +273,15 @@ async def synthesize_speech_mp3_b64(
     pitch: str = DEFAULT_DAMI_PITCH,
     volume: str = DEFAULT_DAMI_VOLUME,
     pose: str = "",
+    lineage: str = "dami",
 ) -> Dict[str, Any]:
-    """`edge-tts` 단일 차분·명료 여성 한국어 음성 합성 -> MP3 Base64 반환 (오프라인 시 브라우저 폴백).
-
-    인간 축과 AI 책 축은 동일한 모델 '다미'의 기준점 전환이므로 항상 단일 보이스(`ko-KR-SunHiNeural`)를 사용한다.
-    기호·느낌표로 인한 문장별 톤 튐을 막기 위해 `normalize_text_for_calm_dami_speech`와 포즈별 미세 운율을 적용한다.
-    """
+    """`edge-tts` 계보별(다미 · 아라 · 시아) 차분 한국어 음성 합성 -> MP3 Base64 반환 (오프라인 시 브라우저 폴백)."""
     clean = normalize_text_for_calm_dami_speech(text)
     if not clean:
         return {"ok": False, "mode": "empty", "audio_b64": None}
 
-    voice = DEFAULT_DAMI_VOICE
-    prof = resolve_pose_prosody(pose=pose, axis=axis, rate=rate, pitch=pitch, volume=volume)
+    prof = resolve_pose_prosody(pose=pose, axis=axis, rate=rate, pitch=pitch, volume=volume, lineage=lineage)
+    voice = prof["voice"]
     safe_rate = prof["rate"]
     safe_pitch = prof["pitch"]
     safe_vol = prof["volume"]
@@ -222,9 +290,12 @@ async def synthesize_speech_mp3_b64(
         return {
             "ok": False,
             "mode": "browser_web_speech",
+            "lineage": prof["lineage"],
             "voice": voice,
             "pitch": safe_pitch,
             "rate": safe_rate,
+            "web_pitch": prof["web_pitch"],
+            "web_rate": prof["web_rate"],
             "pose": prof["pose_key"],
             "tone_ko": prof["tone_ko"],
             "clean_text": clean[:360],
@@ -247,9 +318,12 @@ async def synthesize_speech_mp3_b64(
             return {
                 "ok": False,
                 "mode": "browser_web_speech",
+                "lineage": prof["lineage"],
                 "voice": voice,
                 "pitch": safe_pitch,
                 "rate": safe_rate,
+                "web_pitch": prof["web_pitch"],
+                "web_rate": prof["web_rate"],
                 "pose": prof["pose_key"],
                 "tone_ko": prof["tone_ko"],
                 "clean_text": clean[:360],
@@ -258,9 +332,12 @@ async def synthesize_speech_mp3_b64(
         return {
             "ok": True,
             "mode": "edge_tts_mp3",
+            "lineage": prof["lineage"],
             "voice": voice,
             "pitch": safe_pitch,
             "rate": safe_rate,
+            "web_pitch": prof["web_pitch"],
+            "web_rate": prof["web_rate"],
             "pose": prof["pose_key"],
             "tone_ko": prof["tone_ko"],
             "axis": axis,
@@ -271,9 +348,12 @@ async def synthesize_speech_mp3_b64(
         return {
             "ok": False,
             "mode": "browser_web_speech",
+            "lineage": prof["lineage"],
             "voice": voice,
             "pitch": safe_pitch,
             "rate": safe_rate,
+            "web_pitch": prof["web_pitch"],
+            "web_rate": prof["web_rate"],
             "pose": prof["pose_key"],
             "tone_ko": prof["tone_ko"],
             "clean_text": clean[:360],
